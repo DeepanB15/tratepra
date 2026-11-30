@@ -1,12 +1,17 @@
 
-"""Embedding persistence with text and model version tracking."""
+"""Embedding persistence with text and model version tracking.
+
+Database reads, model inference, and writes use separate transaction
+boundaries. Document row locks protect the final embedding upsert.
+"""
 
 import hashlib
 
-from sqlalchemy import literal, select
+from sqlalchemy import select
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
+from app.core.database import SessionLocal
 from app.ingestion.collector import NON_TEXT_SOURCES
 from app.intelligence.embeddings import embed_texts, model_name
 from app.models import Document, DocumentEmbedding, Source
@@ -17,6 +22,11 @@ def _text_hash(text: str) -> str:
 
 
 def embed_pending(db: Session, batch_size: int = 256) -> int:
+    """Embed missing or stale documents without holding DB connections during inference.
+
+    `db` remains in the signature for compatibility with existing callers.
+    Independent sessions own the short read and write transactions.
+    """
     if batch_size < 1:
         raise ValueError("batch_size must be greater than zero")
 
@@ -25,8 +35,14 @@ def embed_pending(db: Session, batch_size: int = 256) -> int:
     last_id = None
 
     while True:
+        # Phase 1: Read a bounded batch and release the connection.
         query = (
-            select(Document, DocumentEmbedding)
+            select(
+                Document.id,
+                Document.normalized_text,
+                DocumentEmbedding.text_hash,
+                DocumentEmbedding.model,
+            )
             .join(Source, Source.id == Document.source_id)
             .outerjoin(
                 DocumentEmbedding,
@@ -40,30 +56,31 @@ def embed_pending(db: Session, batch_size: int = 256) -> int:
         if last_id is not None:
             query = query.where(Document.id > last_id)
 
-        rows = db.execute(query).all()
+        with SessionLocal() as read_db:
+            rows = read_db.execute(query).all()
 
         if not rows:
             break
 
-        last_id = rows[-1][0].id
+        last_id = rows[-1][0]
         stale_documents = []
 
-        for document, existing in rows:
-            text = document.normalized_text or ""
+        for document_id, text, existing_hash, existing_model in rows:
+            text = text or ""
             fingerprint = _text_hash(text)
 
             if (
-                existing is None
-                or existing.text_hash != fingerprint
-                or existing.model != current_model
+                existing_hash != fingerprint
+                or existing_model != current_model
             ):
                 stale_documents.append(
-                    (document.id, text, fingerprint)
+                    (document_id, text, fingerprint)
                 )
 
         if not stale_documents:
             continue
 
+        # Phase 2: Run model inference with no database transaction open.
         vectors = embed_texts(
             [text for _, text, _ in stale_documents]
         )
@@ -73,63 +90,42 @@ def embed_pending(db: Session, batch_size: int = 256) -> int:
                 "Embedding count does not match document count"
             )
 
-        for (document_id, text, fingerprint), vector in zip(
-            stale_documents, vectors
-        ):
-            current_text_matches = (
-                select(Document.id)
-                .where(
-                    Document.id == document_id,
-                    Document.normalized_text == text,
+        # Phase 3: Lock each document and conditionally upsert its embedding.
+        # The row lock prevents its text from changing between verification
+        # and the embedding write.
+        with SessionLocal.begin() as write_db:
+            for (document_id, text, fingerprint), vector in zip(
+                stale_documents, vectors
+            ):
+                current_document_id = write_db.scalar(
+                    select(Document.id)
+                    .where(
+                        Document.id == document_id,
+                        Document.normalized_text == text,
+                    )
+                    .with_for_update()
                 )
-                .exists()
-            )
 
-            statement = insert(DocumentEmbedding).from_select(
-                [
-                    "document_id",
-                    "embedding",
-                    "model",
-                    "text_hash",
-                ],
-                select(
-                    literal(
-                        document_id,
-                        type_=DocumentEmbedding.document_id.type,
-                    ),
-                    literal(
-                        vector.tolist(),
-                        type_=DocumentEmbedding.embedding.type,
-                    ),
-                    literal(
-                        current_model,
-                        type_=DocumentEmbedding.model.type,
-                    ),
-                    literal(
-                        fingerprint,
-                        type_=DocumentEmbedding.text_hash.type,
-                    ),
+                if current_document_id is None:
+                    continue
+
+                statement = insert(DocumentEmbedding).values(
+                    document_id=document_id,
+                    embedding=vector.tolist(),
+                    model=current_model,
+                    text_hash=fingerprint,
                 )
-                .select_from(Document)
-                .where(
-                    Document.id == document_id,
-                    Document.normalized_text == text,
-                ),
-            )
 
-            statement = statement.on_conflict_do_update(
-                index_elements=[DocumentEmbedding.document_id],
-                set_={
-                    "embedding": statement.excluded.embedding,
-                    "model": statement.excluded.model,
-                    "text_hash": statement.excluded.text_hash,
-                },
-                where=current_text_matches,
-            )
+                statement = statement.on_conflict_do_update(
+                    index_elements=[DocumentEmbedding.document_id],
+                    set_={
+                        "embedding": statement.excluded.embedding,
+                        "model": statement.excluded.model,
+                        "text_hash": statement.excluded.text_hash,
+                    },
+                )
 
-            result = db.execute(statement)
-            total += result.rowcount or 0
-
-        db.commit()
+                result = write_db.execute(statement)
+                total += result.rowcount or 0
 
     return total
