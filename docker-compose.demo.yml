@@ -1,0 +1,13 @@
+﻿services:
+  backend:
+    ports: !override
+      - "127.0.0.1:8001:8000"
+    environment:
+      DATABASE_URL: postgresql+psycopg2://tratepra_test:tratepra_local_test_only@host.docker.internal:5433/tratepra_test_db
+      CORS_ORIGINS: http://localhost:5174
+
+  frontend:
+    ports: !override
+      - "127.0.0.1:5174:5173"
+    environment:
+      VITE_API_URL: http://localhost:8001

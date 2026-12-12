@@ -5,6 +5,7 @@ Network I/O runs in a thread pool (one task per connector). Database writes happ
 the calling thread, because SQLAlchemy sessions are not thread-safe. One failing connector never
 blocks the others; every failure is returned in that source's status and logged.
 """
+
 import logging
 import time
 import uuid
@@ -14,6 +15,7 @@ from datetime import datetime, timezone
 from typing import Any
 
 from sqlalchemy import select
+from sqlalchemy.dialects.postgresql import insert as pg_insert
 from sqlalchemy.orm import Session
 
 from app.connectors import CONNECTOR_CLASSES, get_connector
@@ -27,26 +29,24 @@ from app.models import CollectionLog, Document, Source
 
 log = logging.getLogger(__name__)
 
-# Google Trends rows are search-interest observations, not text documents. They are
-# stored (for the search-interest signal) but excluded from retrieval and topic modeling.
+# Google Trends rows are search-interest observations, not text documents.
+# They are stored for the search-interest signal but excluded from retrieval
+# and topic modeling.
 NON_TEXT_SOURCES = {"google_trends"}
 MAX_WORKERS = 4
-
 
 @dataclass
 class FetchOutcome:
     source: str
     records: list[dict] = field(default_factory=list)
-    status: str = "ok"  # ok | error | quota | rate_limit | auth | unavailable
+    status: str = "ok"
     error: str | None = None
     duration_ms: int = 0
     started_at: datetime | None = None
     completed_at: datetime | None = None
 
-
 def _now() -> datetime:
     return datetime.now(timezone.utc)
-
 
 def _fetch_one(key: str, query: str, time_range: str) -> FetchOutcome:
     started, started_at = time.time(), _now()
@@ -70,14 +70,13 @@ def _fetch_one(key: str, query: str, time_range: str) -> FetchOutcome:
         log.exception("Connector %s failed", key)
         return done([], "error", str(exc))
 
-
 def fetch_sources(
     keys: list[str],
     query: str,
     time_range: str,
     max_workers: int = MAX_WORKERS,
 ) -> dict[str, FetchOutcome]:
-    """Run the selected connectors concurrently. Result order follows `keys`."""
+    """Run selected connectors concurrently. Result order follows keys."""
     keys = [k for k in dict.fromkeys(keys) if k in CONNECTOR_CLASSES]
 
     if not keys:
@@ -95,7 +94,6 @@ def fetch_sources(
             outcomes[futures[fut]] = fut.result()
 
     return {k: outcomes[k] for k in keys}
-
 
 def persist_outcome(
     db: Session,
@@ -158,7 +156,7 @@ def persist_outcome(
                 new_docs = enrich_records(new_docs)
 
             # Add extracted article text to normalized_text.
-            # Keep content_hash based on the original RSS title/description.
+            # Keep content_hash based on original RSS title/description.
             for doc in new_docs:
                 article_text = doc.pop("_article_text", None)
                 doc["_article_columns"] = doc.pop("_article", None) or {}
@@ -168,33 +166,52 @@ def persist_outcome(
                         doc["normalized_text"], article_text
                     )
 
-            for doc in new_docs:
-                db.add(
-                    Document(
-                        source_id=source.id,
-                        external_id=doc["external_id"],
-                        title=doc["title"],
-                        description=doc["description"],
-                        normalized_text=doc["normalized_text"],
-                        url=doc["url"],
-                        canonical_url=doc["canonical_url"],
-                        content_hash=doc["content_hash"],
-                        published_at=doc["published_at"],
-                        collected_at=(
-                            doc["collected_at"] or datetime.now(timezone.utc)
+            # Insert records while safely ignoring concurrent conflicts
+            # on the source_id + external_id unique constraint.
+            if new_docs:
+                rows = [
+                    {
+                        "source_id": source.id,
+                        "external_id": doc["external_id"],
+                        "title": doc["title"],
+                        "description": doc["description"],
+                        "normalized_text": doc["normalized_text"],
+                        "url": doc["url"],
+                        "canonical_url": doc["canonical_url"],
+                        "content_hash": doc["content_hash"],
+                        "published_at": doc["published_at"],
+                        "collected_at": (
+                            doc["collected_at"] or _now()
                         ),
-                        engagement=doc["engagement"],
-                        metadata_=doc["metadata"],
+                        "engagement": doc["engagement"],
+                        "metadata_": doc["metadata"],
                         **doc["_article_columns"],
+                    }
+                    for doc in new_docs
+                ]
+
+                stmt = (
+                    pg_insert(Document)
+                    .values(rows)
+                    .on_conflict_do_nothing(
+                        constraint="uq_doc_source_external"
                     )
+                    .returning(Document.id)
                 )
 
-            status["inserted"] = len(new_docs)
+                inserted_ids = db.scalars(stmt).all()
+
+                status["inserted"] = len(inserted_ids)
+                status["duplicates"] += (
+                    len(new_docs) - len(inserted_ids)
+                )
+
             db.commit()
 
         except Exception as exc:
             db.rollback()
             log.exception("Persisting %s failed", key)
+
             status.update(
                 status="error",
                 error=f"Persistence failed: {exc}",
@@ -204,7 +221,7 @@ def persist_outcome(
     if source is not None:
         source.last_status = status["status"]
         source.last_error = status["error"]
-        source.last_run_at = datetime.now(timezone.utc)
+        source.last_run_at = _now()
 
     db.add(
         CollectionLog(
@@ -228,7 +245,6 @@ def persist_outcome(
     db.commit()
     return status
 
-
 def collect(
     db: Session,
     query: str,
@@ -244,7 +260,6 @@ def collect(
         key: persist_outcome(db, outcome, query, time_range, run_id)
         for key, outcome in outcomes.items()
     }
-
 
 def collect_source(
     db: Session,
