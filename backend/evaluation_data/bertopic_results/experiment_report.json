@@ -1,0 +1,16 @@
+{
+  "experiment": "Tratepra offline BERTopic evaluation",
+  "corpus_documents": 190,
+  "embedding_dimensions": 384,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "source": "Google News",
+  "topic_count_excluding_noise": 16,
+  "noise_documents": 37,
+  "noise_rate_percent": 19.47,
+  "assigned_documents": 153,
+  "assigned_rate_percent": 80.53,
+  "topic_size_min": 5,
+  "topic_size_max": 24,
+  "topic_size_mean": 9.56,
+  "notes": []
+}

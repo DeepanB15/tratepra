@@ -1,0 +1,2222 @@
+{
+  "report_version": 1,
+  "generated_at_utc": "2026-12-13T16:35:59.398389+00:00",
+  "method": {
+    "name": "Independent deterministic weighted phrase-rule diagnostic",
+    "description": "A separately authored phrase taxonomy scores exact normalized phrase matches in title (2 points) and description (1 point). The existing AI suggestion fields, BERTopic keywords, and topic IDs are excluded from subject classification. BERTopic topic IDs and keywords are used only in the subsequent comparison. This is a transparent heuristic, not an LLM or a human evaluator.",
+    "model_used": null,
+    "external_api_calls": false,
+    "model_downloads": false,
+    "classification_inputs": [
+      "title",
+      "description"
+    ],
+    "ignored_for_classification": [
+      "ai_suggested_topic_label",
+      "ai_suggested_relevance",
+      "topic_id",
+      "topic_keywords",
+      "model_keywords"
+    ],
+    "title_weight": 2,
+    "description_weight": 1,
+    "ambiguous_when": "No phrase rule matched, text was insufficient, the leading score was below 2, or the top two subject scores tied.",
+    "subject_rules": {
+      "Cybersecurity": [
+        "cybersecurity",
+        "cyber attack",
+        "cyberattack",
+        "cyberattacks",
+        "cyber threat",
+        "cyber defense",
+        "cyber defence",
+        "phishing",
+        "ransomware",
+        "malware",
+        "scam detection",
+        "ai scam",
+        "fraud detection"
+      ],
+      "Healthcare and medicine": [
+        "healthcare",
+        "health care",
+        "medical",
+        "medicine",
+        "hospital",
+        "clinical",
+        "patient",
+        "parkinson",
+        "cancer",
+        "diagnostic",
+        "medical research"
+      ],
+      "Education and learning": [
+        "education",
+        "schoolwork",
+        "school",
+        "classroom",
+        "student",
+        "teacher",
+        "college students",
+        "university students",
+        "college degree",
+        "university degree",
+        "math majors",
+        "exam",
+        "learning"
+      ],
+      "Finance and markets": [
+        "stock",
+        "stocks",
+        "investment",
+        "investments",
+        "financial",
+        "finance",
+        "share price",
+        "asset management",
+        "initial public offering",
+        "labor market",
+        "labour market",
+        "economic outlook"
+      ],
+      "Public policy and governance": [
+        "regulation",
+        "regulatory",
+        "legislation",
+        "governance",
+        "public policy",
+        "government",
+        "department of energy",
+        "public sector",
+        "congress",
+        "presidential election",
+        "apec",
+        "human rights"
+      ],
+      "Developer tools and AI agents": [
+        "coding agent",
+        "coding agents",
+        "ai agent",
+        "ai agents",
+        "agentic",
+        "vibe coding",
+        "ai coding",
+        "coding assistant",
+        "coding harness",
+        "developer tools",
+        "developer tool",
+        "code cli",
+        "software development"
+      ],
+      "Cloud and computing infrastructure": [
+        "cloud infrastructure",
+        "cloud computing",
+        "google cloud",
+        "amazon bedrock",
+        "amazon sagemaker",
+        "data center",
+        "data centre",
+        "gpu",
+        "tpu",
+        "inference infrastructure",
+        "computing infrastructure"
+      ],
+      "AI model releases and capabilities": [
+        "open-source model",
+        "open source model",
+        "open-weight model",
+        "open weight model",
+        "model release",
+        "model releases",
+        "model weights",
+        "releases weights",
+        "language model",
+        "multimodal model",
+        "launches a model",
+        "launches new model",
+        "new ai model",
+        "model",
+        "models",
+        "open sources the"
+      ],
+      "Science and research": [
+        "scientific",
+        "research",
+        "researcher",
+        "researchers",
+        "study finds",
+        "scientific discovery",
+        "scientific discoveries",
+        "breakthrough",
+        "breakthroughs",
+        "discovery series",
+        "science",
+        "data science",
+        "data analysis"
+      ],
+      "Business and workplace adoption": [
+        "business adoption",
+        "businesses adopting",
+        "enterprise ai",
+        "traditional industries",
+        "workforce",
+        "workplace",
+        "business advantage",
+        "business productivity",
+        "customer experience",
+        "business should know",
+        "business",
+        "industry"
+      ],
+      "Society, ethics, and human impacts": [
+        "ethics",
+        "ethical",
+        "societal",
+        "social impact",
+        "social effects",
+        "human thinking",
+        "humanizing",
+        "consciousness",
+        "children",
+        "disinformation",
+        "misinformation",
+        "deepfake"
+      ],
+      "Technology careers and guides": [
+        "software engineer skills",
+        "computer science degree",
+        "tech careers",
+        "technology careers",
+        "programming certification",
+        "programming certifications",
+        "programming language",
+        "in-demand fields",
+        "technology trends",
+        "tech jobs",
+        "highest paying tech jobs",
+        "data management trends",
+        "analytics trends",
+        "best programming languages",
+        "best apps",
+        "ai skills",
+        "ai careers"
+      ],
+      "Cryptocurrency and digital assets": [
+        "cryptocurrency",
+        "crypto price",
+        "crypto market",
+        "bitcoin",
+        "ethereum",
+        "tokenomics"
+      ],
+      "Web domains and hosting": [
+        "domain extension",
+        "domain extensions",
+        "domain name",
+        "domain names",
+        "web hosting",
+        "hosting for developers"
+      ],
+      "Real-estate and local development": [
+        "real estate redevelopment",
+        "shoppingtown",
+        "local redevelopment",
+        "redevelopment project"
+      ],
+      "Technology awards": [
+        "ict awards",
+        "technology awards",
+        "technology award"
+      ],
+      "Film and entertainment": [
+        "steelbook",
+        "film re-release",
+        "film rerelease",
+        "movie re-release",
+        "movie rerelease"
+      ]
+    },
+    "general_ai_fallback_terms": [
+      "artificial intelligence",
+      "generative ai",
+      "machine learning",
+      "large language model",
+      "large language models",
+      "a i",
+      "ai"
+    ]
+  },
+  "dataset": {
+    "input_workbook": "Tratepra_AI_Assisted_Annotations.xlsx",
+    "worksheet": "Annotate",
+    "document_count": 190,
+    "expected_document_count": 190,
+    "all_expected_documents_processed": true,
+    "source_fields_preserved": [
+      "document_id",
+      "source",
+      "title",
+      "description",
+      "normalized_text",
+      "published_at",
+      "collected_at",
+      "article_status",
+      "article_method",
+      "content_hash",
+      "embedding_model",
+      "embedding_text_hash",
+      "url",
+      "topic_id",
+      "topic_probability",
+      "model_keywords",
+      "human_topic_label",
+      "human_relevant",
+      "human_notes",
+      "ai_suggested_topic_label",
+      "ai_suggested_relevance",
+      "review_status"
+    ],
+    "ai_suggestion_fields_used_as_answers": false,
+    "random_sampling_used": false,
+    "random_seed": null
+  },
+  "coverage": {
+    "independent_text_classified_count": 116,
+    "independent_text_classification_coverage": 0.6105263157894737,
+    "broad_general_ai_fallback_count": 43,
+    "unresolved_text_classification_count": 31,
+    "classification_status_counts": {
+      "classified": 116,
+      "ambiguous": 31,
+      "broad": 43
+    },
+    "assignment_comparison_count": 27,
+    "assignment_comparison_coverage": 0.17647058823529413,
+    "uncertain_case_count": 143
+  },
+  "automated_comparison": {
+    "likely_match_count": 24,
+    "likely_mismatch_count": 3,
+    "ambiguous_count": 126,
+    "noise_document_count": 37,
+    "decidable_non_noise_comparison_count": 27,
+    "automated_disagreement_rate": 0.1111111111111111,
+    "disagreement_rate_denominator": "likely_match_count + likely_mismatch_count; excludes noise and ambiguous cases",
+    "interpretation_note": "Agreement and disagreement are descriptive comparisons between two automated outputs, not human ground truth and not a research performance measure."
+  },
+  "noise": {
+    "document_count": 37,
+    "rate": 0.19473684210526315
+  },
+  "cluster_sizes": {
+    "-1": 37,
+    "0": 24,
+    "1": 17,
+    "2": 14,
+    "3": 13,
+    "4": 11,
+    "5": 9,
+    "6": 9,
+    "7": 8,
+    "8": 8,
+    "9": 6,
+    "10": 6,
+    "11": 6,
+    "12": 6,
+    "13": 6,
+    "14": 5,
+    "15": 5
+  },
+  "cluster_diagnostics": {
+    "0": {
+      "topic_id": 0,
+      "cluster_size": 24,
+      "classifiable_document_count": 16,
+      "independent_subject_counts": {
+        "Education and learning": 6,
+        "Film and entertainment": 1,
+        "Public policy and governance": 1,
+        "Science and research": 5,
+        "Society, ethics, and human impacts": 3
+      },
+      "dominant_subject_share": 0.375,
+      "diagnostic": "mixed",
+      "explanation": "Potentially mixed: 5 independent subject labels among 16 classifiable documents (Education and learning=6, Science and research=5, Society, ethics, and human impacts=3, Public policy and governance=1, Film and entertainment=1)."
+    },
+    "1": {
+      "topic_id": 1,
+      "cluster_size": 17,
+      "classifiable_document_count": 15,
+      "independent_subject_counts": {
+        "Business and workplace adoption": 2,
+        "Cybersecurity": 2,
+        "Technology careers and guides": 9,
+        "Web domains and hosting": 2
+      },
+      "dominant_subject_share": 0.6,
+      "diagnostic": "mixed",
+      "explanation": "Potentially mixed: 4 independent subject labels among 15 classifiable documents (Technology careers and guides=9, Cybersecurity=2, Web domains and hosting=2, Business and workplace adoption=2)."
+    },
+    "2": {
+      "topic_id": 2,
+      "cluster_size": 14,
+      "classifiable_document_count": 5,
+      "independent_subject_counts": {
+        "AI model releases and capabilities": 1,
+        "Healthcare and medicine": 4
+      },
+      "dominant_subject_share": 0.8,
+      "diagnostic": "focused_signal",
+      "explanation": "Independent labels are concentrated in Healthcare and medicine (4/5); this is a rule-based signal, not proof of topic coherence."
+    },
+    "3": {
+      "topic_id": 3,
+      "cluster_size": 13,
+      "classifiable_document_count": 10,
+      "independent_subject_counts": {
+        "AI model releases and capabilities": 1,
+        "Business and workplace adoption": 1,
+        "Cloud and computing infrastructure": 7,
+        "Science and research": 1
+      },
+      "dominant_subject_share": 0.7,
+      "diagnostic": "mixed",
+      "explanation": "Potentially mixed: 4 independent subject labels among 10 classifiable documents (Cloud and computing infrastructure=7, AI model releases and capabilities=1, Science and research=1, Business and workplace adoption=1)."
+    },
+    "4": {
+      "topic_id": 4,
+      "cluster_size": 11,
+      "classifiable_document_count": 5,
+      "independent_subject_counts": {
+        "Business and workplace adoption": 3,
+        "Finance and markets": 1,
+        "Science and research": 1
+      },
+      "dominant_subject_share": 0.6,
+      "diagnostic": "mixed",
+      "explanation": "Potentially mixed: 3 independent subject labels among 5 classifiable documents (Business and workplace adoption=3, Science and research=1, Finance and markets=1)."
+    },
+    "5": {
+      "topic_id": 5,
+      "cluster_size": 9,
+      "classifiable_document_count": 5,
+      "independent_subject_counts": {
+        "Finance and markets": 1,
+        "Public policy and governance": 1,
+        "Science and research": 2,
+        "Technology awards": 1
+      },
+      "dominant_subject_share": 0.4,
+      "diagnostic": "mixed",
+      "explanation": "Potentially mixed: 4 independent subject labels among 5 classifiable documents (Science and research=2, Public policy and governance=1, Technology awards=1, Finance and markets=1)."
+    },
+    "6": {
+      "topic_id": 6,
+      "cluster_size": 9,
+      "classifiable_document_count": 9,
+      "independent_subject_counts": {
+        "Cryptocurrency and digital assets": 1,
+        "Finance and markets": 8
+      },
+      "dominant_subject_share": 0.8888888888888888,
+      "diagnostic": "focused_signal",
+      "explanation": "Independent labels are concentrated in Finance and markets (8/9); this is a rule-based signal, not proof of topic coherence."
+    },
+    "7": {
+      "topic_id": 7,
+      "cluster_size": 8,
+      "classifiable_document_count": 5,
+      "independent_subject_counts": {
+        "AI model releases and capabilities": 5
+      },
+      "dominant_subject_share": 1.0,
+      "diagnostic": "focused_signal",
+      "explanation": "Independent labels are concentrated in AI model releases and capabilities (5/5); this is a rule-based signal, not proof of topic coherence."
+    },
+    "8": {
+      "topic_id": 8,
+      "cluster_size": 8,
+      "classifiable_document_count": 7,
+      "independent_subject_counts": {
+        "Cybersecurity": 7
+      },
+      "dominant_subject_share": 1.0,
+      "diagnostic": "focused_signal",
+      "explanation": "Independent labels are concentrated in Cybersecurity (7/7); this is a rule-based signal, not proof of topic coherence."
+    },
+    "9": {
+      "topic_id": 9,
+      "cluster_size": 6,
+      "classifiable_document_count": 0,
+      "independent_subject_counts": {},
+      "dominant_subject_share": null,
+      "diagnostic": "insufficient_evidence",
+      "explanation": "Only 0 of 6 documents received a clear rule-based label."
+    },
+    "10": {
+      "topic_id": 10,
+      "cluster_size": 6,
+      "classifiable_document_count": 4,
+      "independent_subject_counts": {
+        "AI model releases and capabilities": 2,
+        "Developer tools and AI agents": 1,
+        "Science and research": 1
+      },
+      "dominant_subject_share": 0.5,
+      "diagnostic": "mixed",
+      "explanation": "Potentially mixed: 3 independent subject labels among 4 classifiable documents (AI model releases and capabilities=2, Developer tools and AI agents=1, Science and research=1)."
+    },
+    "11": {
+      "topic_id": 11,
+      "cluster_size": 6,
+      "classifiable_document_count": 3,
+      "independent_subject_counts": {
+        "Cloud and computing infrastructure": 1,
+        "Developer tools and AI agents": 2
+      },
+      "dominant_subject_share": 0.6666666666666666,
+      "diagnostic": "possibly_mixed",
+      "explanation": "Some subject mixing is visible (Developer tools and AI agents=2, Cloud and computing infrastructure=1; dominant share 67%)."
+    },
+    "12": {
+      "topic_id": 12,
+      "cluster_size": 6,
+      "classifiable_document_count": 4,
+      "independent_subject_counts": {
+        "Finance and markets": 1,
+        "Public policy and governance": 3
+      },
+      "dominant_subject_share": 0.75,
+      "diagnostic": "focused_signal",
+      "explanation": "Independent labels are concentrated in Public policy and governance (3/4); this is a rule-based signal, not proof of topic coherence."
+    },
+    "13": {
+      "topic_id": 13,
+      "cluster_size": 6,
+      "classifiable_document_count": 2,
+      "independent_subject_counts": {
+        "Developer tools and AI agents": 2
+      },
+      "dominant_subject_share": null,
+      "diagnostic": "insufficient_evidence",
+      "explanation": "Only 2 of 6 documents received a clear rule-based label."
+    },
+    "14": {
+      "topic_id": 14,
+      "cluster_size": 5,
+      "classifiable_document_count": 2,
+      "independent_subject_counts": {
+        "Science and research": 2
+      },
+      "dominant_subject_share": null,
+      "diagnostic": "insufficient_evidence",
+      "explanation": "Only 2 of 5 documents received a clear rule-based label."
+    },
+    "15": {
+      "topic_id": 15,
+      "cluster_size": 5,
+      "classifiable_document_count": 4,
+      "independent_subject_counts": {
+        "AI model releases and capabilities": 1,
+        "Developer tools and AI agents": 1,
+        "Finance and markets": 2
+      },
+      "dominant_subject_share": 0.5,
+      "diagnostic": "mixed",
+      "explanation": "Potentially mixed: 3 independent subject labels among 4 classifiable documents (Finance and markets=2, AI model releases and capabilities=1, Developer tools and AI agents=1)."
+    }
+  },
+  "mixed_or_potentially_mixed_clusters": [
+    {
+      "topic_id": 0,
+      "cluster_size": 24,
+      "classifiable_document_count": 16,
+      "independent_subject_counts": {
+        "Education and learning": 6,
+        "Film and entertainment": 1,
+        "Public policy and governance": 1,
+        "Science and research": 5,
+        "Society, ethics, and human impacts": 3
+      },
+      "dominant_subject_share": 0.375,
+      "diagnostic": "mixed",
+      "explanation": "Potentially mixed: 5 independent subject labels among 16 classifiable documents (Education and learning=6, Science and research=5, Society, ethics, and human impacts=3, Public policy and governance=1, Film and entertainment=1)."
+    },
+    {
+      "topic_id": 1,
+      "cluster_size": 17,
+      "classifiable_document_count": 15,
+      "independent_subject_counts": {
+        "Business and workplace adoption": 2,
+        "Cybersecurity": 2,
+        "Technology careers and guides": 9,
+        "Web domains and hosting": 2
+      },
+      "dominant_subject_share": 0.6,
+      "diagnostic": "mixed",
+      "explanation": "Potentially mixed: 4 independent subject labels among 15 classifiable documents (Technology careers and guides=9, Cybersecurity=2, Web domains and hosting=2, Business and workplace adoption=2)."
+    },
+    {
+      "topic_id": 3,
+      "cluster_size": 13,
+      "classifiable_document_count": 10,
+      "independent_subject_counts": {
+        "AI model releases and capabilities": 1,
+        "Business and workplace adoption": 1,
+        "Cloud and computing infrastructure": 7,
+        "Science and research": 1
+      },
+      "dominant_subject_share": 0.7,
+      "diagnostic": "mixed",
+      "explanation": "Potentially mixed: 4 independent subject labels among 10 classifiable documents (Cloud and computing infrastructure=7, AI model releases and capabilities=1, Science and research=1, Business and workplace adoption=1)."
+    },
+    {
+      "topic_id": 4,
+      "cluster_size": 11,
+      "classifiable_document_count": 5,
+      "independent_subject_counts": {
+        "Business and workplace adoption": 3,
+        "Finance and markets": 1,
+        "Science and research": 1
+      },
+      "dominant_subject_share": 0.6,
+      "diagnostic": "mixed",
+      "explanation": "Potentially mixed: 3 independent subject labels among 5 classifiable documents (Business and workplace adoption=3, Science and research=1, Finance and markets=1)."
+    },
+    {
+      "topic_id": 5,
+      "cluster_size": 9,
+      "classifiable_document_count": 5,
+      "independent_subject_counts": {
+        "Finance and markets": 1,
+        "Public policy and governance": 1,
+        "Science and research": 2,
+        "Technology awards": 1
+      },
+      "dominant_subject_share": 0.4,
+      "diagnostic": "mixed",
+      "explanation": "Potentially mixed: 4 independent subject labels among 5 classifiable documents (Science and research=2, Public policy and governance=1, Technology awards=1, Finance and markets=1)."
+    },
+    {
+      "topic_id": 10,
+      "cluster_size": 6,
+      "classifiable_document_count": 4,
+      "independent_subject_counts": {
+        "AI model releases and capabilities": 2,
+        "Developer tools and AI agents": 1,
+        "Science and research": 1
+      },
+      "dominant_subject_share": 0.5,
+      "diagnostic": "mixed",
+      "explanation": "Potentially mixed: 3 independent subject labels among 4 classifiable documents (AI model releases and capabilities=2, Developer tools and AI agents=1, Science and research=1)."
+    },
+    {
+      "topic_id": 11,
+      "cluster_size": 6,
+      "classifiable_document_count": 3,
+      "independent_subject_counts": {
+        "Cloud and computing infrastructure": 1,
+        "Developer tools and AI agents": 2
+      },
+      "dominant_subject_share": 0.6666666666666666,
+      "diagnostic": "possibly_mixed",
+      "explanation": "Some subject mixing is visible (Developer tools and AI agents=2, Cloud and computing infrastructure=1; dominant share 67%)."
+    },
+    {
+      "topic_id": 15,
+      "cluster_size": 5,
+      "classifiable_document_count": 4,
+      "independent_subject_counts": {
+        "AI model releases and capabilities": 1,
+        "Developer tools and AI agents": 1,
+        "Finance and markets": 2
+      },
+      "dominant_subject_share": 0.5,
+      "diagnostic": "mixed",
+      "explanation": "Potentially mixed: 3 independent subject labels among 4 classifiable documents (Finance and markets=2, AI model releases and capabilities=1, Developer tools and AI agents=1)."
+    }
+  ],
+  "possible_duplicate_pairs": [
+    {
+      "document_id_1": "df167648-64b7-49fc-ace2-a52620751fa4",
+      "document_id_2": "1a5b9d52-fc27-4303-b2f1-09e9b8f66ce8",
+      "title_1": "3 Dirt Cheap Artificial Intelligence (AI) Stocks to Load Up on Before 2027 - The Motley Fool",
+      "title_2": "3 Dirt Cheap Artificial Intelligence (AI) Stocks to Load Up on Before 2027 - Yahoo Finance",
+      "evidence": "Normalized title cores match after removing a probable publisher suffix.",
+      "similarity": 1.0
+    },
+    {
+      "document_id_1": "df167648-64b7-49fc-ace2-a52620751fa4",
+      "document_id_2": "66b043d3-847b-4a1f-b97d-d09ff0fc1cf7",
+      "title_1": "3 Dirt Cheap Artificial Intelligence (AI) Stocks to Load Up on Before 2027 - The Motley Fool",
+      "title_2": "3 Dirt Cheap Artificial Intelligence (AI) Stocks to Load Up on Before 2027 - The Globe and Mail",
+      "evidence": "Normalized title cores match after removing a probable publisher suffix.",
+      "similarity": 1.0
+    },
+    {
+      "document_id_1": "1a5b9d52-fc27-4303-b2f1-09e9b8f66ce8",
+      "document_id_2": "66b043d3-847b-4a1f-b97d-d09ff0fc1cf7",
+      "title_1": "3 Dirt Cheap Artificial Intelligence (AI) Stocks to Load Up on Before 2027 - Yahoo Finance",
+      "title_2": "3 Dirt Cheap Artificial Intelligence (AI) Stocks to Load Up on Before 2027 - The Globe and Mail",
+      "evidence": "Normalized title cores match after removing a probable publisher suffix.",
+      "similarity": 1.0
+    },
+    {
+      "document_id_1": "0ad838e3-2a1e-42f8-8a87-55f08963e65e",
+      "document_id_2": "419e0c46-7ebe-4755-b66d-c2d9447ada03",
+      "title_1": "A cyberattack using artificial intelligence targeted the EU in October, official says - Bozeman Daily Chronicle",
+      "title_2": "A cyberattack using artificial intelligence targeted the EU in October, official says - morning-times.com",
+      "evidence": "Title similarity only: token Jaccard 0.80, sequence similarity 0.90.",
+      "similarity": 0.9032
+    },
+    {
+      "document_id_1": "0ad838e3-2a1e-42f8-8a87-55f08963e65e",
+      "document_id_2": "9fac3d7f-dc9f-4883-bfe7-5d6d7195e541",
+      "title_1": "A cyberattack using artificial intelligence targeted the EU in October, official says - Bozeman Daily Chronicle",
+      "title_2": "A cyberattack using artificial intelligence targeted the EU in October, official says - eKathimerini.com",
+      "evidence": "Normalized title cores match after removing a probable publisher suffix.",
+      "similarity": 1.0
+    },
+    {
+      "document_id_1": "0ad838e3-2a1e-42f8-8a87-55f08963e65e",
+      "document_id_2": "4572ed41-5e3f-4af7-b10e-48c91719addc",
+      "title_1": "A cyberattack using artificial intelligence targeted the EU in October, official says - Bozeman Daily Chronicle",
+      "title_2": "A cyberattack using artificial intelligence targeted the EU in October, official says - WBAL-TV",
+      "evidence": "Title similarity only: token Jaccard 0.86, sequence similarity 0.95.",
+      "similarity": 0.9545
+    },
+    {
+      "document_id_1": "0ad838e3-2a1e-42f8-8a87-55f08963e65e",
+      "document_id_2": "20ae3a2e-0b0c-4271-bfb0-f2d5a6014dd6",
+      "title_1": "A cyberattack using artificial intelligence targeted the EU in October, official says - Bozeman Daily Chronicle",
+      "title_2": "A cyberattack using artificial intelligence targeted the EU in October, official says - ABC News - Breaking News, Latest News and Videos",
+      "evidence": "Title similarity only: token Jaccard 0.86, sequence similarity 0.95.",
+      "similarity": 0.9492
+    },
+    {
+      "document_id_1": "0ad838e3-2a1e-42f8-8a87-55f08963e65e",
+      "document_id_2": "f03a6645-d1dc-42a9-b93e-11b9a8e9a940",
+      "title_1": "A cyberattack using artificial intelligence targeted the EU in October, official says - Bozeman Daily Chronicle",
+      "title_2": "A cyberattack using artificial intelligence targeted the EU in October, official says - Boston Herald",
+      "evidence": "Normalized title cores match after removing a probable publisher suffix.",
+      "similarity": 1.0
+    },
+    {
+      "document_id_1": "419e0c46-7ebe-4755-b66d-c2d9447ada03",
+      "document_id_2": "9fac3d7f-dc9f-4883-bfe7-5d6d7195e541",
+      "title_1": "A cyberattack using artificial intelligence targeted the EU in October, official says - morning-times.com",
+      "title_2": "A cyberattack using artificial intelligence targeted the EU in October, official says - eKathimerini.com",
+      "evidence": "Title similarity only: token Jaccard 0.80, sequence similarity 0.90.",
+      "similarity": 0.9032
+    },
+    {
+      "document_id_1": "419e0c46-7ebe-4755-b66d-c2d9447ada03",
+      "document_id_2": "20ae3a2e-0b0c-4271-bfb0-f2d5a6014dd6",
+      "title_1": "A cyberattack using artificial intelligence targeted the EU in October, official says - morning-times.com",
+      "title_2": "A cyberattack using artificial intelligence targeted the EU in October, official says - ABC News - Breaking News, Latest News and Videos",
+      "evidence": "Title similarity only: token Jaccard 0.71, sequence similarity 0.90.",
+      "similarity": 0.9026
+    },
+    {
+      "document_id_1": "419e0c46-7ebe-4755-b66d-c2d9447ada03",
+      "document_id_2": "f03a6645-d1dc-42a9-b93e-11b9a8e9a940",
+      "title_1": "A cyberattack using artificial intelligence targeted the EU in October, official says - morning-times.com",
+      "title_2": "A cyberattack using artificial intelligence targeted the EU in October, official says - Boston Herald",
+      "evidence": "Title similarity only: token Jaccard 0.80, sequence similarity 0.90.",
+      "similarity": 0.9032
+    },
+    {
+      "document_id_1": "9fac3d7f-dc9f-4883-bfe7-5d6d7195e541",
+      "document_id_2": "4572ed41-5e3f-4af7-b10e-48c91719addc",
+      "title_1": "A cyberattack using artificial intelligence targeted the EU in October, official says - eKathimerini.com",
+      "title_2": "A cyberattack using artificial intelligence targeted the EU in October, official says - WBAL-TV",
+      "evidence": "Title similarity only: token Jaccard 0.86, sequence similarity 0.95.",
+      "similarity": 0.9545
+    },
+    {
+      "document_id_1": "9fac3d7f-dc9f-4883-bfe7-5d6d7195e541",
+      "document_id_2": "20ae3a2e-0b0c-4271-bfb0-f2d5a6014dd6",
+      "title_1": "A cyberattack using artificial intelligence targeted the EU in October, official says - eKathimerini.com",
+      "title_2": "A cyberattack using artificial intelligence targeted the EU in October, official says - ABC News - Breaking News, Latest News and Videos",
+      "evidence": "Title similarity only: token Jaccard 0.86, sequence similarity 0.95.",
+      "similarity": 0.9492
+    },
+    {
+      "document_id_1": "9fac3d7f-dc9f-4883-bfe7-5d6d7195e541",
+      "document_id_2": "f03a6645-d1dc-42a9-b93e-11b9a8e9a940",
+      "title_1": "A cyberattack using artificial intelligence targeted the EU in October, official says - eKathimerini.com",
+      "title_2": "A cyberattack using artificial intelligence targeted the EU in October, official says - Boston Herald",
+      "evidence": "Normalized title cores match after removing a probable publisher suffix.",
+      "similarity": 1.0
+    },
+    {
+      "document_id_1": "4572ed41-5e3f-4af7-b10e-48c91719addc",
+      "document_id_2": "20ae3a2e-0b0c-4271-bfb0-f2d5a6014dd6",
+      "title_1": "A cyberattack using artificial intelligence targeted the EU in October, official says - WBAL-TV",
+      "title_2": "A cyberattack using artificial intelligence targeted the EU in October, official says - ABC News - Breaking News, Latest News and Videos",
+      "evidence": "Title similarity only: token Jaccard 0.75, sequence similarity 0.93.",
+      "similarity": 0.9297
+    },
+    {
+      "document_id_1": "4572ed41-5e3f-4af7-b10e-48c91719addc",
+      "document_id_2": "f03a6645-d1dc-42a9-b93e-11b9a8e9a940",
+      "title_1": "A cyberattack using artificial intelligence targeted the EU in October, official says - WBAL-TV",
+      "title_2": "A cyberattack using artificial intelligence targeted the EU in October, official says - Boston Herald",
+      "evidence": "Title similarity only: token Jaccard 0.86, sequence similarity 0.95.",
+      "similarity": 0.9545
+    },
+    {
+      "document_id_1": "20ae3a2e-0b0c-4271-bfb0-f2d5a6014dd6",
+      "document_id_2": "f03a6645-d1dc-42a9-b93e-11b9a8e9a940",
+      "title_1": "A cyberattack using artificial intelligence targeted the EU in October, official says - ABC News - Breaking News, Latest News and Videos",
+      "title_2": "A cyberattack using artificial intelligence targeted the EU in October, official says - Boston Herald",
+      "evidence": "Title similarity only: token Jaccard 0.86, sequence similarity 0.95.",
+      "similarity": 0.9492
+    }
+  ],
+  "uncertain_cases": [
+    {
+      "document_id": "34614e52-434c-4ff5-bc83-ea1e4cd98761",
+      "title": "Mistral says its new model, Large 4, is the best open model for agentic coding and cyber defense - Fortune",
+      "topic_id": -1,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "noise",
+      "evidence": "Observed workbook text: title='Mistral says its new model, Large 4, is the best open model for agentic coding and cyber defense - Fortune' | description='Mistral says its new model, Large 4, is the best open model for agentic coding and cyber defense Fortune' | matched rule phrases=model; cyber defense; agentic",
+      "explanation": "topic_id is -1, so BERTopic assigned this document to noise and there is no cluster assignment to agree or disagree with. The independent title/description rule label is 'Ambiguous'. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "afe40a75-34d8-4620-a1b0-5ca26ba66b83",
+      "title": "Together AI Launches Together Compiler for Continual Optimization of Open Source AI Models - Business Wire",
+      "topic_id": -1,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "noise",
+      "evidence": "Observed workbook text: title='Together AI Launches Together Compiler for Continual Optimization of Open Source AI Models - Business Wire' | description='Together AI Launches Together Compiler for Continual Optimization of Open Source AI Models Business Wire' | matched rule phrases=models; business",
+      "explanation": "topic_id is -1, so BERTopic assigned this document to noise and there is no cluster assignment to agree or disagree with. The independent title/description rule label is 'Ambiguous'. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "d6ba804a-b73d-45d6-b6b2-31688d491380",
+      "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 - Anthropic",
+      "topic_id": -1,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "noise",
+      "evidence": "Observed workbook text: title='Introducing Claude Fable 5.2 and Claude Mythos 5.2 - Anthropic' | description='Introducing Claude Fable 5.2 and Claude Mythos 5.2 Anthropic' No configured subject phrase matched the available text.",
+      "explanation": "topic_id is -1, so BERTopic assigned this document to noise and there is no cluster assignment to agree or disagree with. The independent title/description rule label is 'Ambiguous'. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "0e24a7c5-59b9-435c-83e7-4d65c152a88b",
+      "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold - Google Cloud",
+      "topic_id": -1,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "noise",
+      "evidence": "Observed workbook text: title='GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold - Google Cloud' | description='GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold Google Cloud' | matched rule phrases=google cloud; agentic",
+      "explanation": "topic_id is -1, so BERTopic assigned this document to noise and there is no cluster assignment to agree or disagree with. The independent title/description rule label is 'Ambiguous'. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "95a9c450-c01a-482a-b788-ed662753db0e",
+      "title": "Clemson University to launch three new degree programs in artificial intelligence - Clemson News",
+      "topic_id": -1,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "noise",
+      "evidence": "Observed workbook text: title='Clemson University to launch three new degree programs in artificial intelligence - Clemson News' | description='Clemson University to launch three new degree programs in artificial intelligence Clemson News' | matched rule phrases=artificial intelligence",
+      "explanation": "topic_id is -1, so BERTopic assigned this document to noise and there is no cluster assignment to agree or disagree with. The independent title/description rule label is 'General AI'. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "0b838c90-f4c0-4cda-926c-3e6eb2240726",
+      "title": "Qwen 4 Launch: Alibaba Open-Source Promise in Doubt - shattered.io",
+      "topic_id": -1,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "noise",
+      "evidence": "Observed workbook text: title='Qwen 4 Launch: Alibaba Open-Source Promise in Doubt - shattered.io' | description='Qwen 4 Launch: Alibaba Open-Source Promise in Doubt shattered.io' No configured subject phrase matched the available text.",
+      "explanation": "topic_id is -1, so BERTopic assigned this document to noise and there is no cluster assignment to agree or disagree with. The independent title/description rule label is 'Ambiguous'. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "f951b2b5-85b1-4ad5-b608-946c8c0d0e53",
+      "title": "Introducing the Databricks AI Index: The state of enterprise AI tokenomics - Databricks",
+      "topic_id": -1,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "noise",
+      "evidence": "Observed workbook text: title='Introducing the Databricks AI Index: The state of enterprise AI tokenomics - Databricks' | description='Introducing the Databricks AI Index: The state of enterprise AI tokenomics Databricks' | matched rule phrases=enterprise ai; tokenomics",
+      "explanation": "topic_id is -1, so BERTopic assigned this document to noise and there is no cluster assignment to agree or disagree with. The independent title/description rule label is 'Ambiguous'. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "98597635-19e9-4544-af5a-ec8a20420feb",
+      "title": "AI-Powered Cyber Threats & Attack Trends | Unit 42 - Palo Alto Networks",
+      "topic_id": -1,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "noise",
+      "evidence": "Observed workbook text: title='AI-Powered Cyber Threats & Attack Trends | Unit 42 - Palo Alto Networks' | description='AI-Powered Cyber Threats & Attack Trends | Unit 42 Palo Alto Networks' | matched rule phrases=ai",
+      "explanation": "topic_id is -1, so BERTopic assigned this document to noise and there is no cluster assignment to agree or disagree with. The independent title/description rule label is 'General AI'. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "d515354a-ee2f-4fbd-af53-f95527b0108c",
+      "title": "Anthropic prices its IPO at $83 per share, valuing the artificial intelligence giant at 1.5 trillion - The Daily Reporter - Greenfield Indiana",
+      "topic_id": -1,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "noise",
+      "evidence": "Observed workbook text: title='Anthropic prices its IPO at $83 per share, valuing the artificial intelligence giant at 1.5 trillion - The Daily Reporter - Greenfield Indiana' | description='Anthropic prices its IPO at $83 per share, valuing the artificial intelligence giant at 1.5 trillion The Daily Reporter - Greenfield Indiana' | matched rule phrases=artificial intelligence",
+      "explanation": "topic_id is -1, so BERTopic assigned this document to noise and there is no cluster assignment to agree or disagree with. The independent title/description rule label is 'General AI'. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "2ce9b902-8871-4ec2-992b-1f76ab573ecd",
+      "title": "Artificial intelligence: loss scenarios and claims developments - Allianz Commercial",
+      "topic_id": -1,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "noise",
+      "evidence": "Observed workbook text: title='Artificial intelligence: loss scenarios and claims developments - Allianz Commercial' | description='Artificial intelligence: loss scenarios and claims developments Allianz Commercial' | matched rule phrases=artificial intelligence",
+      "explanation": "topic_id is -1, so BERTopic assigned this document to noise and there is no cluster assignment to agree or disagree with. The independent title/description rule label is 'General AI'. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "07538f87-33a1-43df-aa44-37151fadfaf5",
+      "title": "Data Availability for Artificial Intelligence and Engineering Biology - CSET | Center for Security and Emerging Technology",
+      "topic_id": -1,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "noise",
+      "evidence": "Observed workbook text: title='Data Availability for Artificial Intelligence and Engineering Biology - CSET | Center for Security and Emerging Technology' | description='Data Availability for Artificial Intelligence and Engineering Biology CSET | Center for Security and Emerging Technology' | matched rule phrases=artificial intelligence",
+      "explanation": "topic_id is -1, so BERTopic assigned this document to noise and there is no cluster assignment to agree or disagree with. The independent title/description rule label is 'General AI'. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "04c31807-9fe6-4fb7-be3c-7a4eea906145",
+      "title": "In the News: Candace Chou on St. Thomas’ New Master of Arts in Collaborative Intelligence - Newsroom | University of St. Thomas",
+      "topic_id": -1,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "noise",
+      "evidence": "Observed workbook text: title='In the News: Candace Chou on St. Thomas’ New Master of Arts in Collaborative Intelligence - Newsroom | University of St. Thomas' | description='In the News: Candace Chou on St. Thomas’ New Master of Arts in Collaborative Intelligence Newsroom | University of St. Thomas' No configured subject phrase matched the available text.",
+      "explanation": "topic_id is -1, so BERTopic assigned this document to noise and there is no cluster assignment to agree or disagree with. The independent title/description rule label is 'Ambiguous'. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "f792adcf-468b-40d7-b54a-ff51d85bf41b",
+      "title": "Mayor Kerry Thomson Declines to Sign Artificial Superintelligence Ordinance 2026-29 - City of Bloomington, Indiana (.gov)",
+      "topic_id": -1,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "noise",
+      "evidence": "Observed workbook text: title='Mayor Kerry Thomson Declines to Sign Artificial Superintelligence Ordinance 2026-29 - City of Bloomington, Indiana (.gov)' | description='Mayor Kerry Thomson Declines to Sign Artificial Superintelligence Ordinance 2026-29 City of Bloomington, Indiana (.gov)' No configured subject phrase matched the available text.",
+      "explanation": "topic_id is -1, so BERTopic assigned this document to noise and there is no cluster assignment to agree or disagree with. The independent title/description rule label is 'Ambiguous'. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "2c82fbbf-8bb4-4d48-aad5-b95ba76b826e",
+      "title": "Missouri S&T will soon offer the state’s first undergraduate degree in artificial intelligence - STLPR",
+      "topic_id": -1,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "noise",
+      "evidence": "Observed workbook text: title='Missouri S&T will soon offer the state’s first undergraduate degree in artificial intelligence - STLPR' | description='Missouri S&T will soon offer the state’s first undergraduate degree in artificial intelligence STLPR' | matched rule phrases=artificial intelligence",
+      "explanation": "topic_id is -1, so BERTopic assigned this document to noise and there is no cluster assignment to agree or disagree with. The independent title/description rule label is 'General AI'. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "f5b82f42-df48-4f8b-9307-ad0ab97dc740",
+      "title": "Rep. George Whitesides leads new bipartisan House artificial intelligence caucus - Los Angeles Daily News",
+      "topic_id": -1,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "noise",
+      "evidence": "Observed workbook text: title='Rep. George Whitesides leads new bipartisan House artificial intelligence caucus - Los Angeles Daily News' | description='Rep. George Whitesides leads new bipartisan House artificial intelligence caucus Los Angeles Daily News' | matched rule phrases=artificial intelligence",
+      "explanation": "topic_id is -1, so BERTopic assigned this document to noise and there is no cluster assignment to agree or disagree with. The independent title/description rule label is 'General AI'. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "46f8f8fd-8cf7-4899-9ad9-9d1dd1a66b56",
+      "title": "Governor Hochul Breaks Ground on Permanent Empire AI Supercomputing Center, Marking Major Milestone in New York’s National Leadership in Using Artificial Intelligence for the Public Good - Governor Kathy Hochul (.gov)",
+      "topic_id": -1,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "noise",
+      "evidence": "Observed workbook text: title='Governor Hochul Breaks Ground on Permanent Empire AI Supercomputing Center, Marking Major Milestone in New York’s National Leadership in Using Artificial Intelligence for the Public Good - Governor Kathy Hochul (.gov)' | description='Governor Hochul Breaks Ground on Permanent Empire AI Supercomputing Center, Marking Major Milestone in New York’s National Leadership in Using Artificial Intelligence for the Public Good Governor Kathy Hochul (.gov)' | matched rule phrases=artificial intelligence; ai",
+      "explanation": "topic_id is -1, so BERTopic assigned this document to noise and there is no cluster assignment to agree or disagree with. The independent title/description rule label is 'General AI'. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "d50c789f-451c-4675-8ea7-9d98aab1eb17",
+      "title": "AI Powered Virtual Assistant: Working, Examples, and Trends - Simplilearn.com",
+      "topic_id": -1,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "noise",
+      "evidence": "Observed workbook text: title='AI Powered Virtual Assistant: Working, Examples, and Trends - Simplilearn.com' | description='AI Powered Virtual Assistant: Working, Examples, and Trends Simplilearn.com' | matched rule phrases=ai",
+      "explanation": "topic_id is -1, so BERTopic assigned this document to noise and there is no cluster assignment to agree or disagree with. The independent title/description rule label is 'General AI'. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "6c2a5655-39ef-4f5c-bd8a-bf2183580c99",
+      "title": "Despite AI breakthroughs, math majors say human thinking is important - Yale Daily News",
+      "topic_id": 0,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Despite AI breakthroughs, math majors say human thinking is important - Yale Daily News' | description='Despite AI breakthroughs, math majors say human thinking is important Yale Daily News' | matched rule phrases=math majors; breakthroughs; human thinking",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "ee2d9e8e-65ec-45bd-b147-589c39406ac8",
+      "title": "Jews are having the wrong conversation about artificial intelligence - eJewishPhilanthropy",
+      "topic_id": 0,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Jews are having the wrong conversation about artificial intelligence - eJewishPhilanthropy' | description='Jews are having the wrong conversation about artificial intelligence eJewishPhilanthropy' | matched rule phrases=artificial intelligence",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "6de0ac7f-ba91-4c1b-ac12-ebd20e3f33df",
+      "title": "Larson: AI’s math breakthroughs are a warning — pause the AI race now - Brown Daily Herald",
+      "topic_id": 0,
+      "independent_subject": "Science and research",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Larson: AI’s math breakthroughs are a warning — pause the AI race now - Brown Daily Herald' | description='Larson: AI’s math breakthroughs are a warning — pause the AI race now Brown Daily Herald' | matched rule phrases=breakthroughs",
+      "explanation": "The independent subject label is 'Science and research', but the cluster is mixed: Potentially mixed: 5 independent subject labels among 16 classifiable documents (Education and learning=6, Science and research=5, Society, ethics, and human impacts=3, Public policy and governance=1, Film and entertainment=1). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "7b6b6414-701c-4f21-8f75-5ca4e9498805",
+      "title": "What role can artificial intelligence play in education? - Central Michigan University",
+      "topic_id": 0,
+      "independent_subject": "Education and learning",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='What role can artificial intelligence play in education? - Central Michigan University' | description='What role can artificial intelligence play in education? Central Michigan University' | matched rule phrases=education",
+      "explanation": "The independent subject label is 'Education and learning', but the cluster is mixed: Potentially mixed: 5 independent subject labels among 16 classifiable documents (Education and learning=6, Science and research=5, Society, ethics, and human impacts=3, Public policy and governance=1, Film and entertainment=1). Title/description terms also overlap with BERTopic keywords: university; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "9cd0b173-c6c3-463f-9c35-3d2743776ce5",
+      "title": "Artificial intelligence (AI) for schoolwork - Britannica",
+      "topic_id": 0,
+      "independent_subject": "Education and learning",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Artificial intelligence (AI) for schoolwork - Britannica' | description='Artificial intelligence (AI) for schoolwork Britannica' | matched rule phrases=schoolwork",
+      "explanation": "The independent subject label is 'Education and learning', but the cluster is mixed: Potentially mixed: 5 independent subject labels among 16 classifiable documents (Education and learning=6, Science and research=5, Society, ethics, and human impacts=3, Public policy and governance=1, Film and entertainment=1). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "570f534e-38c2-41a9-be56-f64ebb64796d",
+      "title": "APA offers new guidance as artificial intelligence use at work expands - American Psychological Association (APA)",
+      "topic_id": 0,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='APA offers new guidance as artificial intelligence use at work expands - American Psychological Association (APA)' | description='APA offers new guidance as artificial intelligence use at work expands American Psychological Association (APA)' | matched rule phrases=artificial intelligence",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "915eed5d-c278-43c6-bbb2-d4ace26ab393",
+      "title": "How to Build an Artificial Intelligence Revolution for All - Time Magazine",
+      "topic_id": 0,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='How to Build an Artificial Intelligence Revolution for All - Time Magazine' | description='How to Build an Artificial Intelligence Revolution for All Time Magazine' | matched rule phrases=artificial intelligence",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "23ceea1d-1db3-42f0-9aff-cc52cbc4cf0e",
+      "title": "98 per cent of scientists expect AI to accelerate scientific discoveries, OpenAI study finds - ANI News",
+      "topic_id": 0,
+      "independent_subject": "Science and research",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='98 per cent of scientists expect AI to accelerate scientific discoveries, OpenAI study finds - ANI News' | description='98 per cent of scientists expect AI to accelerate scientific discoveries, OpenAI study finds ANI News' | matched rule phrases=scientific; study finds; scientific discoveries",
+      "explanation": "The independent subject label is 'Science and research', but the cluster is mixed: Potentially mixed: 5 independent subject labels among 16 classifiable documents (Education and learning=6, Science and research=5, Society, ethics, and human impacts=3, Public policy and governance=1, Film and entertainment=1). Title/description terms also overlap with BERTopic keywords: discoveries; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "cff83854-6f7b-4ce1-98f6-a7e020935f19",
+      "title": "AI could bring a decade of scientific discoveries within three years, OpenAI study finds - ET Enterprise AI",
+      "topic_id": 0,
+      "independent_subject": "Science and research",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='AI could bring a decade of scientific discoveries within three years, OpenAI study finds - ET Enterprise AI' | description='AI could bring a decade of scientific discoveries within three years, OpenAI study finds ET Enterprise AI' | matched rule phrases=scientific; study finds; scientific discoveries",
+      "explanation": "The independent subject label is 'Science and research', but the cluster is mixed: Potentially mixed: 5 independent subject labels among 16 classifiable documents (Education and learning=6, Science and research=5, Society, ethics, and human impacts=3, Public policy and governance=1, Film and entertainment=1). Title/description terms also overlap with BERTopic keywords: discoveries; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "068abd5d-8f38-41ac-b3b3-e1fa7e701eb7",
+      "title": "A New Classroom Use for Artificial Intelligence: Grade the Chat, Not Just the Answer - EdSurge",
+      "topic_id": 0,
+      "independent_subject": "Education and learning",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='A New Classroom Use for Artificial Intelligence: Grade the Chat, Not Just the Answer - EdSurge' | description='A New Classroom Use for Artificial Intelligence: Grade the Chat, Not Just the Answer EdSurge' | matched rule phrases=classroom",
+      "explanation": "The independent subject label is 'Education and learning', but the cluster is mixed: Potentially mixed: 5 independent subject labels among 16 classifiable documents (Education and learning=6, Science and research=5, Society, ethics, and human impacts=3, Public policy and governance=1, Film and entertainment=1). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "4f019a5a-c83b-40e3-a34a-80c83050c075",
+      "title": "Artificial Intelligence and Human Rights: Protecting Human Dignity in the Age of AI - UNESCO",
+      "topic_id": 0,
+      "independent_subject": "Public policy and governance",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Artificial Intelligence and Human Rights: Protecting Human Dignity in the Age of AI - UNESCO' | description='Artificial Intelligence and Human Rights: Protecting Human Dignity in the Age of AI UNESCO' | matched rule phrases=human rights",
+      "explanation": "The independent subject label is 'Public policy and governance', but the cluster is mixed: Potentially mixed: 5 independent subject labels among 16 classifiable documents (Education and learning=6, Science and research=5, Society, ethics, and human impacts=3, Public policy and governance=1, Film and entertainment=1). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "32b0a46f-8b55-4210-83de-caafb8b67c85",
+      "title": "Why Artificial Intelligence May Never Be Truly Conscious, No Matter How Smart It Gets - ZME Science",
+      "topic_id": 0,
+      "independent_subject": "Science and research",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Why Artificial Intelligence May Never Be Truly Conscious, No Matter How Smart It Gets - ZME Science' | description='Why Artificial Intelligence May Never Be Truly Conscious, No Matter How Smart It Gets ZME Science' | matched rule phrases=science",
+      "explanation": "The independent subject label is 'Science and research', but the cluster is mixed: Potentially mixed: 5 independent subject labels among 16 classifiable documents (Education and learning=6, Science and research=5, Society, ethics, and human impacts=3, Public policy and governance=1, Film and entertainment=1). Title/description terms also overlap with BERTopic keywords: science; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "bc8746c6-a61c-48c5-a5f5-be617b234daf",
+      "title": "Artificial intelligence and moral readiness - Chicago Catholic",
+      "topic_id": 0,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Artificial intelligence and moral readiness - Chicago Catholic' | description='Artificial intelligence and moral readiness Chicago Catholic' | matched rule phrases=artificial intelligence",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "f43cc592-155e-4b95-9f38-b9f31aac658f",
+      "title": "AI in African education: Benefits, risks & policy solutions - World Economic Forum",
+      "topic_id": 0,
+      "independent_subject": "Education and learning",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='AI in African education: Benefits, risks & policy solutions - World Economic Forum' | description='AI in African education: Benefits, risks & policy solutions World Economic Forum' | matched rule phrases=education",
+      "explanation": "The independent subject label is 'Education and learning', but the cluster is mixed: Potentially mixed: 5 independent subject labels among 16 classifiable documents (Education and learning=6, Science and research=5, Society, ethics, and human impacts=3, Public policy and governance=1, Film and entertainment=1). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "993184ba-75c0-4e24-91f9-a4da39ee4a5c",
+      "title": "AI is changing the world. College of Computing and Artificial Intelligence wants to help decide how - The Daily Cardinal",
+      "topic_id": 0,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='AI is changing the world. College of Computing and Artificial Intelligence wants to help decide how - The Daily Cardinal' | description='AI is changing the world. College of Computing and Artificial Intelligence wants to help decide how The Daily Cardinal' | matched rule phrases=artificial intelligence; ai",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "8f2e9410-52b7-48ee-8162-9c81176fecec",
+      "title": "SBA pushes to enact printing initiative before finals, implement new artificial intelligence exam guidelines - The GW Hatchet",
+      "topic_id": 0,
+      "independent_subject": "Education and learning",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='SBA pushes to enact printing initiative before finals, implement new artificial intelligence exam guidelines - The GW Hatchet' | description='SBA pushes to enact printing initiative before finals, implement new artificial intelligence exam guidelines The GW Hatchet' | matched rule phrases=exam",
+      "explanation": "The independent subject label is 'Education and learning', but the cluster is mixed: Potentially mixed: 5 independent subject labels among 16 classifiable documents (Education and learning=6, Science and research=5, Society, ethics, and human impacts=3, Public policy and governance=1, Film and entertainment=1). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "ab343285-cf6a-4be3-bc65-de86704d32c4",
+      "title": "What parents should know as children turn to artificial intelligence for emotional support - 9NEWS",
+      "topic_id": 0,
+      "independent_subject": "Society, ethics, and human impacts",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='What parents should know as children turn to artificial intelligence for emotional support - 9NEWS' | description='What parents should know as children turn to artificial intelligence for emotional support 9NEWS' | matched rule phrases=children",
+      "explanation": "The independent subject label is 'Society, ethics, and human impacts', but the cluster is mixed: Potentially mixed: 5 independent subject labels among 16 classifiable documents (Education and learning=6, Science and research=5, Society, ethics, and human impacts=3, Public policy and governance=1, Film and entertainment=1). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "c167bf07-e9b4-4470-9fa0-36312346725a",
+      "title": "In Print: ‘Korean Studies in the Artificial Intelligence Era’ - Purdue University",
+      "topic_id": 0,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='In Print: ‘Korean Studies in the Artificial Intelligence Era’ - Purdue University' | description='In Print: ‘Korean Studies in the Artificial Intelligence Era’ Purdue University' | matched rule phrases=artificial intelligence",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: university; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "e3be8ce4-f537-4bc9-ae4f-5f365495141a",
+      "title": "Science After Super Intelligence - Nautilus | Science Connected",
+      "topic_id": 0,
+      "independent_subject": "Science and research",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Science After Super Intelligence - Nautilus | Science Connected' | description='Science After Super Intelligence Nautilus | Science Connected' | matched rule phrases=science",
+      "explanation": "The independent subject label is 'Science and research', but the cluster is mixed: Potentially mixed: 5 independent subject labels among 16 classifiable documents (Education and learning=6, Science and research=5, Society, ethics, and human impacts=3, Public policy and governance=1, Film and entertainment=1). Title/description terms also overlap with BERTopic keywords: science; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "e5cf3cb4-077b-4cd1-86e3-5ba27c2f392a",
+      "title": "Ending Violence Against Children: Risks and Opportunities of Artificial Intelligence - UN Media",
+      "topic_id": 0,
+      "independent_subject": "Society, ethics, and human impacts",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Ending Violence Against Children: Risks and Opportunities of Artificial Intelligence - UN Media' | description='Ending Violence Against Children: Risks and Opportunities of Artificial Intelligence UN Media' | matched rule phrases=children",
+      "explanation": "The independent subject label is 'Society, ethics, and human impacts', but the cluster is mixed: Potentially mixed: 5 independent subject labels among 16 classifiable documents (Education and learning=6, Science and research=5, Society, ethics, and human impacts=3, Public policy and governance=1, Film and entertainment=1). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "ae8e3393-c87e-4051-b912-ac2c13fade47",
+      "title": "AI needs a new vocabulary that takes into account the risk of humanizing artificial intelligence (AI) - Editor and Publisher",
+      "topic_id": 0,
+      "independent_subject": "Society, ethics, and human impacts",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='AI needs a new vocabulary that takes into account the risk of humanizing artificial intelligence (AI) - Editor and Publisher' | description='AI needs a new vocabulary that takes into account the risk of humanizing artificial intelligence (AI) Editor and Publisher' | matched rule phrases=humanizing",
+      "explanation": "The independent subject label is 'Society, ethics, and human impacts', but the cluster is mixed: Potentially mixed: 5 independent subject labels among 16 classifiable documents (Education and learning=6, Science and research=5, Society, ethics, and human impacts=3, Public policy and governance=1, Film and entertainment=1). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "4067022e-739d-44ca-9441-870a9fcc9d62",
+      "title": "Scholars consider how to use AI in education, without sacrificing learning - Johns Hopkins University",
+      "topic_id": 0,
+      "independent_subject": "Education and learning",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Scholars consider how to use AI in education, without sacrificing learning - Johns Hopkins University' | description='Scholars consider how to use AI in education, without sacrificing learning Johns Hopkins University' | matched rule phrases=education; learning",
+      "explanation": "The independent subject label is 'Education and learning', but the cluster is mixed: Potentially mixed: 5 independent subject labels among 16 classifiable documents (Education and learning=6, Science and research=5, Society, ethics, and human impacts=3, Public policy and governance=1, Film and entertainment=1). Title/description terms also overlap with BERTopic keywords: university; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "7c965d49-e4a9-42a9-b90c-138675699a80",
+      "title": "Van Hollen Puts AI at Center of His Challenge to Schumer - Time Magazine",
+      "topic_id": 0,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Van Hollen Puts AI at Center of His Challenge to Schumer - Time Magazine' | description='Van Hollen Puts AI at Center of His Challenge to Schumer Time Magazine' | matched rule phrases=ai",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "ca4c85c1-5997-4cfb-a98f-031609479245",
+      "title": "4K Steelbook of ‘A.I. — Artificial Intelligence’ Due Dec. 15 - Media Play News",
+      "topic_id": 0,
+      "independent_subject": "Film and entertainment",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='4K Steelbook of ‘A.I. — Artificial Intelligence’ Due Dec. 15 - Media Play News' | description='4K Steelbook of ‘A.I. — Artificial Intelligence’ Due Dec. 15 Media Play News' | matched rule phrases=steelbook",
+      "explanation": "The independent subject label is 'Film and entertainment', but the cluster is mixed: Potentially mixed: 5 independent subject labels among 16 classifiable documents (Education and learning=6, Science and research=5, Society, ethics, and human impacts=3, Public policy and governance=1, Film and entertainment=1). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "19e42f66-902b-4e87-b086-18b4d1387972",
+      "title": "10 Essential Software Engineer Skills - Coursera",
+      "topic_id": 1,
+      "independent_subject": "Technology careers and guides",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='10 Essential Software Engineer Skills - Coursera' | description='10 Essential Software Engineer Skills Coursera' | matched rule phrases=software engineer skills",
+      "explanation": "The independent subject label is 'Technology careers and guides', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 15 classifiable documents (Technology careers and guides=9, Cybersecurity=2, Web domains and hosting=2, Business and workplace adoption=2). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "210f85d7-8d17-49cb-9253-0788bbe78fb4",
+      "title": "What Can You Do With a Computer Science Degree? 10 In-Demand Fields - Coursera",
+      "topic_id": 1,
+      "independent_subject": "Technology careers and guides",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='What Can You Do With a Computer Science Degree? 10 In-Demand Fields - Coursera' | description='What Can You Do With a Computer Science Degree? 10 In-Demand Fields Coursera' | matched rule phrases=computer science degree; in-demand fields",
+      "explanation": "The independent subject label is 'Technology careers and guides', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 15 classifiable documents (Technology careers and guides=9, Cybersecurity=2, Web domains and hosting=2, Business and workplace adoption=2). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "ff1dac93-5d30-42b9-845f-9dfeba9952cc",
+      "title": "Top 12 Cybersecurity Trends to Watch in 2027 - Simplilearn.com",
+      "topic_id": 1,
+      "independent_subject": "Cybersecurity",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Top 12 Cybersecurity Trends to Watch in 2027 - Simplilearn.com' | description='Top 12 Cybersecurity Trends to Watch in 2027 Simplilearn.com' | matched rule phrases=cybersecurity",
+      "explanation": "The independent subject label is 'Cybersecurity', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 15 classifiable documents (Technology careers and guides=9, Cybersecurity=2, Web domains and hosting=2, Business and workplace adoption=2). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "d212ff09-746d-437b-bd89-729030e0557d",
+      "title": "10 Most Popular Programming Certifications for 2027 - Simplilearn.com",
+      "topic_id": 1,
+      "independent_subject": "Technology careers and guides",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='10 Most Popular Programming Certifications for 2027 - Simplilearn.com' | description='10 Most Popular Programming Certifications for 2027 Simplilearn.com' | matched rule phrases=programming certifications",
+      "explanation": "The independent subject label is 'Technology careers and guides', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 15 classifiable documents (Technology careers and guides=9, Cybersecurity=2, Web domains and hosting=2, Business and workplace adoption=2). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "8454abb3-1561-45c3-9fe7-7fc68be04d65",
+      "title": "5 data management and analytics trends to watch for in 2027 - TechTarget",
+      "topic_id": 1,
+      "independent_subject": "Technology careers and guides",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='5 data management and analytics trends to watch for in 2027 - TechTarget' | description='5 data management and analytics trends to watch for in 2027 TechTarget' | matched rule phrases=analytics trends",
+      "explanation": "The independent subject label is 'Technology careers and guides', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 15 classifiable documents (Technology careers and guides=9, Cybersecurity=2, Web domains and hosting=2, Business and workplace adoption=2). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "e8dfb14d-2ebc-48e0-bc5d-715c7274cd00",
+      "title": "Best Programming Languages to Learn in 2027 - Simplilearn.com",
+      "topic_id": 1,
+      "independent_subject": "Technology careers and guides",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Best Programming Languages to Learn in 2027 - Simplilearn.com' | description='Best Programming Languages to Learn in 2027 Simplilearn.com' | matched rule phrases=best programming languages",
+      "explanation": "The independent subject label is 'Technology careers and guides', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 15 classifiable documents (Technology careers and guides=9, Cybersecurity=2, Web domains and hosting=2, Business and workplace adoption=2). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "9f6afc8c-0230-4f63-b429-cb0ad2dff26a",
+      "title": "6 Technology Trends That Will Transform The World In The Next Decade - Forbes",
+      "topic_id": 1,
+      "independent_subject": "Technology careers and guides",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='6 Technology Trends That Will Transform The World In The Next Decade - Forbes' | description='6 Technology Trends That Will Transform The World In The Next Decade Forbes' | matched rule phrases=technology trends",
+      "explanation": "The independent subject label is 'Technology careers and guides', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 15 classifiable documents (Technology careers and guides=9, Cybersecurity=2, Web domains and hosting=2, Business and workplace adoption=2). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "7b4c1dac-143f-46aa-ad72-b0d8adedeccd",
+      "title": "Highest Paying Tech Jobs in 2027: Top 25 Roles to Consider - Simplilearn.com",
+      "topic_id": 1,
+      "independent_subject": "Technology careers and guides",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Highest Paying Tech Jobs in 2027: Top 25 Roles to Consider - Simplilearn.com' | description='Highest Paying Tech Jobs in 2027: Top 25 Roles to Consider Simplilearn.com' | matched rule phrases=tech jobs; highest paying tech jobs",
+      "explanation": "The independent subject label is 'Technology careers and guides', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 15 classifiable documents (Technology careers and guides=9, Cybersecurity=2, Web domains and hosting=2, Business and workplace adoption=2). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "c241e581-f61b-467b-a6e9-8d8ba40d1170",
+      "title": "Best Budgeting Apps Of 2026: Tested And Ranked - Forbes",
+      "topic_id": 1,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Best Budgeting Apps Of 2026: Tested And Ranked - Forbes' | description='Best Budgeting Apps Of 2026: Tested And Ranked Forbes' No configured subject phrase matched the available text.",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: apps; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "1767cb8a-0ee3-49f7-8549-6e1a439ad65e",
+      "title": "Top 10 Trends in Cybersecurity - Pace University",
+      "topic_id": 1,
+      "independent_subject": "Cybersecurity",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Top 10 Trends in Cybersecurity - Pace University' | description='Top 10 Trends in Cybersecurity Pace University' | matched rule phrases=cybersecurity",
+      "explanation": "The independent subject label is 'Cybersecurity', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 15 classifiable documents (Technology careers and guides=9, Cybersecurity=2, Web domains and hosting=2, Business and workplace adoption=2). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "645f84ff-3c99-4c0a-bc88-76a365389a73",
+      "title": "Best Hosting for Developers in 2026: 10 Top Picks Compared - Memeburn",
+      "topic_id": 1,
+      "independent_subject": "Web domains and hosting",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Best Hosting for Developers in 2026: 10 Top Picks Compared - Memeburn' | description='Best Hosting for Developers in 2026: 10 Top Picks Compared Memeburn' | matched rule phrases=hosting for developers",
+      "explanation": "The independent subject label is 'Web domains and hosting', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 15 classifiable documents (Technology careers and guides=9, Cybersecurity=2, Web domains and hosting=2, Business and workplace adoption=2). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "c7ec41ee-f705-49a2-8309-364cd5adaa6e",
+      "title": "Top AI App Developers (2026) - Business of Apps",
+      "topic_id": 1,
+      "independent_subject": "Business and workplace adoption",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Top AI App Developers (2026) - Business of Apps' | description='Top AI App Developers (2026) Business of Apps' | matched rule phrases=business",
+      "explanation": "The independent subject label is 'Business and workplace adoption', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 15 classifiable documents (Technology careers and guides=9, Cybersecurity=2, Web domains and hosting=2, Business and workplace adoption=2). Title/description terms also overlap with BERTopic keywords: apps; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "b7295241-cc1a-41f5-9975-bbbf1e35b463",
+      "title": "Google Play unveils the best apps, games, and books of 2026 - blog.google",
+      "topic_id": 1,
+      "independent_subject": "Technology careers and guides",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Google Play unveils the best apps, games, and books of 2026 - blog.google' | description='Google Play unveils the best apps, games, and books of 2026 blog.google' | matched rule phrases=best apps",
+      "explanation": "The independent subject label is 'Technology careers and guides', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 15 classifiable documents (Technology careers and guides=9, Cybersecurity=2, Web domains and hosting=2, Business and workplace adoption=2). Title/description terms also overlap with BERTopic keywords: apps; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "636c1cf8-20ca-4d2e-8d78-83cfe3ece441",
+      "title": "Best domain extensions for startups in 2026 - Hostinger",
+      "topic_id": 1,
+      "independent_subject": "Web domains and hosting",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Best domain extensions for startups in 2026 - Hostinger' | description='Best domain extensions for startups in 2026 Hostinger' | matched rule phrases=domain extensions",
+      "explanation": "The independent subject label is 'Web domains and hosting', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 15 classifiable documents (Technology careers and guides=9, Cybersecurity=2, Web domains and hosting=2, Business and workplace adoption=2). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "288a0749-9ff7-47cd-aaef-8b3192a1b8b9",
+      "title": "10 Best AI App Builders for Business in 2026, Ranked - Analytics Insight",
+      "topic_id": 1,
+      "independent_subject": "Business and workplace adoption",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='10 Best AI App Builders for Business in 2026, Ranked - Analytics Insight' | description='10 Best AI App Builders for Business in 2026, Ranked Analytics Insight' | matched rule phrases=business",
+      "explanation": "The independent subject label is 'Business and workplace adoption', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 15 classifiable documents (Technology careers and guides=9, Cybersecurity=2, Web domains and hosting=2, Business and workplace adoption=2). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "455551ee-9c8c-46f6-9c15-bf3fb5ba9ca3",
+      "title": "The Data Is the Target - CSET | Center for Security and Emerging Technology",
+      "topic_id": 1,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='The Data Is the Target - CSET | Center for Security and Emerging Technology' | description='The Data Is the Target CSET | Center for Security and Emerging Technology' No configured subject phrase matched the available text.",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "52215d15-9ff7-4024-93dd-f47890c281e7",
+      "title": "Top strategic technology trends in software engineering for 2026 and beyond - ET CIO",
+      "topic_id": 1,
+      "independent_subject": "Technology careers and guides",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Top strategic technology trends in software engineering for 2026 and beyond - ET CIO' | description='Top strategic technology trends in software engineering for 2026 and beyond ET CIO' | matched rule phrases=technology trends",
+      "explanation": "The independent subject label is 'Technology careers and guides', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 15 classifiable documents (Technology careers and guides=9, Cybersecurity=2, Web domains and hosting=2, Business and workplace adoption=2). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "8ad88419-63fe-496d-be1b-c1298801d653",
+      "title": "Prior Authorization in Medicaid: Regulating Artificial Intelligence - National Health Law Program",
+      "topic_id": 2,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Prior Authorization in Medicaid: Regulating Artificial Intelligence - National Health Law Program' | description='Prior Authorization in Medicaid: Regulating Artificial Intelligence National Health Law Program' | matched rule phrases=artificial intelligence",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "71740e33-318c-4b7b-846c-706efffe4750",
+      "title": "UC experts head to Washington, D.C., to discuss AI applications in Parkinson’s care, research - University of Cincinnati",
+      "topic_id": 2,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='UC experts head to Washington, D.C., to discuss AI applications in Parkinson’s care, research - University of Cincinnati' | description='UC experts head to Washington, D.C., to discuss AI applications in Parkinson’s care, research University of Cincinnati' | matched rule phrases=parkinson; research",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: experts; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "5910c7bc-459f-4506-b76d-5929eb2a6e03",
+      "title": "Artificial intelligence for antibiotic discovery and design - Nature",
+      "topic_id": 2,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Artificial intelligence for antibiotic discovery and design - Nature' | description='Artificial intelligence for antibiotic discovery and design Nature' | matched rule phrases=artificial intelligence",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: discovery; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "352459c9-c56e-4c4b-b9e8-6d71758d4773",
+      "title": "AI asked ‘better questions’ than KPMG accountants in first audit - AFR",
+      "topic_id": 2,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='AI asked ‘better questions’ than KPMG accountants in first audit - AFR' | description='AI asked ‘better questions’ than KPMG accountants in first audit AFR' | matched rule phrases=ai",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "de28e325-2aa0-4d67-ba6b-4b55e42de9ae",
+      "title": "Researchers Examine Artificial Intelligence Applications and Governance Challenges Across Financial Systems - Bioengineer.org",
+      "topic_id": 2,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Researchers Examine Artificial Intelligence Applications and Governance Challenges Across Financial Systems - Bioengineer.org' | description='Researchers Examine Artificial Intelligence Applications and Governance Challenges Across Financial Systems Bioengineer.org' | matched rule phrases=financial; governance; researchers",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: systems, governance, financial; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "0698f921-4dd7-428c-8723-5816cc9e7743",
+      "title": "Artificial Intelligence Enhances Mendelian Randomization Frameworks for Oncology Causal Inference - Bioengineer.org",
+      "topic_id": 2,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Artificial Intelligence Enhances Mendelian Randomization Frameworks for Oncology Causal Inference - Bioengineer.org' | description='Artificial Intelligence Enhances Mendelian Randomization Frameworks for Oncology Causal Inference Bioengineer.org' | matched rule phrases=artificial intelligence",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "78aee699-a451-4627-9738-de4bf4371a26",
+      "title": "Orthopedic Artificial Intelligence Shifts Focus Toward External Validation and Workflow Integration - Bioengineer.org",
+      "topic_id": 2,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Orthopedic Artificial Intelligence Shifts Focus Toward External Validation and Workflow Integration - Bioengineer.org' | description='Orthopedic Artificial Intelligence Shifts Focus Toward External Validation and Workflow Integration Bioengineer.org' | matched rule phrases=artificial intelligence",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "5fbd578f-a8de-40b8-a931-64f5f7ad5ceb",
+      "title": "Researchers Examine How Artificial Intelligence Could Reshape Clinical Evidence Production Systems - Bioengineer.org",
+      "topic_id": 2,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Researchers Examine How Artificial Intelligence Could Reshape Clinical Evidence Production Systems - Bioengineer.org' | description='Researchers Examine How Artificial Intelligence Could Reshape Clinical Evidence Production Systems Bioengineer.org' | matched rule phrases=clinical; researchers",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: systems, production; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "74465232-178b-4b9d-b83f-0774b1e11911",
+      "title": "Judge questions use of AI in police reports as Gilbert police defend practice - AZ Family",
+      "topic_id": 2,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Judge questions use of AI in police reports as Gilbert police defend practice - AZ Family' | description='Judge questions use of AI in police reports as Gilbert police defend practice AZ Family' | matched rule phrases=ai",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "79d67053-8d0e-4382-a75d-44c30d522fe5",
+      "title": "Managed NVIDIA Dynamo on Amazon SageMaker HyperPod Inference | Artificial Intelligence - Amazon Web Services (AWS)",
+      "topic_id": 3,
+      "independent_subject": "Cloud and computing infrastructure",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Managed NVIDIA Dynamo on Amazon SageMaker HyperPod Inference | Artificial Intelligence - Amazon Web Services (AWS)' | description='Managed NVIDIA Dynamo on Amazon SageMaker HyperPod Inference | Artificial Intelligence Amazon Web Services (AWS)' | matched rule phrases=amazon sagemaker",
+      "explanation": "The independent subject label is 'Cloud and computing infrastructure', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 10 classifiable documents (Cloud and computing infrastructure=7, AI model releases and capabilities=1, Science and research=1, Business and workplace adoption=1). Title/description terms also overlap with BERTopic keywords: nvidia, inference; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "85425176-0d39-40fe-b235-3b285648f0b6",
+      "title": "Private certificate authority support in Amazon Bedrock AgentCore Identity | Amazon Web Services - Amazon Web Services (AWS)",
+      "topic_id": 3,
+      "independent_subject": "Cloud and computing infrastructure",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Private certificate authority support in Amazon Bedrock AgentCore Identity | Amazon Web Services - Amazon Web Services (AWS)' | description='Private certificate authority support in Amazon Bedrock AgentCore Identity | Amazon Web Services Amazon Web Services (AWS)' | matched rule phrases=amazon bedrock",
+      "explanation": "The independent subject label is 'Cloud and computing infrastructure', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 10 classifiable documents (Cloud and computing infrastructure=7, AI model releases and capabilities=1, Science and research=1, Business and workplace adoption=1). Title/description terms also overlap with BERTopic keywords: support; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "e77d0697-ccc5-467e-b595-a93ac55a7c3d",
+      "title": "Introducing the Amazon SageMaker JumpStart Model Leaderboard - Amazon Web Services (AWS)",
+      "topic_id": 3,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Introducing the Amazon SageMaker JumpStart Model Leaderboard - Amazon Web Services (AWS)' | description='Introducing the Amazon SageMaker JumpStart Model Leaderboard Amazon Web Services (AWS)' | matched rule phrases=model; amazon sagemaker",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: introducing, model; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "5c8a9ef1-5d71-4484-b61f-27064b43628c",
+      "title": "Full Fine-Tuning (FFT) on SageMaker AI Serverless Model Customization | Amazon Web Services - Amazon Web Services (AWS)",
+      "topic_id": 3,
+      "independent_subject": "AI model releases and capabilities",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Full Fine-Tuning (FFT) on SageMaker AI Serverless Model Customization | Amazon Web Services - Amazon Web Services (AWS)' | description='Full Fine-Tuning (FFT) on SageMaker AI Serverless Model Customization | Amazon Web Services Amazon Web Services (AWS)' | matched rule phrases=model",
+      "explanation": "The independent subject label is 'AI model releases and capabilities', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 10 classifiable documents (Cloud and computing infrastructure=7, AI model releases and capabilities=1, Science and research=1, Business and workplace adoption=1). Title/description terms also overlap with BERTopic keywords: model; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "7f0fdbae-6a5e-4050-9cf0-81de54df1749",
+      "title": "Using NVIDIA Run:ai GPU Fractioning on Amazon EKS - Amazon Web Services (AWS)",
+      "topic_id": 3,
+      "independent_subject": "Cloud and computing infrastructure",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Using NVIDIA Run:ai GPU Fractioning on Amazon EKS - Amazon Web Services (AWS)' | description='Using NVIDIA Run:ai GPU Fractioning on Amazon EKS Amazon Web Services (AWS)' | matched rule phrases=gpu",
+      "explanation": "The independent subject label is 'Cloud and computing infrastructure', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 10 classifiable documents (Cloud and computing infrastructure=7, AI model releases and capabilities=1, Science and research=1, Business and workplace adoption=1). Title/description terms also overlap with BERTopic keywords: nvidia, gpu; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "56f69ce7-ccf0-4891-a74b-043dba8da26e",
+      "title": "Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod - Amazon Web Services (AWS)",
+      "topic_id": 3,
+      "independent_subject": "Cloud and computing infrastructure",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod - Amazon Web Services (AWS)' | description='Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod Amazon Web Services (AWS)' | matched rule phrases=amazon sagemaker",
+      "explanation": "The independent subject label is 'Cloud and computing infrastructure', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 10 classifiable documents (Cloud and computing infrastructure=7, AI model releases and capabilities=1, Science and research=1, Business and workplace adoption=1). Title/description terms also overlap with BERTopic keywords: introducing, infrastructure; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "ddd18bc5-7295-4640-ad35-2fb6d3e2a957",
+      "title": "PolyAI Dialog-RSN-1 is now on Amazon SageMaker JumpStart - Amazon Web Services (AWS)",
+      "topic_id": 3,
+      "independent_subject": "Cloud and computing infrastructure",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='PolyAI Dialog-RSN-1 is now on Amazon SageMaker JumpStart - Amazon Web Services (AWS)' | description='PolyAI Dialog-RSN-1 is now on Amazon SageMaker JumpStart Amazon Web Services (AWS)' | matched rule phrases=amazon sagemaker",
+      "explanation": "The independent subject label is 'Cloud and computing infrastructure', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 10 classifiable documents (Cloud and computing infrastructure=7, AI model releases and capabilities=1, Science and research=1, Business and workplace adoption=1). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "8e60c408-b8e7-4e9e-896d-b1b8cbc54161",
+      "title": "From learning to leaderboard: How Cisco upskilled 1,200 engineers in agentic AI with AWS AI League - Amazon Web Services (AWS)",
+      "topic_id": 3,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='From learning to leaderboard: How Cisco upskilled 1,200 engineers in agentic AI with AWS AI League - Amazon Web Services (AWS)' | description='From learning to leaderboard: How Cisco upskilled 1,200 engineers in agentic AI with AWS AI League Amazon Web Services (AWS)' | matched rule phrases=agentic; learning",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: learning; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "99a4be5b-6a0f-4576-a159-923e30c71cb7",
+      "title": "Optimize AI economics on Amazon Bedrock with Accenture’s sequenced approach - Amazon Web Services (AWS)",
+      "topic_id": 3,
+      "independent_subject": "Cloud and computing infrastructure",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Optimize AI economics on Amazon Bedrock with Accenture’s sequenced approach - Amazon Web Services (AWS)' | description='Optimize AI economics on Amazon Bedrock with Accenture’s sequenced approach Amazon Web Services (AWS)' | matched rule phrases=amazon bedrock",
+      "explanation": "The independent subject label is 'Cloud and computing infrastructure', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 10 classifiable documents (Cloud and computing infrastructure=7, AI model releases and capabilities=1, Science and research=1, Business and workplace adoption=1). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "71b9d70d-1a8f-459c-a167-ad0ce5798bc6",
+      "title": "Inside Amazon Connect Talent: The science of structured AI interviews - Amazon Web Services (AWS)",
+      "topic_id": 3,
+      "independent_subject": "Science and research",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Inside Amazon Connect Talent: The science of structured AI interviews - Amazon Web Services (AWS)' | description='Inside Amazon Connect Talent: The science of structured AI interviews Amazon Web Services (AWS)' | matched rule phrases=science",
+      "explanation": "The independent subject label is 'Science and research', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 10 classifiable documents (Cloud and computing infrastructure=7, AI model releases and capabilities=1, Science and research=1, Business and workplace adoption=1). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "176e7c0e-534a-4339-9c47-10f4eee74a83",
+      "title": "Run your whole selling business in AWS Quick - Amazon Web Services (AWS)",
+      "topic_id": 3,
+      "independent_subject": "Business and workplace adoption",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Run your whole selling business in AWS Quick - Amazon Web Services (AWS)' | description='Run your whole selling business in AWS Quick Amazon Web Services (AWS)' | matched rule phrases=business",
+      "explanation": "The independent subject label is 'Business and workplace adoption', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 10 classifiable documents (Cloud and computing infrastructure=7, AI model releases and capabilities=1, Science and research=1, Business and workplace adoption=1). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "b37d54bd-9ddb-42b5-bd91-b2adb1d338fd",
+      "title": "Use Kimi Code CLI with models on Amazon Bedrock - Amazon Web Services (AWS)",
+      "topic_id": 3,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Use Kimi Code CLI with models on Amazon Bedrock - Amazon Web Services (AWS)' | description='Use Kimi Code CLI with models on Amazon Bedrock Amazon Web Services (AWS)' | matched rule phrases=models; amazon bedrock; code cli",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: code, kimi; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "27ded71c-6fec-4ec3-8aee-e621c5084003",
+      "title": "Amazon SageMaker Inference: 2026 launches in review, part 2 - Amazon Web Services (AWS)",
+      "topic_id": 3,
+      "independent_subject": "Cloud and computing infrastructure",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Amazon SageMaker Inference: 2026 launches in review, part 2 - Amazon Web Services (AWS)' | description='Amazon SageMaker Inference: 2026 launches in review, part 2 Amazon Web Services (AWS)' | matched rule phrases=amazon sagemaker",
+      "explanation": "The independent subject label is 'Cloud and computing infrastructure', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 10 classifiable documents (Cloud and computing infrastructure=7, AI model releases and capabilities=1, Science and research=1, Business and workplace adoption=1). Title/description terms also overlap with BERTopic keywords: inference; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "a05a69a3-0d0e-427d-a386-9417edb156fa",
+      "title": "Artificial Intelligence: Why are traditional industries adopting it? - BBC",
+      "topic_id": 4,
+      "independent_subject": "Business and workplace adoption",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Artificial Intelligence: Why are traditional industries adopting it? - BBC' | description='Artificial Intelligence: Why are traditional industries adopting it? BBC' | matched rule phrases=traditional industries",
+      "explanation": "The independent subject label is 'Business and workplace adoption', but the cluster is mixed: Potentially mixed: 3 independent subject labels among 5 classifiable documents (Business and workplace adoption=3, Science and research=1, Finance and markets=1). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "583f60d0-7bf8-4168-b6ab-8d1d819341af",
+      "title": "Artificial Intelligence. Original Advantage. - Deloitte",
+      "topic_id": 4,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Artificial Intelligence. Original Advantage. - Deloitte' | description='Artificial Intelligence. Original Advantage. Deloitte' | matched rule phrases=artificial intelligence",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: advantage; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "4ac32c01-8530-4051-839c-4f8ca7acbb2d",
+      "title": "Artificial intelligence and the economy - Brookings",
+      "topic_id": 4,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Artificial intelligence and the economy - Brookings' | description='Artificial intelligence and the economy Brookings' | matched rule phrases=artificial intelligence",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "30708e8d-580e-4982-95cb-6ecefab1e0ba",
+      "title": "SMX Targets Industrial Breakthroughs With New Artificial Intelligence Platform - The Des Moines Register",
+      "topic_id": 4,
+      "independent_subject": "Science and research",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='SMX Targets Industrial Breakthroughs With New Artificial Intelligence Platform - The Des Moines Register' | description='SMX Targets Industrial Breakthroughs With New Artificial Intelligence Platform The Des Moines Register' | matched rule phrases=breakthroughs",
+      "explanation": "The independent subject label is 'Science and research', but the cluster is mixed: Potentially mixed: 3 independent subject labels among 5 classifiable documents (Business and workplace adoption=3, Science and research=1, Finance and markets=1). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "a1b535db-7fd4-4f5f-a441-149abf0e4e87",
+      "title": "Artificial Intelligence and Labor Market Reallocation - Federal Reserve Bank of San Francisco",
+      "topic_id": 4,
+      "independent_subject": "Finance and markets",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Artificial Intelligence and Labor Market Reallocation - Federal Reserve Bank of San Francisco' | description='Artificial Intelligence and Labor Market Reallocation Federal Reserve Bank of San Francisco' | matched rule phrases=labor market",
+      "explanation": "The independent subject label is 'Finance and markets', but the cluster is mixed: Potentially mixed: 3 independent subject labels among 5 classifiable documents (Business and workplace adoption=3, Science and research=1, Finance and markets=1). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "349dc896-f791-4f5c-b67d-f9ed53387cd7",
+      "title": "Artificial intelligence, humans & sinkholes: What could go wrong? - Manteca Bulletin",
+      "topic_id": 4,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Artificial intelligence, humans & sinkholes: What could go wrong? - Manteca Bulletin' | description='Artificial intelligence, humans & sinkholes: What could go wrong? Manteca Bulletin' | matched rule phrases=artificial intelligence",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: wrong; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "3e49dd11-a9cc-46fa-92a3-7c0694af4990",
+      "title": "OPINION | BOX: Artificial Intelligence has good and bad aspects - The McDonald County Press",
+      "topic_id": 4,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='OPINION | BOX: Artificial Intelligence has good and bad aspects - The McDonald County Press' | description='OPINION | BOX: Artificial Intelligence has good and bad aspects The McDonald County Press' | matched rule phrases=artificial intelligence",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: good; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "505ee36c-c356-4340-837c-011e2c8641b9",
+      "title": "Artificial intelligence is already in your business - but is your business protected? - Gold Mountain California News",
+      "topic_id": 4,
+      "independent_subject": "Business and workplace adoption",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Artificial intelligence is already in your business - but is your business protected? - Gold Mountain California News' | description='Artificial intelligence is already in your business - but is your business protected? Gold Mountain California News' | matched rule phrases=business",
+      "explanation": "The independent subject label is 'Business and workplace adoption', but the cluster is mixed: Potentially mixed: 3 independent subject labels among 5 classifiable documents (Business and workplace adoption=3, Science and research=1, Finance and markets=1). Title/description terms also overlap with BERTopic keywords: business; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "c77c0747-5e33-4da9-8c69-0fb2c538d410",
+      "title": "Lloyds Bank shares learnings from doing artificial intelligence at scale - Computer Weekly",
+      "topic_id": 4,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Lloyds Bank shares learnings from doing artificial intelligence at scale - Computer Weekly' | description='Lloyds Bank shares learnings from doing artificial intelligence at scale Computer Weekly' | matched rule phrases=artificial intelligence",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: computer; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "699586bf-3be6-4a8b-826b-3613f80f1ce3",
+      "title": "Holiday Shopping Scams Get Smarter With Artificial Intelligence - North Forty News",
+      "topic_id": 4,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Holiday Shopping Scams Get Smarter With Artificial Intelligence - North Forty News' | description='Holiday Shopping Scams Get Smarter With Artificial Intelligence North Forty News' | matched rule phrases=artificial intelligence",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: scams; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "3f913b0e-d196-43ea-98f9-bf80e48e5968",
+      "title": "Last Word: How Artificial Intelligence Is Making Arkansas Business Internationally Competitive - Arkansas Money & Politics",
+      "topic_id": 4,
+      "independent_subject": "Business and workplace adoption",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Last Word: How Artificial Intelligence Is Making Arkansas Business Internationally Competitive - Arkansas Money & Politics' | description='Last Word: How Artificial Intelligence Is Making Arkansas Business Internationally Competitive Arkansas Money & Politics' | matched rule phrases=business",
+      "explanation": "The independent subject label is 'Business and workplace adoption', but the cluster is mixed: Potentially mixed: 3 independent subject labels among 5 classifiable documents (Business and workplace adoption=3, Science and research=1, Finance and markets=1). Title/description terms also overlap with BERTopic keywords: business; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "0aa88fa6-c737-4ccb-899f-94bfe72884a5",
+      "title": "Building the Infrastructure Behind Medical Breakthroughs - Georgia Institute of Technology",
+      "topic_id": 5,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Building the Infrastructure Behind Medical Breakthroughs - Georgia Institute of Technology' | description='Building the Infrastructure Behind Medical Breakthroughs Georgia Institute of Technology' | matched rule phrases=medical; breakthroughs",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: breakthroughs; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "cf999bc5-b95f-4174-b711-d54fe659b1ab",
+      "title": "Singapore updates AI strategy with aim to contribute globally valuable breakthroughs - Singapore Economic Development Board (EDB)",
+      "topic_id": 5,
+      "independent_subject": "Science and research",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Singapore updates AI strategy with aim to contribute globally valuable breakthroughs - Singapore Economic Development Board (EDB)' | description='Singapore updates AI strategy with aim to contribute globally valuable breakthroughs Singapore Economic Development Board (EDB)' | matched rule phrases=breakthroughs",
+      "explanation": "The independent subject label is 'Science and research', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 5 classifiable documents (Science and research=2, Public policy and governance=1, Technology awards=1, Finance and markets=1). Title/description terms also overlap with BERTopic keywords: breakthroughs, updates, economic; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "6e1452ef-ba6d-4da5-b649-14a7279441a2",
+      "title": "UKRI invests in 20 Turing AI Fellows to strengthen UK capability - UK Research and Innovation (UKRI)",
+      "topic_id": 5,
+      "independent_subject": "Science and research",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='UKRI invests in 20 Turing AI Fellows to strengthen UK capability - UK Research and Innovation (UKRI)' | description='UKRI invests in 20 Turing AI Fellows to strengthen UK capability UK Research and Innovation (UKRI)' | matched rule phrases=research",
+      "explanation": "The independent subject label is 'Science and research', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 5 classifiable documents (Science and research=2, Public policy and governance=1, Technology awards=1, Finance and markets=1). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "bd849e6b-925b-4ac9-b205-63521f2c4da7",
+      "title": "APEC Promo Answers Era's Question: Why Does China Lead Global Tech? - TMX Newsfile",
+      "topic_id": 5,
+      "independent_subject": "Public policy and governance",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title=\"APEC Promo Answers Era's Question: Why Does China Lead Global Tech? - TMX Newsfile\" | description=\"APEC Promo Answers Era's Question: Why Does China Lead Global Tech? TMX Newsfile\" | matched rule phrases=apec",
+      "explanation": "The independent subject label is 'Public policy and governance', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 5 classifiable documents (Science and research=2, Public policy and governance=1, Technology awards=1, Finance and markets=1). Title/description terms also overlap with BERTopic keywords: does; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "077633c0-eb85-4e75-bfe1-0cdcaf148e14",
+      "title": "The Once and Future Guilds - The Foundation for American Innovation",
+      "topic_id": 5,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='The Once and Future Guilds - The Foundation for American Innovation' | description='The Once and Future Guilds The Foundation for American Innovation' No configured subject phrase matched the available text.",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: american; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "79b8ce18-a60b-4b64-a0c4-42552fca2367",
+      "title": "Anthropic founders see AI accelerating medical breakthroughs, improving everyday lives as company rings Nasdaq - CNBC TV18",
+      "topic_id": 5,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Anthropic founders see AI accelerating medical breakthroughs, improving everyday lives as company rings Nasdaq - CNBC TV18' | description='Anthropic founders see AI accelerating medical breakthroughs, improving everyday lives as company rings Nasdaq CNBC TV18' | matched rule phrases=medical; breakthroughs",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: breakthroughs, anthropic, everyday; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "b4a6eed9-8b69-4183-8b32-26a2c5e26f87",
+      "title": "20th ICT Awards honours winners - news.gov.hk",
+      "topic_id": 5,
+      "independent_subject": "Technology awards",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='20th ICT Awards honours winners - news.gov.hk' | description='20th ICT Awards honours winners news.gov.hk' | matched rule phrases=ict awards",
+      "explanation": "The independent subject label is 'Technology awards', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 5 classifiable documents (Science and research=2, Public policy and governance=1, Technology awards=1, Finance and markets=1). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "6e923bdf-2042-425c-9ea6-eeb9419493c9",
+      "title": "As Anthropic IPO debuts, founders see AI accelerating medical breakthroughs, transforming lives - Livemint",
+      "topic_id": 5,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='As Anthropic IPO debuts, founders see AI accelerating medical breakthroughs, transforming lives - Livemint' | description='As Anthropic IPO debuts, founders see AI accelerating medical breakthroughs, transforming lives Livemint' | matched rule phrases=medical; breakthroughs",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: breakthroughs, anthropic; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "b0bd4e5b-97e0-4b99-a6ca-0a37238fe50b",
+      "title": "BHG Financial Celebrates 25 Years of Innovation with Women in Technology Panel and Donates to Girls Who Code - Newswire",
+      "topic_id": 5,
+      "independent_subject": "Finance and markets",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='BHG Financial Celebrates 25 Years of Innovation with Women in Technology Panel and Donates to Girls Who Code - Newswire' | description='BHG Financial Celebrates 25 Years of Innovation with Women in Technology Panel and Donates to Girls Who Code Newswire' | matched rule phrases=financial",
+      "explanation": "The independent subject label is 'Finance and markets', but the cluster is mixed: Potentially mixed: 4 independent subject labels among 5 classifiable documents (Science and research=2, Public policy and governance=1, Technology awards=1, Finance and markets=1). Title/description terms also overlap with BERTopic keywords: financial; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "ae59c292-e297-4f65-b47d-a842d5c701d5",
+      "title": "Introducing Images 2.6 I n t r o d u c i n g I m a g e s 2 6 - OpenAI",
+      "topic_id": 7,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Introducing Images 2.6 I n t r o d u c i n g I m a g e s 2 6 - OpenAI' | description='Introducing Images 2.6 I n t r o d u c i n g I m a g e s 2 6 OpenAI' No configured subject phrase matched the available text.",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "61876ac4-726e-4499-8b96-18fe0d05e56f",
+      "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team - Cloudflare Blog",
+      "topic_id": 7,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team - Cloudflare Blog' | description='An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team Cloudflare Blog' | matched rule phrases=ai",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: blog; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "40bdfe0a-8a2d-4e13-8d9e-58c5e85914ca",
+      "title": "Cloudflare Opens Clairic Weights: 27B Costs 2.4x the 9B - FourWeekMBA",
+      "topic_id": 7,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Cloudflare Opens Clairic Weights: 27B Costs 2.4x the 9B - FourWeekMBA' | description='Cloudflare Opens Clairic Weights: 27B Costs 2.4x the 9B FourWeekMBA' No configured subject phrase matched the available text.",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: weights; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "1f2bedc0-486c-47a1-b392-fde40f22dbaa",
+      "title": "Local authorities warn of AI-powered scams ahead of the holidays - KOLD",
+      "topic_id": 8,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Local authorities warn of AI-powered scams ahead of the holidays - KOLD' | description='Local authorities warn of AI-powered scams ahead of the holidays KOLD' | matched rule phrases=ai",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: local; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "bc572099-e059-4738-b2fd-2a80ff8a48ac",
+      "title": "PODCAST: Where the artificial intelligence boom goes next - Reuters",
+      "topic_id": 9,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='PODCAST: Where the artificial intelligence boom goes next - Reuters' | description='PODCAST: Where the artificial intelligence boom goes next Reuters' | matched rule phrases=artificial intelligence",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "750fdab5-f41c-4633-99b8-01916a12821d",
+      "title": "A.I. Has Changed How We Talk. Here Are the Words You Need to Know. - The New York Times",
+      "topic_id": 9,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='A.I. Has Changed How We Talk. Here Are the Words You Need to Know. - The New York Times' | description='A.I. Has Changed How We Talk. Here Are the Words You Need to Know. The New York Times' | matched rule phrases=a i",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: times, know; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "de39e126-d203-4a44-b2b3-61d05e094c4a",
+      "title": "Tech experts say recent outages could be tied to artificial intelligence updates - WLWT",
+      "topic_id": 9,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Tech experts say recent outages could be tied to artificial intelligence updates - WLWT' | description='Tech experts say recent outages could be tied to artificial intelligence updates WLWT' | matched rule phrases=artificial intelligence",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: tech, updates, experts; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "b1abc129-a6fe-4b73-a47c-bf186cce59e9",
+      "title": "Google is disrupting itself with its embrace of artificial intelligence - The Seattle Times",
+      "topic_id": 9,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Google is disrupting itself with its embrace of artificial intelligence - The Seattle Times' | description='Google is disrupting itself with its embrace of artificial intelligence The Seattle Times' | matched rule phrases=artificial intelligence",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: times, google; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "24684c1a-ce9b-44a9-8a18-d9f128cb3d1e",
+      "title": "U.S. bishops hear update on Church’s efforts to address AI - EWTN News",
+      "topic_id": 9,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='U.S. bishops hear update on Church’s efforts to address AI - EWTN News' | description='U.S. bishops hear update on Church’s efforts to address AI EWTN News' | matched rule phrases=ai",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: hear; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "c95d0a8f-cdb4-46c7-8b98-fedf8d137c7a",
+      "title": "The ‘new norm’: How AI is driving mass tech outages - Politico",
+      "topic_id": 9,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='The ‘new norm’: How AI is driving mass tech outages - Politico' | description='The ‘new norm’: How AI is driving mass tech outages Politico' | matched rule phrases=ai",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: tech; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "fd47eacb-759e-4c69-a75c-f3a6435a3d50",
+      "title": "NVIDIA Releases Auto Ontology: An Open Semantic Layer That Grounds AI Agent SQL - MarkTechPost",
+      "topic_id": 10,
+      "independent_subject": "Developer tools and AI agents",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='NVIDIA Releases Auto Ontology: An Open Semantic Layer That Grounds AI Agent SQL - MarkTechPost' | description='NVIDIA Releases Auto Ontology: An Open Semantic Layer That Grounds AI Agent SQL MarkTechPost' | matched rule phrases=ai agent",
+      "explanation": "The independent subject label is 'Developer tools and AI agents', but the cluster is mixed: Potentially mixed: 3 independent subject labels among 4 classifiable documents (AI model releases and capabilities=2, Developer tools and AI agents=1, Science and research=1). Title/description terms also overlap with BERTopic keywords: agent, nvidia, releases, ai agent, marktechpost; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "635297ca-f688-4ea9-9c9f-c31f69e27497",
+      "title": "Introducing Our Smallest, Most Efficient Model: Muse Ember - Meta AI",
+      "topic_id": 10,
+      "independent_subject": "AI model releases and capabilities",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Introducing Our Smallest, Most Efficient Model: Muse Ember - Meta AI' | description='Introducing Our Smallest, Most Efficient Model: Muse Ember Meta AI' | matched rule phrases=model",
+      "explanation": "The independent subject label is 'AI model releases and capabilities', but the cluster is mixed: Potentially mixed: 3 independent subject labels among 4 classifiable documents (AI model releases and capabilities=2, Developer tools and AI agents=1, Science and research=1). Title/description terms also overlap with BERTopic keywords: model; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "044969b7-f6bb-4223-949c-262e6f9d9a13",
+      "title": "Meta releases Muse Ember, a new lightweight model for agent execution - TechCrunch",
+      "topic_id": 10,
+      "independent_subject": "AI model releases and capabilities",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Meta releases Muse Ember, a new lightweight model for agent execution - TechCrunch' | description='Meta releases Muse Ember, a new lightweight model for agent execution TechCrunch' | matched rule phrases=model",
+      "explanation": "The independent subject label is 'AI model releases and capabilities', but the cluster is mixed: Potentially mixed: 3 independent subject labels among 4 classifiable documents (AI model releases and capabilities=2, Developer tools and AI agents=1, Science and research=1). Title/description terms also overlap with BERTopic keywords: agent, releases, ai agent, model; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "678c021b-b009-42ec-be95-51fd6a1f7718",
+      "title": "Co-Designing Sparse Attention for Efficient Long-Context Inference | NVIDIA Technical Blog - NVIDIA Developer",
+      "topic_id": 10,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Co-Designing Sparse Attention for Efficient Long-Context Inference | NVIDIA Technical Blog - NVIDIA Developer' | description='Co-Designing Sparse Attention for Efficient Long-Context Inference | NVIDIA Technical Blog NVIDIA Developer' No configured subject phrase matched the available text.",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: nvidia; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "3a60dc0d-ca01-462e-9cce-c2b5d82ca5c8",
+      "title": "Murphy Research Releases Open-Source Parametric Neural Amp Modeling Technology - Lohud",
+      "topic_id": 10,
+      "independent_subject": "Science and research",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Murphy Research Releases Open-Source Parametric Neural Amp Modeling Technology - Lohud' | description='Murphy Research Releases Open-Source Parametric Neural Amp Modeling Technology Lohud' | matched rule phrases=research",
+      "explanation": "The independent subject label is 'Science and research', but the cluster is mixed: Potentially mixed: 3 independent subject labels among 4 classifiable documents (AI model releases and capabilities=2, Developer tools and AI agents=1, Science and research=1). Title/description terms also overlap with BERTopic keywords: releases; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "ac2b8403-8e0c-4328-aa97-cec813a4c236",
+      "title": "Linger Local AI Agent: 125B Model on a 12 GB GPU? - explainx.ai",
+      "topic_id": 10,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Linger Local AI Agent: 125B Model on a 12 GB GPU? - explainx.ai' | description='Linger Local AI Agent: 125B Model on a 12 GB GPU? explainx.ai' | matched rule phrases=model; gpu; ai agent",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: agent, ai agent, model, local, gpu; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "c26c818f-6062-4315-9430-32402531ae57",
+      "title": "Our newest TPUs: 8tx and 8i Max, built for the agentic era - blog.google",
+      "topic_id": 11,
+      "independent_subject": "Developer tools and AI agents",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Our newest TPUs: 8tx and 8i Max, built for the agentic era - blog.google' | description='Our newest TPUs: 8tx and 8i Max, built for the agentic era blog.google' | matched rule phrases=agentic",
+      "explanation": "The independent subject label is 'Developer tools and AI agents', but the cluster is possibly_mixed: Some subject mixing is visible (Developer tools and AI agents=2, Cloud and computing infrastructure=1; dominant share 67%). Title/description terms also overlap with BERTopic keywords: google, google cloud, agentic, newest; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "d6691411-de2f-42f7-813b-8ab6cda18b5d",
+      "title": "Gemini 4 Carbon is now available - blog.google",
+      "topic_id": 11,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Gemini 4 Carbon is now available - blog.google' | description='Gemini 4 Carbon is now available blog.google' No configured subject phrase matched the available text.",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: google, google cloud; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "a76b8673-7b6e-4fd9-bd29-24adf32bf9eb",
+      "title": "Introducing Gemini 4 Hydrogen for Agentic Workflows - blog.google",
+      "topic_id": 11,
+      "independent_subject": "Developer tools and AI agents",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Introducing Gemini 4 Hydrogen for Agentic Workflows - blog.google' | description='Introducing Gemini 4 Hydrogen for Agentic Workflows blog.google' | matched rule phrases=agentic",
+      "explanation": "The independent subject label is 'Developer tools and AI agents', but the cluster is possibly_mixed: Some subject mixing is visible (Developer tools and AI agents=2, Cloud and computing infrastructure=1; dominant share 67%). Title/description terms also overlap with BERTopic keywords: google, google cloud, agentic, introducing; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "cb564c2f-9b8c-4fb6-afd1-ac4df7fa744a",
+      "title": "What’s new with Google Data Cloud - Google Cloud",
+      "topic_id": 11,
+      "independent_subject": "Cloud and computing infrastructure",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='What’s new with Google Data Cloud - Google Cloud' | description='What’s new with Google Data Cloud Google Cloud' | matched rule phrases=google cloud",
+      "explanation": "The independent subject label is 'Cloud and computing infrastructure', but the cluster is possibly_mixed: Some subject mixing is visible (Developer tools and AI agents=2, Cloud and computing infrastructure=1; dominant share 67%). Title/description terms also overlap with BERTopic keywords: cloud, google, google cloud; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "9602eebd-aa02-44ae-9cbe-94b3c6a71c2e",
+      "title": "Gemini 4 Neon surfaces in Google Cloud billing and developer tools ahead of launch - Crypto Briefing",
+      "topic_id": 11,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Gemini 4 Neon surfaces in Google Cloud billing and developer tools ahead of launch - Crypto Briefing' | description='Gemini 4 Neon surfaces in Google Cloud billing and developer tools ahead of launch Crypto Briefing' | matched rule phrases=google cloud; developer tools",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: cloud, google, google cloud, developer tools, tools; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "6c2c46a5-6e68-4b7f-b86d-168eca7674ef",
+      "title": "Introducing Gemini 4 Neon - blog.google",
+      "topic_id": 11,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Introducing Gemini 4 Neon - blog.google' | description='Introducing Gemini 4 Neon blog.google' No configured subject phrase matched the available text.",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: google, google cloud, introducing; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "f80311da-201e-4a35-a9b2-5a87e85ef069",
+      "title": "The year ahead will be crunch time for artificial intelligence - The Economist",
+      "topic_id": 12,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='The year ahead will be crunch time for artificial intelligence - The Economist' | description='The year ahead will be crunch time for artificial intelligence The Economist' | matched rule phrases=artificial intelligence",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: crunch, ahead; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "fe5b32d3-4587-4a95-a122-4d1e0db2b1da",
+      "title": "IMF’s Georgieva at APEC: countries must “quickly prepare” for artificial intelligence - MercoPress",
+      "topic_id": 12,
+      "independent_subject": "Public policy and governance",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='IMF’s Georgieva at APEC: countries must “quickly prepare” for artificial intelligence - MercoPress' | description='IMF’s Georgieva at APEC: countries must “quickly prepare” for artificial intelligence MercoPress' | matched rule phrases=apec",
+      "explanation": "Other classifiable documents in topic 12 do not show a strong subject majority (Public policy and governance=2, Finance and markets=1); comparison remains ambiguous. Title/description terms also overlap with BERTopic keywords: apec; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "a3f866eb-a9c4-47da-8e3e-3f611a5e1d89",
+      "title": "Trump rejects 'globalist regulation' of artificial intelligence at APEC summit - TRT World",
+      "topic_id": 12,
+      "independent_subject": "Public policy and governance",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title=\"Trump rejects 'globalist regulation' of artificial intelligence at APEC summit - TRT World\" | description=\"Trump rejects 'globalist regulation' of artificial intelligence at APEC summit TRT World\" | matched rule phrases=regulation; apec",
+      "explanation": "Other classifiable documents in topic 12 do not show a strong subject majority (Public policy and governance=2, Finance and markets=1); comparison remains ambiguous. Title/description terms also overlap with BERTopic keywords: apec; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "f55e39d8-5ca9-44c4-9c9b-bfcc739c0f47",
+      "title": "Superpower State of the AI Market - Superpower Daily",
+      "topic_id": 12,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Superpower State of the AI Market - Superpower Daily' | description='Superpower State of the AI Market Superpower Daily' | matched rule phrases=ai",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: state; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "a7984662-a5fb-4aca-8f8c-7a3d474ea0ae",
+      "title": "Could Artificial Intelligence Decide the Outcome of the 2028 Presidential Election? - https://www.rnews.news/",
+      "topic_id": 12,
+      "independent_subject": "Public policy and governance",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Could Artificial Intelligence Decide the Outcome of the 2028 Presidential Election? - https://www.rnews.news/' | description='Could Artificial Intelligence Decide the Outcome of the 2028 Presidential Election? https://www.rnews.news/' | matched rule phrases=presidential election",
+      "explanation": "Other classifiable documents in topic 12 do not show a strong subject majority (Public policy and governance=2, Finance and markets=1); comparison remains ambiguous. Title/description terms also overlap with BERTopic keywords: decide; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "dad297af-e95a-43e2-93e1-9c5e5edbbe3e",
+      "title": "Windows 11 Collects Data on Coding Agents and Developer Tools You Use - news.lavx.hu",
+      "topic_id": 13,
+      "independent_subject": "Developer tools and AI agents",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Windows 11 Collects Data on Coding Agents and Developer Tools You Use - news.lavx.hu' | description='Windows 11 Collects Data on Coding Agents and Developer Tools You Use news.lavx.hu' | matched rule phrases=coding agents; developer tools",
+      "explanation": "The independent subject label is 'Developer tools and AI agents', but the cluster is insufficient_evidence: Only 2 of 6 documents received a clear rule-based label. Title/description terms also overlap with BERTopic keywords: tools, coding, agents, developer tools; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "8b2ddaed-9e69-4502-9102-d050ac93f1cf",
+      "title": "BlueFlag adds AI agent governance tools for developers - SecurityBrief New Zealand",
+      "topic_id": 13,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='BlueFlag adds AI agent governance tools for developers - SecurityBrief New Zealand' | description='BlueFlag adds AI agent governance tools for developers SecurityBrief New Zealand' | matched rule phrases=ai agent; governance",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: tools, ai agent, agent, developer tools, governance; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "d42f99e4-f7f1-4e51-9650-b77a9bd4f6f3",
+      "title": "Could Your Next Mini PC Double as an AI Workstation? - Digital Trends",
+      "topic_id": 13,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Could Your Next Mini PC Double as an AI Workstation? - Digital Trends' | description='Could Your Next Mini PC Double as an AI Workstation? Digital Trends' | matched rule phrases=ai",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "dfc5d65b-10e7-43a3-9421-9e9b1c7fb97f",
+      "title": "What Is Devin? The First AI Software Engineer - Simplilearn.com",
+      "topic_id": 13,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='What Is Devin? The First AI Software Engineer - Simplilearn.com' | description='What Is Devin? The First AI Software Engineer Simplilearn.com' | matched rule phrases=ai",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: engineer; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "b92b94d3-83af-4cbc-8b99-134cd297986e",
+      "title": "Intel and Microsoft: Building security for the AI PC, together - Intel",
+      "topic_id": 13,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Intel and Microsoft: Building security for the AI PC, together - Intel' | description='Intel and Microsoft: Building security for the AI PC, together Intel' | matched rule phrases=ai",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: microsoft, building; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "2af541b4-4781-4dd8-ad82-0df54b90cd03",
+      "title": "Apple is working on AI agent for device control, apps, browsing and coding - The Straits Times",
+      "topic_id": 13,
+      "independent_subject": "Developer tools and AI agents",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Apple is working on AI agent for device control, apps, browsing and coding - The Straits Times' | description='Apple is working on AI agent for device control, apps, browsing and coding The Straits Times' | matched rule phrases=ai agent",
+      "explanation": "The independent subject label is 'Developer tools and AI agents', but the cluster is insufficient_evidence: Only 2 of 6 documents received a clear rule-based label. Title/description terms also overlap with BERTopic keywords: ai agent, agent, coding; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "d4b79760-c20a-46a7-b652-91bd7a0d91f2",
+      "title": "Geoffrey Hinton - Britannica",
+      "topic_id": 14,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Geoffrey Hinton - Britannica' | description='Geoffrey Hinton Britannica' No configured subject phrase matched the available text.",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: britannica; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "680e11b8-df92-4bef-b12d-2bba3cf6868a",
+      "title": "National Lab Discovery Series: PermitAI™: Using Artificial Intelligence to Accelerate Environmental Reviews and Permitting - Department of Energy (.gov)",
+      "topic_id": 14,
+      "independent_subject": "Ambiguous",
+      "classification_status": "ambiguous",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='National Lab Discovery Series: PermitAI™: Using Artificial Intelligence to Accelerate Environmental Reviews and Permitting - Department of Energy (.gov)' | description='National Lab Discovery Series: PermitAI™: Using Artificial Intelligence to Accelerate Environmental Reviews and Permitting Department of Energy (.gov)' | matched rule phrases=department of energy; discovery series",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: energy gov, department, department energy, discovery, energy, accelerate; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "ab23e2b3-4341-4845-ab4b-cb1697333428",
+      "title": "Artificial Intelligence in Earth Science Data Systems - NASA Earthdata (.gov)",
+      "topic_id": 14,
+      "independent_subject": "Science and research",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Artificial Intelligence in Earth Science Data Systems - NASA Earthdata (.gov)' | description='Artificial Intelligence in Earth Science Data Systems NASA Earthdata (.gov)' | matched rule phrases=science",
+      "explanation": "The independent subject label is 'Science and research', but the cluster is insufficient_evidence: Only 2 of 5 documents received a clear rule-based label. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "e3ea21d8-f9bb-4830-b398-7f527a5fe45b",
+      "title": "AI Breakthrough: Automated Nutrient Deficiency Detection for Coffee Crops - CoffeeTalk Magazine",
+      "topic_id": 14,
+      "independent_subject": "Science and research",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='AI Breakthrough: Automated Nutrient Deficiency Detection for Coffee Crops - CoffeeTalk Magazine' | description='AI Breakthrough: Automated Nutrient Deficiency Detection for Coffee Crops CoffeeTalk Magazine' | matched rule phrases=breakthrough",
+      "explanation": "The independent subject label is 'Science and research', but the cluster is insufficient_evidence: Only 2 of 5 documents received a clear rule-based label. Title/description terms also overlap with BERTopic keywords: breakthrough; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "af1d315a-438c-4b9b-9cbf-102f0f3efe5e",
+      "title": "SFMTA approves $55 million contract with Hayden AI to use artificial intelligence to help ID parking, transit lane violations - ABC7 Bay Area",
+      "topic_id": 14,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='SFMTA approves $55 million contract with Hayden AI to use artificial intelligence to help ID parking, transit lane violations - ABC7 Bay Area' | description='SFMTA approves $55 million contract with Hayden AI to use artificial intelligence to help ID parking, transit lane violations ABC7 Bay Area' | matched rule phrases=artificial intelligence; ai",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "5c211afe-f1da-4a57-a7be-0f9df4f521c4",
+      "title": "Microsoft launches seven new MAI models at Ignite 2026 - Pasquale Pillitteri",
+      "topic_id": 15,
+      "independent_subject": "AI model releases and capabilities",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Microsoft launches seven new MAI models at Ignite 2026 - Pasquale Pillitteri' | description='Microsoft launches seven new MAI models at Ignite 2026 Pasquale Pillitteri' | matched rule phrases=models",
+      "explanation": "The independent subject label is 'AI model releases and capabilities', but the cluster is mixed: Potentially mixed: 3 independent subject labels among 4 classifiable documents (Finance and markets=2, AI model releases and capabilities=1, Developer tools and AI agents=1). Title/description terms also overlap with BERTopic keywords: launches, microsoft; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "24842bda-8876-4e28-821b-2e49b989fda8",
+      "title": "From Vibe Coding to Production Discipline: Gartner Predicts 60% Fewer Defects With AI Coding Harnesses by 2028 - CXOToday.com",
+      "topic_id": 15,
+      "independent_subject": "Developer tools and AI agents",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='From Vibe Coding to Production Discipline: Gartner Predicts 60% Fewer Defects With AI Coding Harnesses by 2028 - CXOToday.com' | description='From Vibe Coding to Production Discipline: Gartner Predicts 60% Fewer Defects With AI Coding Harnesses by 2028 CXOToday.com' | matched rule phrases=vibe coding; ai coding",
+      "explanation": "The independent subject label is 'Developer tools and AI agents', but the cluster is mixed: Potentially mixed: 3 independent subject labels among 4 classifiable documents (Finance and markets=2, AI model releases and capabilities=1, Developer tools and AI agents=1). Title/description terms also overlap with BERTopic keywords: coding, production, ai coding; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "c7e400ac-1b60-42d8-a9a6-bfe7f932d4d6",
+      "title": "Arrow Electronics showcases edge artificial intelligence systems at EdgeTech+ - Vietnam Investment Review - VIR",
+      "topic_id": 15,
+      "independent_subject": "Finance and markets",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='Arrow Electronics showcases edge artificial intelligence systems at EdgeTech+ - Vietnam Investment Review - VIR' | description='Arrow Electronics showcases edge artificial intelligence systems at EdgeTech+ Vietnam Investment Review - VIR' | matched rule phrases=investment",
+      "explanation": "The independent subject label is 'Finance and markets', but the cluster is mixed: Potentially mixed: 3 independent subject labels among 4 classifiable documents (Finance and markets=2, AI model releases and capabilities=1, Developer tools and AI agents=1). No informative title/description token overlap was found with the available BERTopic keywords; keyword absence alone does not establish a mismatch."
+    },
+    {
+      "document_id": "4d4ade75-a2d4-4768-ae0a-34243068af64",
+      "title": "New AI Index For Asset Management Launches - - Insurance Edge",
+      "topic_id": 15,
+      "independent_subject": "Finance and markets",
+      "classification_status": "classified",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title='New AI Index For Asset Management Launches - - Insurance Edge' | description='New AI Index For Asset Management Launches - Insurance Edge' | matched rule phrases=asset management",
+      "explanation": "The independent subject label is 'Finance and markets', but the cluster is mixed: Potentially mixed: 3 independent subject labels among 4 classifiable documents (Finance and markets=2, AI model releases and capabilities=1, Developer tools and AI agents=1). Title/description terms also overlap with BERTopic keywords: launches, ai index; keyword overlap is contextual evidence, not the independent classification answer."
+    },
+    {
+      "document_id": "ff20d50d-518a-4f67-aad5-1982a2ddc092",
+      "title": "Microsoft's new AI coder is gunning for Claude and ChatGPT. It's coming with a price advantage - Digital Trends",
+      "topic_id": 15,
+      "independent_subject": "General AI",
+      "classification_status": "broad",
+      "validation_status": "ambiguous",
+      "evidence": "Observed workbook text: title=\"Microsoft's new AI coder is gunning for Claude and ChatGPT. It's coming with a price advantage - Digital Trends\" | description=\"Microsoft's new AI coder is gunning for Claude and ChatGPT. It's coming with a price advantage Digital Trends\" | matched rule phrases=ai",
+      "explanation": "The title/description did not produce one sufficiently distinct independent rule label, so no assignment-fit conclusion is made. Title/description terms also overlap with BERTopic keywords: advantage, microsoft; keyword overlap is contextual evidence, not the independent classification answer."
+    }
+  ],
+  "research_safeguards": [
+    "Automated agreement is not human ground truth.",
+    "The script reports descriptive agreement/disagreement only.",
+    "No precision, recall, F1, or accuracy metrics are computed.",
+    "Evidence excerpts come only from the workbook title and description.",
+    "BERTopic keywords are contextual evidence and do not determine the subject label.",
+    "Existing human annotation and AI suggestion columns are preserved, not modified."
+  ],
+  "outputs": {
+    "csv": "independent_validation_results.csv",
+    "xlsx": "independent_validation_results.xlsx",
+    "json": "independent_validation_report.json"
+  }
+}

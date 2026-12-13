@@ -1,0 +1,205 @@
+{
+  "experiment": "Exploratory publication-frequency burst baseline",
+  "total_documents": 190,
+  "weekly_periods": [
+    "2026-10-19/2026-10-25",
+    "2026-10-26/2026-11-01",
+    "2026-11-02/2026-11-08",
+    "2026-11-09/2026-11-15",
+    "2026-11-16/2026-11-22"
+  ],
+  "baseline_periods": [
+    "2026-10-19/2026-10-25",
+    "2026-10-26/2026-11-01",
+    "2026-11-02/2026-11-08",
+    "2026-11-09/2026-11-15"
+  ],
+  "latest_period": "2026-11-16/2026-11-22",
+  "baseline_documents": 35,
+  "latest_period_documents": 155,
+  "smoothing_alpha": 0.5,
+  "comparison": "Document prevalence, latest week versus previous weeks",
+  "collection_limitation": "All documents were collected on 20 November 2026. Results are exploratory and cannot establish real-time trend growth.",
+  "top_increases": [
+    {
+      "keyword": "aws",
+      "baseline_documents": 0,
+      "latest_week_documents": 13,
+      "baseline_document_rate": 0.013888888888888888,
+      "latest_document_rate": 0.08653846153846154,
+      "rate_ratio": 6.231,
+      "log2_rate_ratio": 2.639
+    },
+    {
+      "keyword": "amazon",
+      "baseline_documents": 0,
+      "latest_week_documents": 13,
+      "baseline_document_rate": 0.013888888888888888,
+      "latest_document_rate": 0.08653846153846154,
+      "rate_ratio": 6.231,
+      "log2_rate_ratio": 2.639
+    },
+    {
+      "keyword": "amazon web",
+      "baseline_documents": 0,
+      "latest_week_documents": 13,
+      "baseline_document_rate": 0.013888888888888888,
+      "latest_document_rate": 0.08653846153846154,
+      "rate_ratio": 6.231,
+      "log2_rate_ratio": 2.639
+    },
+    {
+      "keyword": "services aws",
+      "baseline_documents": 0,
+      "latest_week_documents": 13,
+      "baseline_document_rate": 0.013888888888888888,
+      "latest_document_rate": 0.08653846153846154,
+      "rate_ratio": 6.231,
+      "log2_rate_ratio": 2.639
+    },
+    {
+      "keyword": "web",
+      "baseline_documents": 0,
+      "latest_week_documents": 13,
+      "baseline_document_rate": 0.013888888888888888,
+      "latest_document_rate": 0.08653846153846154,
+      "rate_ratio": 6.231,
+      "log2_rate_ratio": 2.639
+    },
+    {
+      "keyword": "web services",
+      "baseline_documents": 0,
+      "latest_week_documents": 13,
+      "baseline_document_rate": 0.013888888888888888,
+      "latest_document_rate": 0.08653846153846154,
+      "rate_ratio": 6.231,
+      "log2_rate_ratio": 2.639
+    },
+    {
+      "keyword": "services",
+      "baseline_documents": 0,
+      "latest_week_documents": 13,
+      "baseline_document_rate": 0.013888888888888888,
+      "latest_document_rate": 0.08653846153846154,
+      "rate_ratio": 6.231,
+      "log2_rate_ratio": 2.639
+    },
+    {
+      "keyword": "intelligence ai",
+      "baseline_documents": 0,
+      "latest_week_documents": 9,
+      "baseline_document_rate": 0.013888888888888888,
+      "latest_document_rate": 0.060897435897435896,
+      "rate_ratio": 4.385,
+      "log2_rate_ratio": 2.132
+    },
+    {
+      "keyword": "university",
+      "baseline_documents": 0,
+      "latest_week_documents": 7,
+      "baseline_document_rate": 0.013888888888888888,
+      "latest_document_rate": 0.04807692307692308,
+      "rate_ratio": 3.462,
+      "log2_rate_ratio": 1.791
+    },
+    {
+      "keyword": "use",
+      "baseline_documents": 0,
+      "latest_week_documents": 7,
+      "baseline_document_rate": 0.013888888888888888,
+      "latest_document_rate": 0.04807692307692308,
+      "rate_ratio": 3.462,
+      "log2_rate_ratio": 1.791
+    },
+    {
+      "keyword": "cyberattack",
+      "baseline_documents": 0,
+      "latest_week_documents": 7,
+      "baseline_document_rate": 0.013888888888888888,
+      "latest_document_rate": 0.04807692307692308,
+      "rate_ratio": 3.462,
+      "log2_rate_ratio": 1.791
+    },
+    {
+      "keyword": "bioengineer",
+      "baseline_documents": 0,
+      "latest_week_documents": 6,
+      "baseline_document_rate": 0.013888888888888888,
+      "latest_document_rate": 0.041666666666666664,
+      "rate_ratio": 3.0,
+      "log2_rate_ratio": 1.585
+    },
+    {
+      "keyword": "china",
+      "baseline_documents": 0,
+      "latest_week_documents": 6,
+      "baseline_document_rate": 0.013888888888888888,
+      "latest_document_rate": 0.041666666666666664,
+      "rate_ratio": 3.0,
+      "log2_rate_ratio": 1.585
+    },
+    {
+      "keyword": "intelligence targeted",
+      "baseline_documents": 0,
+      "latest_week_documents": 6,
+      "baseline_document_rate": 0.013888888888888888,
+      "latest_document_rate": 0.041666666666666664,
+      "rate_ratio": 3.0,
+      "log2_rate_ratio": 1.585
+    },
+    {
+      "keyword": "cyberattack using",
+      "baseline_documents": 0,
+      "latest_week_documents": 6,
+      "baseline_document_rate": 0.013888888888888888,
+      "latest_document_rate": 0.041666666666666664,
+      "rate_ratio": 3.0,
+      "log2_rate_ratio": 1.585
+    },
+    {
+      "keyword": "sagemaker",
+      "baseline_documents": 0,
+      "latest_week_documents": 6,
+      "baseline_document_rate": 0.013888888888888888,
+      "latest_document_rate": 0.041666666666666664,
+      "rate_ratio": 3.0,
+      "log2_rate_ratio": 1.585
+    },
+    {
+      "keyword": "october official",
+      "baseline_documents": 0,
+      "latest_week_documents": 6,
+      "baseline_document_rate": 0.013888888888888888,
+      "latest_document_rate": 0.041666666666666664,
+      "rate_ratio": 3.0,
+      "log2_rate_ratio": 1.585
+    },
+    {
+      "keyword": "official",
+      "baseline_documents": 0,
+      "latest_week_documents": 6,
+      "baseline_document_rate": 0.013888888888888888,
+      "latest_document_rate": 0.041666666666666664,
+      "rate_ratio": 3.0,
+      "log2_rate_ratio": 1.585
+    },
+    {
+      "keyword": "official says",
+      "baseline_documents": 0,
+      "latest_week_documents": 6,
+      "baseline_document_rate": 0.013888888888888888,
+      "latest_document_rate": 0.041666666666666664,
+      "rate_ratio": 3.0,
+      "log2_rate_ratio": 1.585
+    },
+    {
+      "keyword": "october",
+      "baseline_documents": 0,
+      "latest_week_documents": 6,
+      "baseline_document_rate": 0.013888888888888888,
+      "latest_document_rate": 0.041666666666666664,
+      "rate_ratio": 3.0,
+      "log2_rate_ratio": 1.585
+    }
+  ]
+}

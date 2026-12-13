@@ -1,0 +1,191 @@
+﻿document_id,source,title,published_at,topic_id,topic_probability
+25ef55a1-7897-4df6-bb24-c1b19135948f,google_news,"Valued at $4.65 Billion, Recursive Releases Its First Open-Source Model: An ""AI-Building-AI"" Sample Made in Four Months - BigGo Finance",2026-10-23T07:00:00+00:00,-1,0.0
+95f87c01-6bbe-4d02-90b1-245b0003128b,google_news,Liquid AI Releases LFM3: 6 Open-Weight 2B-Class Multimodal Models - MarkTechPost,2026-10-27T07:00:00+00:00,7,1.0
+9fcb1c0f-cf89-4f68-a295-acd236641cfa,google_news,"Mistral releases weights for its trillion-parameter AI model, targeting cybersecurity - TechCrunch",2026-10-29T07:00:00+00:00,-1,0.0
+34614e52-434c-4ff5-bc83-ea1e4cd98761,google_news,"Mistral says its new model, Large 4, is the best open model for agentic coding and cyber defense - Fortune",2026-10-29T07:00:00+00:00,-1,0.0
+fd47eacb-759e-4c69-a75c-f3a6435a3d50,google_news,NVIDIA Releases Auto Ontology: An Open Semantic Layer That Grounds AI Agent SQL - MarkTechPost,2026-11-01T07:00:00+00:00,10,1.0
+fdd36f8e-5d26-4d41-82da-fcb068022628,google_news,Progress on provable inference for large language models - Anthropic,2026-11-02T08:00:00+00:00,-1,0.0
+4d284814-b446-477a-9601-cb289be8a971,google_news,"Tencent Launches Hy4, Joining the Ranks of the World’s Leading Open-Source AI Models - Tencent",2026-11-04T08:00:00+00:00,7,0.6306869162470246
+ae59c292-e297-4f65-b47d-a842d5c701d5,google_news,Introducing Images 2.6 I n t r o d u c i n g I m a g e s 2 6 - OpenAI,2026-11-04T08:00:00+00:00,7,1.0
+afe40a75-34d8-4620-a1b0-5ca26ba66b83,google_news,Together AI Launches Together Compiler for Continual Optimization of Open Source AI Models - Business Wire,2026-11-04T08:00:00+00:00,-1,0.0
+ea56747e-b0f0-4a0f-9585-d8a93fab1a58,google_news,GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents - OpenAI,2026-11-05T08:00:00+00:00,-1,0.0
+635297ca-f688-4ea9-9c9f-c31f69e27497,google_news,"Introducing Our Smallest, Most Efficient Model: Muse Ember - Meta AI",2026-11-09T08:00:00+00:00,10,1.0
+d6ba804a-b73d-45d6-b6b2-31688d491380,google_news,Introducing Claude Fable 5.2 and Claude Mythos 5.2 - Anthropic,2026-11-09T08:00:00+00:00,-1,0.0
+044969b7-f6bb-4223-949c-262e6f9d9a13,google_news,"Meta releases Muse Ember, a new lightweight model for agent execution - TechCrunch",2026-11-09T08:00:00+00:00,10,1.0
+c26c818f-6062-4315-9430-32402531ae57,google_news,"Our newest TPUs: 8tx and 8i Max, built for the agentic era - blog.google",2026-11-09T08:00:00+00:00,11,0.9068041366820425
+d6691411-de2f-42f7-813b-8ab6cda18b5d,google_news,Gemini 4 Carbon is now available - blog.google,2026-11-10T08:00:00+00:00,11,1.0
+a76b8673-7b6e-4fd9-bd29-24adf32bf9eb,google_news,Introducing Gemini 4 Hydrogen for Agentic Workflows - blog.google,2026-11-12T08:00:00+00:00,11,1.0
+6c2a5655-39ef-4f5c-bd8a-bf2183580c99,google_news,"Despite AI breakthroughs, math majors say human thinking is important - Yale Daily News",2026-11-13T07:57:12+00:00,0,1.0
+19e42f66-902b-4e87-b086-18b4d1387972,google_news,10 Essential Software Engineer Skills - Coursera,2026-11-13T08:00:00+00:00,1,1.0
+d4b79760-c20a-46a7-b652-91bd7a0d91f2,google_news,Geoffrey Hinton - Britannica,2026-11-13T08:00:00+00:00,14,1.0
+cb564c2f-9b8c-4fb6-afd1-ac4df7fa744a,google_news,What’s new with Google Data Cloud - Google Cloud,2026-11-13T08:00:00+00:00,11,1.0
+210f85d7-8d17-49cb-9253-0788bbe78fb4,google_news,What Can You Do With a Computer Science Degree? 10 In-Demand Fields - Coursera,2026-11-13T08:00:00+00:00,1,0.842212043668709
+06bb03dc-f6e7-45ce-9300-280e3d5cbe8e,google_news,In-Demand AI Skills and Best AI Careers for 2027 - Simplilearn.com,2026-11-13T08:00:00+00:00,-1,0.0
+ff1dac93-5d30-42b9-845f-9dfeba9952cc,google_news,Top 12 Cybersecurity Trends to Watch in 2027 - Simplilearn.com,2026-11-13T08:00:00+00:00,1,0.7525908600774825
+d212ff09-746d-437b-bd89-729030e0557d,google_news,10 Most Popular Programming Certifications for 2027 - Simplilearn.com,2026-11-13T08:00:00+00:00,1,1.0
+ee2d9e8e-65ec-45bd-b147-589c39406ac8,google_news,Jews are having the wrong conversation about artificial intelligence - eJewishPhilanthropy,2026-11-13T10:45:00+00:00,0,1.0
+b5c811e8-7d4c-4d39-9089-d4fcbaa85312,google_news,Generative AI Trends 2026: Every Business Should Know - Nasscom,2026-11-13T11:13:12+00:00,-1,0.0
+2416c52f-4de3-4f9c-9609-656a61d65117,google_news,MedaSystems Demonstrates AI-Powered Breakthrough in Real-World Data Analysis - Business Wire,2026-11-13T13:15:00+00:00,-1,0.0
+680e11b8-df92-4bef-b12d-2bba3cf6868a,google_news,National Lab Discovery Series: PermitAI™: Using Artificial Intelligence to Accelerate Environmental Reviews and Permitting - Department of Energy (.gov),2026-11-13T17:08:36+00:00,14,1.0
+beed04fd-f712-4c3f-890e-65b433a31eb7,google_news,Artificial Intelligence for Nuclear Deterrence Strategy 2023 - Department of Energy (.gov),2026-11-13T17:08:36+00:00,-1,0.0
+8454abb3-1561-45c3-9fe7-7fc68be04d65,google_news,5 data management and analytics trends to watch for in 2027 - TechTarget,2026-11-13T20:56:53+00:00,1,0.9976723181690305
+8ad88419-63fe-496d-be1b-c1298801d653,google_news,Prior Authorization in Medicaid: Regulating Artificial Intelligence - National Health Law Program,2026-11-13T23:46:06+00:00,2,0.4916953168305947
+e8dfb14d-2ebc-48e0-bc5d-715c7274cd00,google_news,Best Programming Languages to Learn in 2027 - Simplilearn.com,2026-11-14T08:00:00+00:00,1,1.0
+9f6afc8c-0230-4f63-b429-cb0ad2dff26a,google_news,6 Technology Trends That Will Transform The World In The Next Decade - Forbes,2026-11-15T01:26:21+00:00,1,0.9976723181690305
+a05a69a3-0d0e-427d-a386-9417edb156fa,google_news,Artificial Intelligence: Why are traditional industries adopting it? - BBC,2026-11-15T09:10:07+00:00,4,0.929377937052408
+c8cfbf82-3fe5-4228-960d-2598b21fde51,google_news,Meet CNY-born developer who returns to tackle ShoppingTown (Top stories) - Syracuse.com,2026-11-15T12:00:00+00:00,-1,0.0
+6de0ac7f-ba91-4c1b-ac12-ebd20e3f33df,google_news,Larson: AI’s math breakthroughs are a warning — pause the AI race now - Brown Daily Herald,2026-11-16T05:34:30+00:00,0,1.0
+a4d3fe52-2f7c-4565-beeb-e50d9cbac22a,google_news,China’s Moonshot AI puts Kimi models into race for scientific discoveries - South China Morning Post,2026-11-16T07:30:08+00:00,-1,0.0
+7b6b6414-701c-4f21-8f75-5ca4e9498805,google_news,What role can artificial intelligence play in education? - Central Michigan University,2026-11-16T08:00:00+00:00,0,1.0
+9cd0b173-c6c3-463f-9c35-3d2743776ce5,google_news,Artificial intelligence (AI) for schoolwork - Britannica,2026-11-16T08:00:00+00:00,0,1.0
+0aa88fa6-c737-4ccb-899f-94bfe72884a5,google_news,Building the Infrastructure Behind Medical Breakthroughs - Georgia Institute of Technology,2026-11-16T08:00:00+00:00,5,0.6812903087583899
+cf999bc5-b95f-4174-b711-d54fe659b1ab,google_news,Singapore updates AI strategy with aim to contribute globally valuable breakthroughs - Singapore Economic Development Board (EDB),2026-11-16T08:00:00+00:00,5,1.0
+7b4c1dac-143f-46aa-ad72-b0d8adedeccd,google_news,Highest Paying Tech Jobs in 2027: Top 25 Roles to Consider - Simplilearn.com,2026-11-16T08:00:00+00:00,1,1.0
+570f534e-38c2-41a9-be56-f64ebb64796d,google_news,APA offers new guidance as artificial intelligence use at work expands - American Psychological Association (APA),2026-11-16T08:05:57+00:00,0,1.0
+6e1452ef-ba6d-4da5-b649-14a7279441a2,google_news,UKRI invests in 20 Turing AI Fellows to strengthen UK capability - UK Research and Innovation (UKRI),2026-11-16T09:02:50+00:00,5,1.0
+c2dcc355-3324-40d0-8d73-e96f4523e168,google_news,"Qwen4-Max is China's newest flagship AI model, and it makes GPT and Claude look expensive - Digital Trends",2026-11-16T13:16:37+00:00,-1,0.0
+915eed5d-c278-43c6-bbb2-d4ace26ab393,google_news,How to Build an Artificial Intelligence Revolution for All - Time Magazine,2026-11-16T13:30:06+00:00,0,1.0
+71740e33-318c-4b7b-846c-706efffe4750,google_news,"UC experts head to Washington, D.C., to discuss AI applications in Parkinson’s care, research - University of Cincinnati",2026-11-16T14:51:01+00:00,2,0.4705980635869272
+0e24a7c5-59b9-435c-83e7-4d65c152a88b,google_news,GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold - Google Cloud,2026-11-16T15:29:09+00:00,-1,0.0
+95a9c450-c01a-482a-b788-ed662753db0e,google_news,Clemson University to launch three new degree programs in artificial intelligence - Clemson News,2026-11-16T15:32:17+00:00,-1,0.0
+0b838c90-f4c0-4cda-926c-3e6eb2240726,google_news,Qwen 4 Launch: Alibaba Open-Source Promise in Doubt - shattered.io,2026-11-16T16:27:54+00:00,-1,0.0
+c241e581-f61b-467b-a6e9-8d8ba40d1170,google_news,Best Budgeting Apps Of 2026: Tested And Ranked - Forbes,2026-11-16T17:08:00+00:00,1,0.81089363002874
+f951b2b5-85b1-4ad5-b608-946c8c0d0e53,google_news,Introducing the Databricks AI Index: The state of enterprise AI tokenomics - Databricks,2026-11-16T18:00:27+00:00,-1,0.0
+1767cb8a-0ee3-49f7-8549-6e1a439ad65e,google_news,Top 10 Trends in Cybersecurity - Pace University,2026-11-16T22:46:06+00:00,1,0.7525908600774825
+ab23e2b3-4341-4845-ab4b-cb1697333428,google_news,Artificial Intelligence in Earth Science Data Systems - NASA Earthdata (.gov),2026-11-16T23:26:49+00:00,14,1.0
+f80311da-201e-4a35-a9b2-5a87e85ef069,google_news,The year ahead will be crunch time for artificial intelligence - The Economist,2026-11-17T00:06:50+00:00,12,1.0
+dad297af-e95a-43e2-93e1-9c5e5edbbe3e,google_news,Windows 11 Collects Data on Coding Agents and Developer Tools You Use - news.lavx.hu,2026-11-17T00:48:06+00:00,13,1.0
+23ceea1d-1db3-42f0-9aff-cc52cbc4cf0e,google_news,"98 per cent of scientists expect AI to accelerate scientific discoveries, OpenAI study finds - ANI News",2026-11-17T02:22:00+00:00,0,1.0
+645f84ff-3c99-4c0a-bc88-76a365389a73,google_news,Best Hosting for Developers in 2026: 10 Top Picks Compared - Memeburn,2026-11-17T03:51:55+00:00,1,0.8154569938913053
+cff83854-6f7b-4ce1-98f6-a7e020935f19,google_news,"AI could bring a decade of scientific discoveries within three years, OpenAI study finds - ET Enterprise AI",2026-11-17T04:08:27+00:00,0,1.0
+bc572099-e059-4738-b2fd-2a80ff8a48ac,google_news,PODCAST: Where the artificial intelligence boom goes next - Reuters,2026-11-17T04:49:00+00:00,9,1.0
+bc294aa6-db27-41a4-bcb4-c7e7b690a601,google_news,CATL seeks ‘AI Einstein’ to drive battery breakthroughs amid market headwinds - South China Morning Post,2026-11-17T05:46:46+00:00,-1,0.0
+583f60d0-7bf8-4168-b6ab-8d1d819341af,google_news,Artificial Intelligence. Original Advantage. - Deloitte,2026-11-17T07:29:51+00:00,4,1.0
+c7ec41ee-f705-49a2-8309-364cd5adaa6e,google_news,Top AI App Developers (2026) - Business of Apps,2026-11-17T08:00:00+00:00,1,0.7404570899480417
+8c261c70-8e64-488e-8f96-5a9d0e17e627,google_news,"Best Open Source AI Models in 2026, Ranked and Compared - Fello AI",2026-11-17T08:00:00+00:00,-1,0.0
+98597635-19e9-4544-af5a-ec8a20420feb,google_news,AI-Powered Cyber Threats & Attack Trends | Unit 42 - Palo Alto Networks,2026-11-17T09:41:18+00:00,-1,0.0
+98da3b22-ab47-4230-b0f9-8ee2836d2153,google_news,7 Best AI Coding Plans for $10 or Less in 2026 - KDnuggets,2026-11-17T13:13:54+00:00,-1,0.0
+4ac32c01-8530-4051-839c-4f8ca7acbb2d,google_news,Artificial intelligence and the economy - Brookings,2026-11-17T13:42:37+00:00,4,1.0
+b7295241-cc1a-41f5-9975-bbbf1e35b463,google_news,"Google Play unveils the best apps, games, and books of 2026 - blog.google",2026-11-17T15:02:40+00:00,1,0.8154569938913053
+636c1cf8-20ca-4d2e-8d78-83cfe3ece441,google_news,Best domain extensions for startups in 2026 - Hostinger,2026-11-17T16:08:48+00:00,1,0.742573009278851
+8b2ddaed-9e69-4502-9102-d050ac93f1cf,google_news,BlueFlag adds AI agent governance tools for developers - SecurityBrief New Zealand,2026-11-17T17:00:00+00:00,13,1.0
+678c021b-b009-42ec-be95-51fd6a1f7718,google_news,Co-Designing Sparse Attention for Efficient Long-Context Inference | NVIDIA Technical Blog - NVIDIA Developer,2026-11-17T17:30:54+00:00,10,1.0
+5c211afe-f1da-4a57-a7be-0f9df4f521c4,google_news,Microsoft launches seven new MAI models at Ignite 2026 - Pasquale Pillitteri,2026-11-17T21:25:50+00:00,15,1.0
+2ff5a0d0-a143-44d2-a0a8-e3577bcdfe6e,google_news,Is SK Hynix the Better Artificial Intelligence (AI) Memory Stock Compared With Micron? - Yahoo Finance,2026-11-17T22:05:03+00:00,6,1.0
+5910c7bc-459f-4506-b76d-5929eb2a6e03,google_news,Artificial intelligence for antibiotic discovery and design - Nature,2026-11-17T22:11:47+00:00,2,0.5419051121825926
+30708e8d-580e-4982-95cb-6ecefab1e0ba,google_news,SMX Targets Industrial Breakthroughs With New Artificial Intelligence Platform - The Des Moines Register,2026-11-17T22:19:00+00:00,4,0.9551259513235459
+79d67053-8d0e-4382-a75d-44c30d522fe5,google_news,Managed NVIDIA Dynamo on Amazon SageMaker HyperPod Inference | Artificial Intelligence - Amazon Web Services (AWS),2026-11-17T23:33:26+00:00,3,1.0
+a1b535db-7fd4-4f5f-a441-149abf0e4e87,google_news,Artificial Intelligence and Labor Market Reallocation - Federal Reserve Bank of San Francisco,2026-11-18T00:30:00+00:00,4,0.9551259513235459
+d50bad96-cb52-41be-8ba6-fe0f89e84fe7,google_news,Best AI Stocks to Buy: Smart Artificial Intelligence Investments - Kiplinger,2026-11-18T01:50:03+00:00,6,0.7443506862948162
+83423cf0-a385-44cd-93d3-562a6887422b,google_news,CBA fights fraud with new AI tool as blame game grips lending industry - Australian Broker News,2026-11-18T01:51:58+00:00,-1,0.0
+4c8bfb90-97ec-489b-9285-d3c97ac3c641,google_news,BigBear.ai vs. SoundHound AI: Which Artificial Intelligence Stock Is a Better Buy Going into 2027? - The Motley Fool,2026-11-18T07:20:58+00:00,6,1.0
+482a1890-3cb2-430f-a941-f556de75d379,google_news,Comparison of Diagnostic Accuracy of Artificial Intelligence With That of Conventional Diagnostic Methods for Root Fracture Detection: A Systematic Review and Meta-Analysis - Cureus,2026-11-18T09:16:21+00:00,2,1.0
+8363afed-f8cd-4e3e-b09f-3e1143aee768,google_news,Not Micron. Not Broadcom. This Artificial Intelligence (AI) Stock Will Skyrocket in December After the Latest Sell-Off - The Motley Fool,2026-11-18T09:50:02+00:00,6,1.0
+285e5cf9-5918-4e32-9e0a-1a2e11d300d0,google_news,Got $500? Buy This Top Artificial Intelligence (AI) Chip Stock Following the Latest Sell-Off - The Motley Fool,2026-11-18T11:36:02+00:00,6,1.0
+c6731baa-ca04-445e-9e6d-acfe39908491,google_news,"Tencent Profit Flatlines Amid Surging AI Investments, Revenue Growth Slows - WSJ",2026-11-18T11:39:43+00:00,-1,0.0
+aa304d9c-1d31-4610-8ed7-306585c70e19,google_news,"Current price of Ethereum for November 18, 2026 - Fortune",2026-11-18T11:45:00+00:00,6,0.6707573509380698
+4ebd6787-f5a5-40ea-afec-85666379c98f,google_news,"Tencent releases Hy4 Flash, an open-weight model it says does everyday tasks at a twentieth of Hy4's cost - MLQ.ai",2026-11-18T11:47:25+00:00,7,1.0
+5cc58e46-8506-42bd-b186-8ff5440f3b30,google_news,TTEC Releases CX Trends 2027 Report on Moving Beyond AI in Customer Experience - Quiver Quantitative,2026-11-18T12:42:00+00:00,-1,0.0
+9602eebd-aa02-44ae-9cbe-94b3c6a71c2e,google_news,Gemini 4 Neon surfaces in Google Cloud billing and developer tools ahead of launch - Crypto Briefing,2026-11-18T13:21:03+00:00,11,1.0
+bd849e6b-925b-4ac9-b205-63521f2c4da7,google_news,APEC Promo Answers Era's Question: Why Does China Lead Global Tech? - TMX Newsfile,2026-11-18T14:16:00+00:00,5,0.57150222199277
+068abd5d-8f38-41ac-b3b3-e1fa7e701eb7,google_news,"A New Classroom Use for Artificial Intelligence: Grade the Chat, Not Just the Answer - EdSurge",2026-11-18T14:21:03+00:00,0,1.0
+4f019a5a-c83b-40e3-a34a-80c83050c075,google_news,Artificial Intelligence and Human Rights: Protecting Human Dignity in the Age of AI - UNESCO,2026-11-18T15:58:40+00:00,0,1.0
+24842bda-8876-4e28-821b-2e49b989fda8,google_news,From Vibe Coding to Production Discipline: Gartner Predicts 60% Fewer Defects With AI Coding Harnesses by 2028 - CXOToday.com,2026-11-18T16:28:49+00:00,15,1.0
+85425176-0d39-40fe-b235-3b285648f0b6,google_news,Private certificate authority support in Amazon Bedrock AgentCore Identity | Amazon Web Services - Amazon Web Services (AWS),2026-11-18T20:53:41+00:00,3,1.0
+750fdab5-f41c-4633-99b8-01916a12821d,google_news,A.I. Has Changed How We Talk. Here Are the Words You Need to Know. - The New York Times,2026-11-18T21:24:08+00:00,9,1.0
+6c2c46a5-6e68-4b7f-b86d-168eca7674ef,google_news,Introducing Gemini 4 Neon - blog.google,2026-11-18T21:35:21+00:00,11,1.0
+352459c9-c56e-4c4b-b9e8-6d71758d4773,google_news,AI asked ‘better questions’ than KPMG accountants in first audit - AFR,2026-11-18T22:00:00+00:00,2,0.39208257322336815
+61876ac4-726e-4499-8b96-18fe0d05e56f,google_news,"An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team - Cloudflare Blog",2026-11-18T22:05:20+00:00,7,0.6632265537397076
+1109bbe4-d83c-4221-b661-0d214bb7e064,google_news,CMS Unveils Clinical Artificial Intelligence Roadmap - ExecutiveGov,2026-11-18T22:06:55+00:00,2,0.7848624999572456
+de39e126-d203-4a44-b2b3-61d05e094c4a,google_news,Tech experts say recent outages could be tied to artificial intelligence updates - WLWT,2026-11-18T22:15:00+00:00,9,1.0
+d515354a-ee2f-4fbd-af53-f95527b0108c,google_news,"Anthropic prices its IPO at $83 per share, valuing the artificial intelligence giant at 1.5 trillion - The Daily Reporter - Greenfield Indiana",2026-11-18T22:24:43+00:00,-1,0.0
+e77d0697-ccc5-467e-b595-a93ac55a7c3d,google_news,Introducing the Amazon SageMaker JumpStart Model Leaderboard - Amazon Web Services (AWS),2026-11-18T22:31:04+00:00,3,0.8842219204617412
+32b0a46f-8b55-4210-83de-caafb8b67c85,google_news,"Why Artificial Intelligence May Never Be Truly Conscious, No Matter How Smart It Gets - ZME Science",2026-11-18T22:57:12+00:00,0,1.0
+2ce9b902-8871-4ec2-992b-1f76ab573ecd,google_news,Artificial intelligence: loss scenarios and claims developments - Allianz Commercial,2026-11-18T22:57:48+00:00,-1,0.0
+bc8746c6-a61c-48c5-a5f5-be617b234daf,google_news,Artificial intelligence and moral readiness - Chicago Catholic,2026-11-18T23:14:49+00:00,0,0.8652191158589669
+5c8a9ef1-5d71-4484-b61f-27064b43628c,google_news,Full Fine-Tuning (FFT) on SageMaker AI Serverless Model Customization | Amazon Web Services - Amazon Web Services (AWS),2026-11-19T00:15:58+00:00,3,0.6753819995705133
+fe5b32d3-4587-4a95-a122-4d1e0db2b1da,google_news,IMF’s Georgieva at APEC: countries must “quickly prepare” for artificial intelligence - MercoPress,2026-11-19T03:36:00+00:00,12,0.9203406590789509
+a3f866eb-a9c4-47da-8e3e-3f611a5e1d89,google_news,Trump rejects 'globalist regulation' of artificial intelligence at APEC summit - TRT World,2026-11-19T04:09:17+00:00,12,1.0
+c7e400ac-1b60-42d8-a9a6-bfe7f932d4d6,google_news,Arrow Electronics showcases edge artificial intelligence systems at EdgeTech+ - Vietnam Investment Review - VIR,2026-11-19T05:07:58+00:00,15,1.0
+07538f87-33a1-43df-aa44-37151fadfaf5,google_news,Data Availability for Artificial Intelligence and Engineering Biology - CSET | Center for Security and Emerging Technology,2026-11-19T05:13:25+00:00,-1,0.0
+5bd43c3f-3b67-4282-81a3-def858bd27c0,google_news,Artificial Intelligence Outperforms Doctors In Drafting Hospital Discharge Notes - Distilled Post,2026-11-19T08:39:44+00:00,2,0.6674024369800442
+f43cc592-155e-4b95-9f38-b9f31aac658f,google_news,"AI in African education: Benefits, risks & policy solutions - World Economic Forum",2026-11-19T09:01:09+00:00,0,1.0
+993184ba-75c0-4e24-91f9-a4da39ee4a5c,google_news,AI is changing the world. College of Computing and Artificial Intelligence wants to help decide how - The Daily Cardinal,2026-11-19T09:06:37+00:00,0,1.0
+349dc896-f791-4f5c-b67d-f9ed53387cd7,google_news,"Artificial intelligence, humans & sinkholes: What could go wrong? - Manteca Bulletin",2026-11-19T09:14:33+00:00,4,0.8731338764984204
+4d4ade75-a2d4-4768-ae0a-34243068af64,google_news,New AI Index For Asset Management Launches - - Insurance Edge,2026-11-19T09:15:57+00:00,15,1.0
+298ef510-d9b0-48f7-9001-e7fc9a7697c8,google_news,Google Chrome’s new screenshot-based AI scam detection feature is hitting me with déjà vu - Digital Trends,2026-11-19T09:16:36+00:00,8,0.07561908380212931
+ff20d50d-518a-4f67-aad5-1982a2ddc092,google_news,Microsoft's new AI coder is gunning for Claude and ChatGPT. It's coming with a price advantage - Digital Trends,2026-11-19T09:45:07+00:00,15,1.0
+3e49dd11-a9cc-46fa-92a3-7c0694af4990,google_news,OPINION | BOX: Artificial Intelligence has good and bad aspects - The McDonald County Press,2026-11-19T10:00:00+00:00,4,1.0
+288a0749-9ff7-47cd-aaef-8b3192a1b8b9,google_news,"10 Best AI App Builders for Business in 2026, Ranked - Analytics Insight",2026-11-19T12:16:04+00:00,1,0.7618153482219148
+7921b202-13bf-4f67-8050-cf2dcbc2af6c,google_news,Dual-Model Artificial Intelligence Framework Accurately Detects and Classifies Pomegranate Diseases - Bioengineer.org,2026-11-19T12:30:01+00:00,2,1.0
+0ad838e3-2a1e-42f8-8a87-55f08963e65e,google_news,"A cyberattack using artificial intelligence targeted the EU in October, official says - Bozeman Daily Chronicle",2026-11-19T12:30:53+00:00,8,1.0
+419e0c46-7ebe-4755-b66d-c2d9447ada03,google_news,"A cyberattack using artificial intelligence targeted the EU in October, official says - morning-times.com",2026-11-19T12:30:53+00:00,8,1.0
+de28e325-2aa0-4d67-ba6b-4b55e42de9ae,google_news,Researchers Examine Artificial Intelligence Applications and Governance Challenges Across Financial Systems - Bioengineer.org,2026-11-19T12:40:01+00:00,2,0.2868125811535644
+9fac3d7f-dc9f-4883-bfe7-5d6d7195e541,google_news,"A cyberattack using artificial intelligence targeted the EU in October, official says - eKathimerini.com",2026-11-19T12:50:28+00:00,8,0.5815318305072846
+0fab04c2-ce21-4c82-9fcf-b9af7ba4e7a2,google_news,Semiconductor Sell-Off: These Artificial Intelligence (AI) Chip Stocks Are Screaming Buys Before They Go Parabolic - Yahoo Finance,2026-11-19T12:55:02+00:00,6,1.0
+505ee36c-c356-4340-837c-011e2c8641b9,google_news,Artificial intelligence is already in your business - but is your business protected? - Gold Mountain California News,2026-11-19T13:00:00+00:00,4,1.0
+4572ed41-5e3f-4af7-b10e-48c91719addc,google_news,"A cyberattack using artificial intelligence targeted the EU in October, official says - WBAL-TV",2026-11-19T13:07:00+00:00,8,1.0
+20ae3a2e-0b0c-4271-bfb0-f2d5a6014dd6,google_news,"A cyberattack using artificial intelligence targeted the EU in October, official says - ABC News - Breaking News, Latest News and Videos",2026-11-19T13:30:39+00:00,8,1.0
+1ab0714b-399d-49c4-8dbb-705b4acf9412,google_news,Bridgewater says China's open-source AI model release coincided with a cyberattack surge - Quartz,2026-11-19T13:33:54+00:00,-1,0.0
+40bdfe0a-8a2d-4e13-8d9e-58c5e85914ca,google_news,Cloudflare Opens Clairic Weights: 27B Costs 2.4x the 9B - FourWeekMBA,2026-11-19T14:01:18+00:00,7,0.8021816790702677
+077633c0-eb85-4e75-bfe1-0cdcaf148e14,google_news,The Once and Future Guilds - The Foundation for American Innovation,2026-11-19T14:37:08+00:00,5,1.0
+c77c0747-5e33-4da9-8c69-0fb2c538d410,google_news,Lloyds Bank shares learnings from doing artificial intelligence at scale - Computer Weekly,2026-11-19T14:58:36+00:00,4,0.9551259513235459
+1f2bedc0-486c-47a1-b392-fde40f22dbaa,google_news,Local authorities warn of AI-powered scams ahead of the holidays - KOLD,2026-11-19T15:03:00+00:00,8,0.09943953016498763
+8f2e9410-52b7-48ee-8162-9c81176fecec,google_news,"SBA pushes to enact printing initiative before finals, implement new artificial intelligence exam guidelines - The GW Hatchet",2026-11-19T15:13:34+00:00,0,1.0
+0698f921-4dd7-428c-8723-5816cc9e7743,google_news,Artificial Intelligence Enhances Mendelian Randomization Frameworks for Oncology Causal Inference - Bioengineer.org,2026-11-19T15:20:04+00:00,2,1.0
+79b8ce18-a60b-4b64-a0c4-42552fca2367,google_news,"Anthropic founders see AI accelerating medical breakthroughs, improving everyday lives as company rings Nasdaq - CNBC TV18",2026-11-19T15:30:19+00:00,5,0.6812903087583899
+b4a6eed9-8b69-4183-8b32-26a2c5e26f87,google_news,20th ICT Awards honours winners - news.gov.hk,2026-11-19T15:35:08+00:00,5,1.0
+f55e39d8-5ca9-44c4-9c9b-bfcc739c0f47,google_news,Superpower State of the AI Market - Superpower Daily,2026-11-19T15:38:57+00:00,12,1.0
+699586bf-3be6-4a8b-826b-3613f80f1ce3,google_news,Holiday Shopping Scams Get Smarter With Artificial Intelligence - North Forty News,2026-11-19T15:46:47+00:00,4,0.9551259513235459
+ab343285-cf6a-4be3-bc65-de86704d32c4,google_news,What parents should know as children turn to artificial intelligence for emotional support - 9NEWS,2026-11-19T16:04:00+00:00,0,1.0
+7f0fdbae-6a5e-4050-9cf0-81de54df1749,google_news,Using NVIDIA Run:ai GPU Fractioning on Amazon EKS - Amazon Web Services (AWS),2026-11-19T16:13:51+00:00,3,1.0
+c167bf07-e9b4-4470-9fa0-36312346725a,google_news,In Print: ‘Korean Studies in the Artificial Intelligence Era’ - Purdue University,2026-11-19T16:30:00+00:00,0,1.0
+3f913b0e-d196-43ea-98f9-bf80e48e5968,google_news,Last Word: How Artificial Intelligence Is Making Arkansas Business Internationally Competitive - Arkansas Money & Politics,2026-11-19T16:37:48+00:00,4,1.0
+56f69ce7-ccf0-4891-a74b-043dba8da26e,google_news,Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod - Amazon Web Services (AWS),2026-11-19T16:41:35+00:00,3,1.0
+f03a6645-d1dc-42a9-b93e-11b9a8e9a940,google_news,"A cyberattack using artificial intelligence targeted the EU in October, official says - Boston Herald",2026-11-19T16:53:17+00:00,8,1.0
+e3be8ce4-f537-4bc9-ae4f-5f365495141a,google_news,Science After Super Intelligence - Nautilus | Science Connected,2026-11-19T17:00:29+00:00,0,1.0
+6e923bdf-2042-425c-9ea6-eeb9419493c9,google_news,"As Anthropic IPO debuts, founders see AI accelerating medical breakthroughs, transforming lives - Livemint",2026-11-19T17:09:03+00:00,5,0.6812903087583899
+b0bd4e5b-97e0-4b99-a6ca-0a37238fe50b,google_news,BHG Financial Celebrates 25 Years of Innovation with Women in Technology Panel and Donates to Girls Who Code - Newswire,2026-11-19T17:10:00+00:00,5,1.0
+ddd18bc5-7295-4640-ad35-2fb6d3e2a957,google_news,PolyAI Dialog-RSN-1 is now on Amazon SageMaker JumpStart - Amazon Web Services (AWS),2026-11-19T17:28:47+00:00,3,0.8650407059631883
+3a60dc0d-ca01-462e-9cce-c2b5d82ca5c8,google_news,Murphy Research Releases Open-Source Parametric Neural Amp Modeling Technology - Lohud,2026-11-19T17:41:17+00:00,10,1.0
+e5cf3cb4-077b-4cd1-86e3-5ba27c2f392a,google_news,Ending Violence Against Children: Risks and Opportunities of Artificial Intelligence - UN Media,2026-11-19T17:44:40+00:00,0,1.0
+04c31807-9fe6-4fb7-be3c-7a4eea906145,google_news,In the News: Candace Chou on St. Thomas’ New Master of Arts in Collaborative Intelligence - Newsroom | University of St. Thomas,2026-11-19T18:23:03+00:00,-1,0.0
+8e60c408-b8e7-4e9e-896d-b1b8cbc54161,google_news,"From learning to leaderboard: How Cisco upskilled 1,200 engineers in agentic AI with AWS AI League - Amazon Web Services (AWS)",2026-11-19T18:26:22+00:00,3,0.29780071797860513
+99a4be5b-6a0f-4576-a159-923e30c71cb7,google_news,Optimize AI economics on Amazon Bedrock with Accenture’s sequenced approach - Amazon Web Services (AWS),2026-11-19T18:48:55+00:00,3,0.6282369270808945
+df167648-64b7-49fc-ace2-a52620751fa4,google_news,3 Dirt Cheap Artificial Intelligence (AI) Stocks to Load Up on Before 2027 - The Motley Fool,2026-11-19T19:14:02+00:00,6,0.7203490757006302
+1a5b9d52-fc27-4303-b2f1-09e9b8f66ce8,google_news,3 Dirt Cheap Artificial Intelligence (AI) Stocks to Load Up on Before 2027 - Yahoo Finance,2026-11-19T19:34:02+00:00,6,0.7143392101977604
+a7984662-a5fb-4aca-8f8c-7a3d474ea0ae,google_news,Could Artificial Intelligence Decide the Outcome of the 2028 Presidential Election? - https://www.rnews.news/,2026-11-19T19:36:23+00:00,12,1.0
+66b043d3-847b-4a1f-b97d-d09ff0fc1cf7,google_news,3 Dirt Cheap Artificial Intelligence (AI) Stocks to Load Up on Before 2027 - The Globe and Mail,2026-11-19T19:40:49+00:00,12,1.0
+d42f99e4-f7f1-4e51-9650-b77a9bd4f6f3,google_news,Could Your Next Mini PC Double as an AI Workstation? - Digital Trends,2026-11-19T20:03:00+00:00,13,0.8728722229299132
+b1abc129-a6fe-4b73-a47c-bf186cce59e9,google_news,Google is disrupting itself with its embrace of artificial intelligence - The Seattle Times,2026-11-19T20:06:28+00:00,9,1.0
+f792adcf-468b-40d7-b54a-ff51d85bf41b,google_news,"Mayor Kerry Thomson Declines to Sign Artificial Superintelligence Ordinance 2026-29 - City of Bloomington, Indiana (.gov)",2026-11-19T20:13:23+00:00,-1,0.0
+2c82fbbf-8bb4-4d48-aad5-b95ba76b826e,google_news,Missouri S&T will soon offer the state’s first undergraduate degree in artificial intelligence - STLPR,2026-11-19T20:19:42+00:00,-1,0.0
+78aee699-a451-4627-9738-de4bf4371a26,google_news,Orthopedic Artificial Intelligence Shifts Focus Toward External Validation and Workflow Integration - Bioengineer.org,2026-11-19T20:20:34+00:00,2,1.0
+24684c1a-ce9b-44a9-8a18-d9f128cb3d1e,google_news,U.S. bishops hear update on Church’s efforts to address AI - EWTN News,2026-11-19T20:53:00+00:00,9,1.0
+f5b82f42-df48-4f8b-9307-ad0ab97dc740,google_news,Rep. George Whitesides leads new bipartisan House artificial intelligence caucus - Los Angeles Daily News,2026-11-19T20:56:48+00:00,-1,0.0
+455551ee-9c8c-46f6-9c15-bf3fb5ba9ca3,google_news,The Data Is the Target - CSET | Center for Security and Emerging Technology,2026-11-19T21:11:52+00:00,1,0.7525908600774825
+ae8e3393-c87e-4051-b912-ac2c13fade47,google_news,AI needs a new vocabulary that takes into account the risk of humanizing artificial intelligence (AI) - Editor and Publisher,2026-11-19T21:12:24+00:00,0,1.0
+71b9d70d-1a8f-459c-a167-ad0ce5798bc6,google_news,Inside Amazon Connect Talent: The science of structured AI interviews - Amazon Web Services (AWS),2026-11-19T21:23:20+00:00,3,0.2439975134498883
+46f8f8fd-8cf7-4899-9ad9-9d1dd1a66b56,google_news,"Governor Hochul Breaks Ground on Permanent Empire AI Supercomputing Center, Marking Major Milestone in New York’s National Leadership in Using Artificial Intelligence for the Public Good - Governor Kathy Hochul (.gov)",2026-11-19T21:34:26+00:00,-1,0.0
+4067022e-739d-44ca-9441-870a9fcc9d62,google_news,"Scholars consider how to use AI in education, without sacrificing learning - Johns Hopkins University",2026-11-19T21:45:00+00:00,0,1.0
+176e7c0e-534a-4339-9c47-10f4eee74a83,google_news,Run your whole selling business in AWS Quick - Amazon Web Services (AWS),2026-11-19T22:16:22+00:00,3,0.9252258097298693
+7c965d49-e4a9-42a9-b90c-138675699a80,google_news,Van Hollen Puts AI at Center of His Challenge to Schumer - Time Magazine,2026-11-19T22:25:16+00:00,0,1.0
+d50c789f-451c-4675-8ea7-9d98aab1eb17,google_news,"AI Powered Virtual Assistant: Working, Examples, and Trends - Simplilearn.com",2026-11-19T22:43:11+00:00,-1,0.0
+dfc5d65b-10e7-43a3-9421-9e9b1c7fb97f,google_news,What Is Devin? The First AI Software Engineer - Simplilearn.com,2026-11-19T22:43:19+00:00,13,1.0
+e3ea21d8-f9bb-4830-b398-7f527a5fe45b,google_news,AI Breakthrough: Automated Nutrient Deficiency Detection for Coffee Crops - CoffeeTalk Magazine,2026-11-19T22:58:12+00:00,14,1.0
+af1d315a-438c-4b9b-9cbf-102f0f3efe5e,google_news,"SFMTA approves $55 million contract with Hayden AI to use artificial intelligence to help ID parking, transit lane violations - ABC7 Bay Area",2026-11-19T23:09:50+00:00,14,1.0
+5fbd578f-a8de-40b8-a931-64f5f7ad5ceb,google_news,Researchers Examine How Artificial Intelligence Could Reshape Clinical Evidence Production Systems - Bioengineer.org,2026-11-19T23:10:53+00:00,2,1.0
+04ccff3c-66f1-4c1c-b332-e64716a20748,google_news,WeMM-Video: Tencent Open Models Hear and See (2B–35B) - explainx.ai,2026-11-20T00:00:00+00:00,7,1.0
+74465232-178b-4b9d-b83f-0774b1e11911,google_news,Judge questions use of AI in police reports as Gilbert police defend practice - AZ Family,2026-11-20T00:10:36+00:00,2,0.5491658646291949
+b92b94d3-83af-4cbc-8b99-134cd297986e,google_news,"Intel and Microsoft: Building security for the AI PC, together - Intel",2026-11-20T00:22:18+00:00,13,1.0
+0bb5c63b-c477-4805-830b-253df9a6e979,google_news,"Bridgewater: GLM 5.3 Cyberattacks, 11-Day Exploit Gap - shattered.io",2026-11-20T00:26:41+00:00,-1,0.0
+b37d54bd-9ddb-42b5-bd91-b2adb1d338fd,google_news,Use Kimi Code CLI with models on Amazon Bedrock - Amazon Web Services (AWS),2026-11-20T00:33:30+00:00,3,1.0
+27ded71c-6fec-4ec3-8aee-e621c5084003,google_news,"Amazon SageMaker Inference: 2026 launches in review, part 2 - Amazon Web Services (AWS)",2026-11-20T00:34:07+00:00,3,0.653983438028986
+ca4c85c1-5997-4cfb-a98f-031609479245,google_news,4K Steelbook of ‘A.I. — Artificial Intelligence’ Due Dec. 15 - Media Play News,2026-11-20T00:45:57+00:00,0,1.0
+2af541b4-4781-4dd8-ad82-0df54b90cd03,google_news,"Apple is working on AI agent for device control, apps, browsing and coding - The Straits Times",2026-11-20T01:30:00+00:00,13,1.0
+c95d0a8f-cdb4-46c7-8b98-fedf8d137c7a,google_news,The ‘new norm’: How AI is driving mass tech outages - Politico,2026-11-20T02:17:00+00:00,9,0.9030856603299221
+52215d15-9ff7-4024-93dd-f47890c281e7,google_news,Top strategic technology trends in software engineering for 2026 and beyond - ET CIO,2026-11-20T03:21:31+00:00,1,1.0
+ac2b8403-8e0c-4328-aa97-cec813a4c236,google_news,Linger Local AI Agent: 125B Model on a 12 GB GPU? - explainx.ai,2026-11-20T03:32:14+00:00,10,1.0
+7111fa61-7879-46dc-b1a5-3f1c4e37f648,google_news,Urinary Multi-Omics and Artificial Intelligence Framework Proposed for Bladder Cancer Management - Bioengineer.org,2026-11-20T03:33:11+00:00,2,1.0
+5f698e94-fb66-41ef-9c83-a85b780ee180,google_news,DeepSeek’s computing crunch pushes China’s AI developers beyond models - ThinkChina,2026-11-20T03:57:28+00:00,-1,0.0
+76802120-e34a-4511-829a-92ef7c05de69,google_news,Tencent open-sources the Hy4 model with 770 billion parameters and introduces new commercial restrictions. - KuCoin,2026-11-20T04:52:28+00:00,7,1.0

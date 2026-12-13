@@ -1,0 +1,18 @@
+{
+  "database_documents": 190,
+  "exported_documents": 190,
+  "exported_embeddings": 190,
+  "missing_embeddings": [],
+  "embedding_dimensions": 384,
+  "embedding_models": [
+    "sentence-transformers/all-MiniLM-L6-v2"
+  ],
+  "sources": [
+    "google_news"
+  ],
+  "article_statuses": [
+    "rss_only"
+  ],
+  "date_min": "2026-10-23T07:00:00+00:00",
+  "date_max": "2026-11-20T04:52:28+00:00"
+}

@@ -1,0 +1,113 @@
+{
+  "method": "Keyword-frequency baseline",
+  "documents": 190,
+  "unique_terms": 337,
+  "ngram_range": [
+    1,
+    2
+  ],
+  "minimum_document_frequency": 2,
+  "maximum_document_frequency_ratio": 0.9,
+  "top_20_keywords": [
+    {
+      "keyword": "ai",
+      "document_frequency": 178,
+      "document_frequency_percent": 93.68
+    },
+    {
+      "keyword": "intelligence",
+      "document_frequency": 150,
+      "document_frequency_percent": 78.95
+    },
+    {
+      "keyword": "artificial",
+      "document_frequency": 148,
+      "document_frequency_percent": 77.89
+    },
+    {
+      "keyword": "artificial intelligence",
+      "document_frequency": 146,
+      "document_frequency_percent": 76.84
+    },
+    {
+      "keyword": "amazon",
+      "document_frequency": 50,
+      "document_frequency_percent": 26.32
+    },
+    {
+      "keyword": "new",
+      "document_frequency": 44,
+      "document_frequency_percent": 23.16
+    },
+    {
+      "keyword": "news",
+      "document_frequency": 32,
+      "document_frequency_percent": 16.84
+    },
+    {
+      "keyword": "web",
+      "document_frequency": 30,
+      "document_frequency_percent": 15.79
+    },
+    {
+      "keyword": "amazon web",
+      "document_frequency": 30,
+      "document_frequency_percent": 15.79
+    },
+    {
+      "keyword": "aws",
+      "document_frequency": 30,
+      "document_frequency_percent": 15.79
+    },
+    {
+      "keyword": "services",
+      "document_frequency": 30,
+      "document_frequency_percent": 15.79
+    },
+    {
+      "keyword": "web services",
+      "document_frequency": 30,
+      "document_frequency_percent": 15.79
+    },
+    {
+      "keyword": "2026",
+      "document_frequency": 28,
+      "document_frequency_percent": 14.74
+    },
+    {
+      "keyword": "model",
+      "document_frequency": 28,
+      "document_frequency_percent": 14.74
+    },
+    {
+      "keyword": "open",
+      "document_frequency": 28,
+      "document_frequency_percent": 14.74
+    },
+    {
+      "keyword": "services aws",
+      "document_frequency": 26,
+      "document_frequency_percent": 13.68
+    },
+    {
+      "keyword": "trends",
+      "document_frequency": 26,
+      "document_frequency_percent": 13.68
+    },
+    {
+      "keyword": "google",
+      "document_frequency": 24,
+      "document_frequency_percent": 12.63
+    },
+    {
+      "keyword": "com",
+      "document_frequency": 22,
+      "document_frequency_percent": 11.58
+    },
+    {
+      "keyword": "2027",
+      "document_frequency": 22,
+      "document_frequency_percent": 11.58
+    }
+  ]
+}

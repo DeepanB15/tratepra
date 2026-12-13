@@ -1,0 +1,158 @@
+{
+  "summary": {
+    "experiment": "Document-level NPMI coherence diagnostic",
+    "documents": 190,
+    "topics_evaluated": 16,
+    "topics_with_valid_scores": 16,
+    "mean_topic_npmi": -0.2757,
+    "median_topic_npmi": -0.3319,
+    "method": "Mean pairwise normalized PMI based on document-level co-occurrence of topic keywords",
+    "interpretation_note": "This is a document-level NPMI diagnostic, not canonical sliding-window NPMI or Gensim C_v coherence."
+  },
+  "topics": [
+    {
+      "topic_id": 0,
+      "keyword_count": 10,
+      "matched_keywords": 10,
+      "skipped_keywords": 0,
+      "evaluated_pairs": 45,
+      "zero_cooccurrence_pairs": 17,
+      "document_npmi": -0.3094
+    },
+    {
+      "topic_id": 1,
+      "keyword_count": 10,
+      "matched_keywords": 8,
+      "skipped_keywords": 2,
+      "evaluated_pairs": 28,
+      "zero_cooccurrence_pairs": 12,
+      "document_npmi": -0.2017
+    },
+    {
+      "topic_id": 2,
+      "keyword_count": 10,
+      "matched_keywords": 10,
+      "skipped_keywords": 0,
+      "evaluated_pairs": 45,
+      "zero_cooccurrence_pairs": 20,
+      "document_npmi": -0.2803
+    },
+    {
+      "topic_id": 3,
+      "keyword_count": 10,
+      "matched_keywords": 10,
+      "skipped_keywords": 0,
+      "evaluated_pairs": 45,
+      "zero_cooccurrence_pairs": 39,
+      "document_npmi": -0.7973
+    },
+    {
+      "topic_id": 4,
+      "keyword_count": 10,
+      "matched_keywords": 10,
+      "skipped_keywords": 0,
+      "evaluated_pairs": 45,
+      "zero_cooccurrence_pairs": 21,
+      "document_npmi": -0.3574
+    },
+    {
+      "topic_id": 5,
+      "keyword_count": 10,
+      "matched_keywords": 10,
+      "skipped_keywords": 0,
+      "evaluated_pairs": 45,
+      "zero_cooccurrence_pairs": 34,
+      "document_npmi": -0.6243
+    },
+    {
+      "topic_id": 6,
+      "keyword_count": 10,
+      "matched_keywords": 10,
+      "skipped_keywords": 0,
+      "evaluated_pairs": 45,
+      "zero_cooccurrence_pairs": 8,
+      "document_npmi": 0.49
+    },
+    {
+      "topic_id": 7,
+      "keyword_count": 10,
+      "matched_keywords": 9,
+      "skipped_keywords": 1,
+      "evaluated_pairs": 36,
+      "zero_cooccurrence_pairs": 24,
+      "document_npmi": -0.5075
+    },
+    {
+      "topic_id": 8,
+      "keyword_count": 10,
+      "matched_keywords": 10,
+      "skipped_keywords": 0,
+      "evaluated_pairs": 45,
+      "zero_cooccurrence_pairs": 10,
+      "document_npmi": 0.0793
+    },
+    {
+      "topic_id": 9,
+      "keyword_count": 10,
+      "matched_keywords": 10,
+      "skipped_keywords": 0,
+      "evaluated_pairs": 45,
+      "zero_cooccurrence_pairs": 25,
+      "document_npmi": -0.4382
+    },
+    {
+      "topic_id": 10,
+      "keyword_count": 10,
+      "matched_keywords": 9,
+      "skipped_keywords": 1,
+      "evaluated_pairs": 36,
+      "zero_cooccurrence_pairs": 10,
+      "document_npmi": 0.1131
+    },
+    {
+      "topic_id": 11,
+      "keyword_count": 10,
+      "matched_keywords": 9,
+      "skipped_keywords": 1,
+      "evaluated_pairs": 36,
+      "zero_cooccurrence_pairs": 16,
+      "document_npmi": -0.1314
+    },
+    {
+      "topic_id": 12,
+      "keyword_count": 10,
+      "matched_keywords": 10,
+      "skipped_keywords": 0,
+      "evaluated_pairs": 45,
+      "zero_cooccurrence_pairs": 37,
+      "document_npmi": -0.6579
+    },
+    {
+      "topic_id": 13,
+      "keyword_count": 10,
+      "matched_keywords": 10,
+      "skipped_keywords": 0,
+      "evaluated_pairs": 45,
+      "zero_cooccurrence_pairs": 30,
+      "document_npmi": -0.4648
+    },
+    {
+      "topic_id": 14,
+      "keyword_count": 10,
+      "matched_keywords": 10,
+      "skipped_keywords": 0,
+      "evaluated_pairs": 45,
+      "zero_cooccurrence_pairs": 19,
+      "document_npmi": 0.0314
+    },
+    {
+      "topic_id": 15,
+      "keyword_count": 10,
+      "matched_keywords": 10,
+      "skipped_keywords": 0,
+      "evaluated_pairs": 45,
+      "zero_cooccurrence_pairs": 26,
+      "document_npmi": -0.3544
+    }
+  ]
+}
