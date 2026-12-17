@@ -1,0 +1,241 @@
+﻿1`tAn AI-Driven Framework for Early Micro-Trend Detection and Adaptive Content Generation Using Social Media Analytics
+3`tA. Mary PosoniaSathyabama Institute of Science and TechnologyChennai, Indiamaryposonia@sathyabama.ac.in
+4`tAmith Jayakumar V. K.Sathyabama Institute of Science and TechnologyChennai, Indiaamithjayakumar001@gmail.com
+5`tDeepan BSathyabama Institute of Science and TechnologyChennai, Indiadeepan.b.150706@gmail.com
+7`tD. UshanandhiniSathyabama Institute of Science and TechnologyChennai, Indiausha.cse@sathyabama.ac.in
+8`tP. JeyanthiSathyabama Institute of Science and TechnologyChennai, Indiajeyanthi.it@sathyabama.ac.in
+9`tParveen Akhther A.Sathyabama Institute of Science and TechnologyChennai, Indiaparveena77@gmail.com
+11`tAbstract—Online information streams contain signals that may reveal emerging interests before they become established trends. This paper presents Tratepra, an AI-driven framework for semantic topic discovery, temporal monitoring, evidence-aware trend ranking, and niche-oriented content assistance. The architecture is designed for multiple information sources, but the evaluated dashboard run used Google News records only. Sentence-Transformer embeddings and BERTopic support semantic grouping, while successive observation windows are used to monitor topic activity. A configurable six-factor Trend Score combines growth, momentum, engagement, novelty, search interest, and cross-source activity. Available weights are renormalized, and a score is withheld when weighted signal coverage is below 0.50. In the dashboard run, 316 candidate records were collected from 1 to 10 December 2026; 252 were processed, 64 were rejected, 10 active trends were displayed, and 5 topic scores were withheld. A separate offline corpus of 190 Google News RSS records produced 16 non-noise topics. In a stratified human review of 60 records, 25 of 28 decisive non-noise cluster-match judgements were positive; this is a descriptive sample proportion, not a model-accuracy measure. The results include descriptive keyword/burst baselines and an independent Google Trends series, but do not establish predictive accuracy, validated topic coherence, baseline superiority, or multi-source fusion.
+12`tIndex Terms—Micro-trend detection, BERTopic, semantic topic modeling, temporal analysis, trend scoring, content generation.
+13`tIntroduction
+14`tOnline information streams contain posts, news reports, discussions, and reactions that can signal changing interests. Identifying an emerging topic is difficult because the same subject may be expressed using different terms, and a topic's current popularity does not necessarily indicate that it is newly emerging. Semantic topic modeling can group related documents, while temporal analysis can reveal changes in activity over successive observation windows. This paper presents Tratepra, a framework that combines semantic topic discovery, temporal monitoring, evidence-aware ranking, and niche-oriented content generation. The architecture is designed to accommodate multiple information sources. The experiment reported in this paper evaluates Google News ingestion and topic modeling. A separate Google Trends export is analyzed descriptively, but neither Reddit nor a fused Reddit–Google Trends workflow was evaluated. The paper makes three implementation-level contributions: (1) a semantic topic-discovery pipeline using Sentence-Transformer embeddings and BERTopic; (2) a configurable temporal ranking mechanism that renormalises available signal weights and withholds scores below a coverage threshold; and (3) an application workflow connecting topic inspection with niche-oriented content assistance. The study evaluates implementation behavior and limited human judgements rather than claiming validated prediction accuracy.
+15`tLiterature Survey
+16`tResearch on social-media and online-content analytics spans semantic topic modeling, temporal event detection, recommendation, scalable processing, and automated content generation. These areas provide complementary techniques for organizing large text collections and monitoring changes in online activity. This review summarizes the methods most relevant to the proposed workflow and identifies the gap addressed by integrating topic discovery with evidence-aware trend monitoring.
+17`tTopic Modeling and Semantic Analysis
+18`tEarly trend-detection systems often rely on keyword counts or hashtags. Such methods are simple but can split semantically related discussions when users describe the same subject with different vocabulary. Topic models such as Latent Dirichlet Allocation represent documents through distributions over latent topics [4], while embedding-based methods such as Sentence-BERT support contextual similarity comparisons between texts [3]. BERTopic combines transformer-based document embeddings with dimensionality reduction and density-based clustering, then represents topics using class-based TF-IDF [2]. Recent work has explored these techniques in online social-network and media settings [5].
+19`tNedungadi et al. [4] discuss AI techniques used in online social networks and media, including topic modeling and methods for extracting patterns from large collections. Their work motivates the use of semantic representations for organizing unstructured content. The present framework applies this general direction to a trend-monitoring workflow in which discovered topics are examined over time rather than treated as static clusters.
+20`tScalable social-media analytics also draws on distributed processing, feature learning, and real-time event analysis. These approaches highlight the importance of reliable ingestion, preprocessing, and temporal organization when working with continuously changing information streams. The current prototype uses a service-based pipeline for collection, processing, persistence, and presentation; performance at large production scale has not been evaluated in this study.
+21`tRecommendation systems personalize content based on observed preferences, whereas emerging-topic detection seeks to identify subjects whose activity is changing. These are related but distinct tasks. Connecting topic discovery to a user-selected content niche can help translate an identified topic into a content idea, but generated suggestions still require human review for factual accuracy, context, and suitability. Concerns about misinformation, privacy, and trust are also relevant when AI is used to analyze social media and generate content.
+22`tReal-Time and Scalable Social Media Analysis
+23`tWork on scalable online analytics examines methods for processing large volumes of user-generated and published content. Temporal event-detection research, including burst-oriented approaches, provides a basis for identifying unusual changes in activity [5]–[7]. Such methods reinforce the need to compare observations across time windows. The present implementation uses temporal activity features for candidate-trend monitoring. To provide an initial reference, the study reports document-frequency keyword and publication-week burst-count diagnostics on the same 190-record offline corpus; these are exploratory baselines rather than controlled replications of the methods in [5]–[7].
+24`tSearch-interest data can provide a complementary view of public attention. Choi and Varian [8] describe the use of Google Trends data for estimating current economic activity. In a multi-source trend framework, search-interest observations could be aligned with discussion or news activity to provide additional evidence. A supplementary Google Trends export was analyzed independently: it contains 53 weekly relative-interest observations for five AI-related queries in India from 7 December 2025 to 6 December 2026. These observations were not supplied to BERTopic and were not fused with the Google News corpus or Reddit data. The experiment therefore does not validate a fused Reddit–Google Trends dataset.
+25`tExplainable Trend Analysis and Responsible Content Generation
+26`tExplainable AI approaches are important in online-content analysis because they raise questions about interpretability, fairness, privacy, and trust. For a trend-monitoring system, users should be able to inspect the evidence supporting a topic and understand when a numerical score is unavailable. Tratepra therefore exposes source and coverage information alongside topic summaries rather than assigning a score when the configured evidence threshold is not met.
+27`tEmbedding-based topic discovery can organize text into semantically related clusters, while temporal methods can identify changes in the activity of those clusters. These components address different parts of the problem: topic modeling answers what documents are about, and temporal analysis examines how activity changes. Combining them provides a practical basis for candidate-trend discovery, although the quality of the resulting topics must still be evaluated using suitable human-validated or intrinsic measures [9], [10].
+28`tLarge-scale analytics also requires attention to data quality and system reliability. Duplicate records, missing timestamps, inconsistent text, and uneven source coverage can distort apparent activity. These issues motivate explicit preprocessing and evidence-coverage checks in the proposed workflow.
+29`tExplainability and responsible use are important because trend rankings may influence editorial and marketing decisions. A ranking should expose the evidence available for each topic and communicate uncertainty or missing inputs. The framework's score-withholding rule is intended to reduce the risk of presenting an apparently precise score when too little weighted evidence is available.
+30`tMulti-source analysis is a design objective of this framework. Reddit discussions can provide conversational and engagement signals, while Google Trends can provide search-interest observations. These sources could be aligned by topic and time window, but such fusion requires compatible timestamps, topic matching, normalization, and missing-data handling. The experiment reported in this paper does not claim that this fusion has been empirically validated.
+31`tTrend and Burst Detection
+32`tTemporal trend and burst-detection research examines how activity changes over time and how unusual increases can indicate emerging events. Kleinberg [5] presents a framework for bursty and hierarchical structure in streams, while related systems investigate emerging topics and trends in online content [6], [7]. These studies motivate monitoring topic activity across successive windows rather than ranking topics from a single observation.
+33`tFor micro-trend discovery, a rise in activity is a candidate signal rather than proof that a topic will become a sustained trend. A reliable evaluation therefore requires labeled examples, a defined observation horizon, and comparisons against suitable baselines. The current work implements candidate discovery and ranking but does not yet report predictive accuracy or a validated early-detection advantage.
+34`tSynthesis and Research Gap
+35`tThe reviewed literature demonstrates the value of semantic topic modeling, temporal analysis, and scalable online-content processing [4], [3], [5]–[7]. Search-interest research further suggests that external indicators can complement content activity [8]. These methods provide a foundation for a workflow that discovers topics, monitors their activity, ranks candidates, and presents supporting evidence.
+36`tComparison with Existing Approaches and Exploratory Baselines
+37`tExisting approach / diagnostic
+38`tObserved evidence and limitation
+39`t
+40`tKeyword-frequency baseline
+41`t“AI”: 178/190 (93.68%); “artificial”: 148/190 (77.89%); “artificial intelligence”: 146/190 (76.84%). Generic frequency is not a measure of emerging-trend quality.
+42`t
+43`tPublication-week burst baseline
+44`tWeekly publication-date counts: 1, 4, 5, 25, and 155. AWS/Amazon Web Services: 13 latest-week records; smoothed rate ratio 6.231. Single-batch collection and syndication prevent real-time growth claims.
+45`t
+46`tBERTopic semantic clustering
+47`t190 records; 16 non-noise topics; 153 assigned (80.53%); 37 noise (19.47%). Assignment counts do not establish topic quality or superiority.
+48`t
+49`tEstablished burst methods [5]–[7] and Google Trends [8]
+50`tPublished methods are compared at the literature level; no controlled replication was run. A separate India Google Trends export has 53 weekly observations across five query topics (7 Dec. 2025–6 Dec. 2026); it was not fused with the corpus.
+51`t
+52`tNote: Keyword and publication-week diagnostics were computed on the same 190-record corpus. The burst-method comparison remains literature-level; the available diagnostics are not controlled replications or a head-to-head performance benchmark.
+53`tExisting approaches often emphasize one stage of the process, such as topic extraction, burst detection, search-interest analysis, or recommendation. A practical monitoring workflow must connect these stages while preserving the provenance and availability of the evidence used in each ranking.
+54`tThe research gap addressed here is the integration of semantic topic discovery, temporal monitoring, evidence-aware scoring, and niche-oriented content generation in one application workflow. The present paper reports an implementation study, not a completed comparative evaluation. A stratified human review of 60 records is included as preliminary descriptive evidence; however, a larger independently annotated gold-standard corpus, a validated topic-coherence protocol, corpus-wide detection precision and recall, and controlled baseline comparisons remain necessary for a full effectiveness assessment.
+55`tProposed Methodology
+56`t/
+57`tTratepra System Architecture.
+58`tFigure 1 presents the proposed Tratepra architecture. The system is organized into source connectors, preprocessing, semantic topic modeling, temporal analysis and scoring, persistence, and a user-facing application. The architecture is extensible to discussion and search-interest sources. The experiment described in this paper uses the Google News records available in the evaluated run; Reddit and Google Trends are not presented as active experimental inputs.
+59`tSocial Media Data Acquisition
+60`tThe acquisition layer is designed around pluggable connectors. The proposed framework can ingest published content and, when configured, discussion and search-interest observations. For the reported experiment, the candidate corpus was collected through the Google News workflow. No Reddit community dataset was collected, and no subreddit was selected for this study. A separate Google Trends export (India; 53 weekly observations; five query topics; 7 December 2025–6 December 2026) was examined as an independent descriptive series, not as input to the evaluated corpus. Consequently, the study does not measure Reddit engagement or source-fusion performance.
+61`tData Preprocessing
+62`tPreprocessing checks candidate records for missing fields, duplicate items, malformed text, and language suitability before they enter the topic-discovery workflow. Records that fail the configured filtering requirements are excluded from downstream processing. Source-specific temporal observations would require additional alignment and normalization before they could be combined; this multi-source synchronization was not evaluated in the present run.
+63`tSemantic Feature Extraction
+64`tSentence-Transformer embeddings [2] represent the semantic content of processed text as numerical vectors. BERTopic applies UMAP for dimensionality reduction [11] and HDBSCAN for density-based clustering [12], then derives class-based TF-IDF topic representations [3]. Topic representations and associated document metadata are then retained for subsequent temporal analysis and evidence inspection. The present experiment reports the discovered application topics but does not claim a measured topic-coherence score.
+65`tData Quality Assessment and Reliability
+66`tData-quality checks are applied before topic modeling and trend analysis. They include validation of text integrity, duplicate handling, required metadata, timestamps, and language filtering. The recorded candidate dataset was collected from December 1 to December 10, 2026 and contained 316 records; 252 were processed and 64 were rejected during filtering. These counts describe the recorded run and should not be interpreted as a measure of topic-detection accuracy.
+67`tMulti-Source Signal Fusion
+68`tThe framework is designed to combine source-specific signals only after candidate topics have been matched and observations have been placed in comparable analysis windows. Reddit can contribute discussion activity through available post scores and comment counts; these interaction fields form the platform-dependent engagement indicator. Google Trends contributes query-level relative search-interest observations. Candidate-topic matching uses term overlap between the topic representation and the configured query terms. Because Google Trends reports a relative index whose scale depends on the selected query, geography, and time range, values from independently retrieved query series must not be interpreted as directly comparable absolute search volumes. A reproducible deployment should retain the query, geography, retrieval interval, and time-bin metadata, transform each series using a documented within-series procedure (for example, percentile-rank normalization within each query series), and aggregate only after matching the series to a topic and a common observation window. This avoids treating independently scaled Google Trends indices as directly comparable magnitudes. Cross-source activity is a separate indicator of the representation of configured text sources within a topic; it is not a substitute for temporal alignment. The resulting available indicators enter the six-factor weighted score, with missing indicators excluded rather than set to zero, available weights renormalized, and the score withheld when weighted coverage is below 0.50. This describes the intended integration and scoring logic, not a completed Reddit–Google Trends fusion experiment.
+69`tFor the evidence reported here, the evaluated dashboard and BERTopic corpora contain Google News records only. The separate India Google Trends export contains 53 weekly relative-interest observations for five AI-related queries from 7 December 2025 to 6 December 2026; it was analyzed descriptively and was not joined to the Google News records. No Reddit records or subreddit-level observations were collected. Therefore, the study does not estimate a fused Reddit-engagement/Google-Trends signal, test cross-source lead–lag effects, or validate the six-factor score with all signals simultaneously available.
+70`tMicro-Trend Detection and Ranking
+71`tTopics are monitored across successive observation windows. Growth measures the relative change in topic-document volume between adjacent windows; the implementation normalizes the growth percentage to a 0–100 indicator scale, with zero growth mapped to the midpoint. A growth value is unavailable when the preceding-window baseline is zero, and sparse baselines are flagged. Momentum represents the change in growth across successive windows and requires sufficient temporal history. Novelty is estimated from cosine distance between the current topic representation and previously stored topic centroids; it is unavailable when no prior topic history exists. Engagement is source-dependent: the implementation derives it from available YouTube or Reddit interaction fields, while Google News RSS records do not supply those engagement fields. These indicators support candidate monitoring but do not by themselves establish that a topic will become a sustained trend. Lifecycle labels are assigned separately from the numerical Trend Score.
+72`tAI-Based Content Generation
+73`tAfter candidate topics are presented, a user can select a topic and a content niche for content assistance. The selected topic context can be sent to a locally hosted language model through Ollama to generate hooks or short-form script suggestions. This stage demonstrates an application workflow; the quality and factuality of generated content have not been quantitatively evaluated.
+74`tSystem Implementation Details
+75`tThe implementation uses Python-based services for data ingestion and analysis, PostgreSQL for persistence, and a FastAPI backend to expose application functionality. The frontend presents discovered topics, lifecycle states, score availability, and supporting evidence. The configured architecture includes connectors for multiple sources, but the results reported here are limited to the Google News collection used in the evaluated run.
+76`tCandidate records are normalized and checked before semantic processing. Sentence-Transformer embeddings [2] are generated from the available text fields and supplied to BERTopic [3], which uses UMAP [11] and HDBSCAN [12] in the configured topic-discovery pipeline. The resulting topic assignments are stored with document metadata so that topic activity can be examined across observation windows.
+77`tBERTopic produces topic clusters from the semantic representations. The application retains topic and document information for temporal monitoring and evidence inspection. The number of discovered topics is an implementation output and should not be interpreted as a measure of topic-model quality without an independent coherence or human-validation procedure.
+78`tThe Trend Score combines up to six normalized indicators: growth, momentum, engagement, novelty, Google Trends search interest, and cross-source activity. Let A denote the set of indicators available for a topic in the evaluated window, wᵢ the configured weight of indicator i, and sᵢ its normalized value on a 0–100 scale. The weighted score and weighted signal coverage are defined as follows:
+79`tT = [Σ(i ∈ A) wᵢ sᵢ] / [Σ(i ∈ A) wᵢ]	(1)
+80`tC = [Σ(i ∈ A) wᵢ] / [Σ(i ∈ I) wᵢ]	(2)
+81`twhere I is the complete set of configured indicators. A numerical Trend Score is reported only when C ≥ 0.50; otherwise, the score is withheld. The weights of available indicators are renormalized over A, and unavailable signals are not treated as zero. This score-availability condition is independent of lifecycle classification. Lifecycle labels are assigned using configurable temporal rules and minimum evidence requirements; they are not score-ranking thresholds. The implementation requires at least two observation windows and five documents across the supplied windows before assigning a lifecycle label. Emerging, growing, peaking, and declining states apply additional growth, absolute-volume, historical-peak, and persistence safeguards as summarized in Table II.
+82`tThe configured weights are: growth = 0.30; momentum = 0.20; engagement = 0.15; novelty = 0.15; Google Trends search interest = 0.10; and cross-source activity = 0.10. These are initial heuristic configuration weights, not weights learned through optimization or established by a controlled validation study. Growth is derived from adjacent-window document-volume change; momentum captures change in growth over time; novelty uses distance from previously stored topic centroids; and engagement uses platform-specific interaction signals where available. Search-interest and cross-source indicators require their corresponding external observations. In the reported Google News-only runs, the full set of signals was not available; therefore, the results demonstrate score-coverage and withholding behavior, not the validity of a fully populated six-signal score.
+83`tConfigured Topic Lifecycle Rules
+84`tLifecycle state
+85`tImplemented classification rule (configurable)
+86`t
+87`tMinimum evidence
+88`tAt least 2 observation windows and at least 5 total documents across the supplied windows; otherwise no lifecycle label.
+89`t
+90`tEmerging
+91`tEither a new-topic condition (previous-window volume below the reliable-baseline floor, current volume at least 5, and no more than 2 earlier non-zero windows), or growth at least 25%, higher than the previous growth value, with an absolute document increase of at least 3.
+92`t
+93`tGrowing
+94`tLatest growth at least 10% and absolute document increase of at least 3.
+95`t
+96`tPeaking
+97`tAt least 3 windows; current volume is at least 90% of the historical peak and at least 1.3 times the mean of earlier windows, while latest growth is below 10% or unavailable.
+98`t
+99`tDeclining
+100`tLatest growth at most −10%, and the preceding growth is negative or unavailable (sustained decline condition).
+101`t
+102`tScore availability
+103`tSeparate from lifecycle: weighted signal coverage must be at least 0.50; otherwise the numerical trend score is withheld.
+104`t
+105`tThese are implementation configuration thresholds, not statistically learned cut-offs. Topics that do not meet a lifecycle rule may remain unclassified.
+106`tExperimental Results and Discussion
+107`tDashboard Run Results
+108`tThe evaluated run used the Google News candidate corpus. The recorded dataset, collected from December 1 to December 10, 2026, contained 316 candidate records, of which 252 passed the configured processing and language-filtering steps and 64 were rejected. The application dashboard reported 10 active trends, including 3 emerging trends and no topics classified as growing at the time of the captured run. Scores were withheld for 5 topics because their available signal coverage did not satisfy the configured minimum. Figure 2 shows the trend-discovery output, while Figure 3 shows the dashboard presentation. These screenshots document application behavior; they are not independent evidence of predictive accuracy. A later, separate dry-run diagnostic is reported independently below; its 186-document input must not be combined with the 316-record dashboard run.
+109`t/
+110`tTratepra Discover Dashboard Showing Active and Emerging Trends.
+111`t/
+112`tTratepra Trends Dashboard Showing Topic Scores and Score Withholding.
+113`tDescriptive Statistics of the Evaluated Run
+114`tObserved measure
+115`tRun result
+116`t
+117`tCandidate records collected
+118`t316
+119`t
+120`tRecords processed
+121`t252
+122`t
+123`tRecords rejected
+124`t64
+125`t
+126`tActive trends reported
+127`t10
+128`t
+129`tEmerging trends reported
+130`t3
+131`t
+132`tScores withheld
+133`t5
+134`t
+135`tCollection period
+136`t1–10 December 2026
+137`t
+138`tNote: Descriptive implementation-run statistics only; these values do not establish detection accuracy, precision, recall, F1-score, topic coherence, or baseline superiority.
+139`tExamples of Observed Trend Scores in the Dashboard
+140`tDashboard topic
+141`tScore
+142`tLifecycle
+143`tGrowth / coverage
+144`t
+145`tOpen / Skills / Agent
+146`t31
+147`tDeclining
+148`t−100%
+149`t
+150`t2026 / Knuggets / Limits
+151`t29
+152`tUnclassified
+153`t−75%
+154`t
+155`tCoding / Agents / Code
+156`t26
+157`tDeclining
+158`t−95%
+159`t
+160`tAmazon / Aws / Web
+161`t23
+162`tUnclassified
+163`t−100%
+164`t
+165`tGoogle / App / Bloggoogle
+166`t23
+167`tUnclassified
+168`t−100%
+169`t
+170`tHoliday / List / 45
+171`tWithheld
+172`tEmerging
+173`t45% coverage; growth unavailable
+174`t
+175`tValues transcribed from the original Tratepra Trends dashboard capture. These are application outputs from the displayed run, not labeled ground-truth outcomes or predictive-performance metrics.
+176`tEvaluation Metric Availability
+177`tEvaluation measure
+178`tResult / evidence
+179`t
+180`tCandidate records
+181`t316 observed
+182`t
+183`tProcessed / rejected
+184`t252 / 64 observed
+185`t
+186`tActive / emerging trends
+187`t10 / 3 dashboard output
+188`t
+189`tScores withheld
+190`t5 due to coverage threshold
+191`t
+192`tHuman review (n=60)
+193`tAI relevance: 50 yes (83.3%), 6 uncertain (10.0%), 4 no (6.7%). Cluster match: 25 yes, 3 no, 27 uncertain; 5 noise N/A. Decisive-match proportion: 25/28 (89.3%), descriptive only.
+194`t
+195`tExploratory document-level NPMI
+196`tMean −0.2757; median −0.3319; 12/16 topics below zero. Not canonical C_v or standard sliding-window NPMI.
+197`t
+198`tBaseline comparison
+199`tQualitative literature comparison only
+200`t
+201`tAccuracy, precision, recall, and F1-score are not reported because no independent corpus-wide gold-standard labels are available. Canonical C_v or standard sliding-window topic coherence was not measured; established topic-coherence research emphasizes systematic evaluation against topic interpretability [9], [10]. The preliminary document-level NPMI diagnostic is reported separately and is not treated as a validated coherence score.
+202`tSeparate Dry-Run Diagnostic
+203`tA separate dry-run diagnostic evaluation was conducted to examine topic assignment and evidence availability; it was not the same execution as the 316-record dashboard run. The diagnostic included 186 text documents with embeddings. Of these, 156 passed validation and 30 were rejected as non-English. BERTopic discovered 11 topics, assigning 136 documents to topic clusters and classifying 20 documents (12.82% of the eligible set) as noise. Mean embedding cohesion was 0.6816, which indicates vector-space tightness and is not a semantic topic-coherence score. Eight of the eleven topic names were flagged for manual review. All eleven topics had their Trend Scores withheld because measured weighted signal coverage was 0.0 in this dry run. The manual-review fields in the generated report were unfilled; therefore, these topics cannot be described as human-validated.
+204`tSeparate Dry-run Topic Diagnostic Results
+205`tDiagnostic measure
+206`tObserved result
+207`t
+208`tInput documents
+209`t186 with embeddings; 156 eligible; 30 rejected (non-English)
+210`t
+211`tTopic assignment
+212`t11 topics; 136 assigned; 20 noise (12.82% of eligible)
+213`t
+214`tMean embedding cohesion
+215`t0.6816 (vector-space tightness only; not semantic coherence)
+216`t
+217`tScore availability / naming review
+218`t11/11 scores withheld (coverage 0.0); 8/11 topic names flagged for review
+219`t
+220`tThe semantic topic-modeling stage groups related records into topic clusters, after which temporal analysis compares topic activity across observation windows. The dashboard exposes topic lifecycle information and the availability of a numerical score. The count of active or emerging topics is descriptive of this run and does not establish that the topics were detected earlier than competing methods.
+221`tOffline Topic Modeling and Baseline Diagnostics
+222`tThe offline BERTopic corpus contains 190 Google News RSS records dated 23 October–20 November 2026, all collected in one batch on 20 November; BERTopic produced 16 non-noise topics (153 assigned; 37 noise), with topic sizes of 5–24. This corpus is separate from the dashboard-reported 316 candidates (1–10 December 2026; 252 processed; 64 rejected) and the 186-document diagnostic dry run (156 eligible; 30 non-English rejections); counts are not pooled. The 186-document report persisted no data, and its original database snapshot was not independently reproduced. RSS records contain headlines and descriptions, not full article bodies. No Reddit records were collected and no subreddit/community was selected. A separate India Google Trends export contains 53 weekly relative-interest observations for five AI-related query topics (Generative AI, AI agents, large language models, retrieval-augmented generation, and multimodal AI) from 7 December 2025 to 6 December 2026; it was analyzed independently, not used as BERTopic input, and not fused with Google News.
+223`tTwo exploratory baselines were examined on this offline corpus. A document-frequency keyword baseline was dominated by generic terms: “AI” appeared in 178 of 190 documents (93.68%), “artificial” appeared in 148 (77.89%), and the phrase “artificial intelligence” appeared in 146 (76.84%). A weekly burst-count diagnostic recorded 1, 4, 5, 25, and 155 documents across successive publication-date weeks. However, all 190 records were collected in one batch, and syndicated duplicates were detected; therefore, these counts may reflect collection and publisher-syndication effects rather than genuine changes in public interest. The baselines are reported as descriptive diagnostics only and do not establish that BERTopic or Tratepra outperforms keyword-frequency or burst-detection methods.
+224`tRule-Based Audit and Human Review
+225`tA separate rule-based audit of the 190 records classified 116 documents into specific subject labels, 43 into a broad General AI category, and left 31 unresolved. It flagged 8 potentially mixed clusters and 17 possible duplicate-title pairs. This audit used deterministic title/description phrase rules and was not human annotation; its agreement with BERTopic is not treated as accuracy, precision, recall, or F1-score. Duplicate and mixed-topic findings are retained as data-quality limitations requiring human review.
+226`tA stratified human review covered 60 records sampled across the 16 BERTopic topics and the noise group. Using RSS titles, descriptions, and topic terms, reviewers marked AI-trend relevance as 50 yes (83.3%), 6 uncertain (10.0%), and 4 no (6.7%). For non-noise records, cluster match was 25 yes (45.5%), 3 no (5.5%), and 27 uncertain (49.1%); 5 noise records (8.3% of the sample) were not applicable. Among the 28 decisive non-noise judgements only, 25 were positive (89.3%). This conditional sample proportion is descriptive and is not model accuracy, precision, recall, or F1: uncertain cases were excluded, sampling was stratified, and no independent gold-standard topic mapping was established. The review used RSS titles and available descriptions, not full articles.
+227`tIn the independent audit, Topics 0, 5, and 15 were flagged as potentially mixed; Topic 5 contained four subject categories among five classifiable records. Topic 9 had no clearly classifiable records, while 3 of 4 classifiable Topic 12 records concerned policy and governance. These are exploratory signals, not topic-accuracy or coherence measures.
+228`tDiscussion
+229`tThe experiments demonstrate the ingestion, filtering, topic-discovery, temporal-monitoring, dashboard, and score-withholding workflow. The 60-record review is preliminary and does not establish corpus-wide accuracy, precision, recall, F1-score, or predictive lead time. The 89.3% cluster-match proportion is conditional on decisive judgements, not a standard metric. Exploratory document-level NPMI across 16 topics had a mean of −0.2757 and median of −0.3319, with 12 values below zero; this is not canonical C_v or standard sliding-window NPMI [9], [10]. Keyword-frequency and publication-week burst-count baselines were also calculated on the 190-record corpus, but single-batch collection and publication-date binning prevent a valid temporal head-to-head comparison. A separate Google Trends export provides independent weekly relative-interest observations, not a fused model input. No Reddit communities were sampled. The findings are therefore descriptive. Future work requires a larger independent annotation set, richer text, longitudinal multi-source collection including explicitly selected Reddit communities, validated coherence evaluation, and reproducible controlled baseline experiments.
+230`tConclusion
+231`tThis paper presented Tratepra, an AI-driven framework that integrates semantic topic discovery, temporal monitoring, evidence-aware trend scoring, and niche-oriented content assistance. Sentence-Transformer embeddings and BERTopic support the grouping of semantically related news records, while successive observation windows are used to monitor changes in topic activity. The scoring implementation combines six configured indicators and reports a score only when available weighted signal coverage reaches 0.50. In the evaluated Google News dashboard run, 316 candidate records were collected between 1 and 10 December 2026; 252 were processed and 64 were rejected, while the dashboard displayed 10 active trends, including 3 emerging trends, and withheld scores for 5 topics because the coverage requirement was not met. A separate offline corpus of 190 Google News RSS records was used for BERTopic and baseline diagnostics, and a stratified human review of 60 records found 50 relevant, 6 uncertain, and 4 not relevant to AI trends; cluster-match judgements were 25 yes, 3 no, 27 uncertain, and 5 not applicable noise records. These findings are descriptive and do not establish corpus-wide accuracy, precision, recall, F1-score, predictive lead time, or superiority over existing methods. No Reddit communities were sampled, and the separate Google Trends series was not fused with the Google News corpus; multi-source fusion therefore remains an architectural capability rather than an experimentally validated result. Future work will expand independent annotation, evaluate canonical topic coherence, collect aligned longitudinal multi-source data, and conduct reproducible quantitative comparisons with established trend-detection baselines.
+232`tReferences
+233`tD. M. Blei, A. Y. Ng, and M. I. Jordan, “Latent Dirichlet Allocation,” Journal of Machine Learning Research, vol. 3, pp. 993–1022, Jan. 2003.
+234`tN. Reimers and I. Gurevych, “Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks,” in Proc. 2019 Conf. Empirical Methods in Natural Language Processing and the 9th Int. Joint Conf. Natural Language Processing (EMNLP-IJCNLP), Hong Kong, China, 2019, pp. 3982–3992, doi: 10.18653/v1/D19-1410.
+235`tM. Grootendorst, “BERTopic: Neural topic modeling with a class-based TF-IDF procedure,” arXiv preprint arXiv:2203.05794, 2022.
+236`tP. Nedungadi, G. Veena, K.-Y. Tang, R. R. K. Menon, and R. Raman, “AI Techniques and Applications for Online Social Networks and Media: Insights From BERTopic Modeling,” IEEE Access, vol. 13, pp. 37389–37407, 2025, doi: 10.1109/ACCESS.2025.3543795.
+237`tJ. Kleinberg, “Bursty and Hierarchical Structure in Streams,” in Proc. 8th ACM SIGKDD Int. Conf. Knowledge Discovery and Data Mining, Edmonton, AB, Canada, 2002, pp. 91–101, doi: 10.1145/775047.775061.
+238`tM. Cataldi, L. Di Caro, and C. Schifanella, “Emerging Topic Detection on Twitter based on Temporal and Social Terms Evaluation,” in Proc. 10th Int. Workshop on Multimedia Data Mining (MDMKDD ’10), Washington, DC, USA, 2010, Art. 4, 10 pp., doi: 10.1145/1814245.1814249.
+239`tM. Mathioudakis and N. Koudas, “TwitterMonitor: Trend Detection over the Twitter Stream,” in Proc. ACM SIGMOD Int. Conf. Management of Data, Indianapolis, IN, USA, 2010, pp. 1155–1158, doi: 10.1145/1807167.1807306.
+240`tH. Choi and H. Varian, “Predicting the Present with Google Trends,” The Economic Record, vol. 88, no. s1, pp. 2–9, 2012, doi: 10.1111/j.1475-4932.2012.00809.x.
+241`tD. Mimno, H. Wallach, E. Talley, M. Leenders, and A. McCallum, “Optimizing Semantic Coherence in Topic Models,” in Proc. Conf. Empirical Methods in Natural Language Processing (EMNLP), Edinburgh, U.K., 2011, pp. 262–272.
+242`tM. Röder, A. Both, and A. Hinneburg, “Exploring the Space of Topic Coherence Measures,” in Proc. 8th ACM Int. Conf. Web Search and Data Mining (WSDM), Shanghai, China, 2015, pp. 399–408, doi: 10.1145/2684822.2685324.
+243`tL. McInnes, J. Healy, N. Saul, and L. Großberger, “UMAP: Uniform Manifold Approximation and Projection,” Journal of Open Source Software, vol. 3, no. 29, Art. no. 861, 2018, doi: 10.21105/joss.00861.
+244`tL. McInnes, J. Healy, and S. Astels, “hdbscan: Hierarchical density based clustering,” Journal of Open Source Software, vol. 2, no. 11, Art. no. 205, 2017, doi: 10.21105/joss.00205.

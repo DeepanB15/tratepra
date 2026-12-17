@@ -1,0 +1,97 @@
+﻿document_id,status,publisher,preexisting_article_status,preexisting_text_nonempty,robots_or_request_reason
+c08baf25-c38d-4556-be1e-da76cdb76cbd,robots_blocked,KDnuggets,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+0b7510f4-9a0b-4974-b265-4ac6fe52d0a9,robots_blocked,Unite.AI,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+f777d950-fe5f-4373-9580-1c14a6fc218b,robots_blocked,Howl.Link,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+acf123e9-2fdf-4f2b-bea0-4d9a6ff6757f,robots_blocked,HackerNoon,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+69be6e24-2f8a-4d95-b19a-fd92b1fb392d,robots_blocked,SiliconANGLE,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+c97500c2-ed32-4e62-b758-8c4eecd8cbca,robots_blocked,blog.google,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+cf5e9bb4-4012-443b-9b7d-5a99d6b033d1,robots_blocked,news.lavx.hu,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+8e332466-f021-49a9-8f7c-6e580946fc22,robots_blocked,Databricks,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+cb3fa09a-fe23-419c-bea8-b0ee5838b5fb,robots_blocked,The GitHub Blog,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+20311417-3fb1-40ab-b7a3-7c913cde136e,robots_blocked,Dealroom,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+aae5ee8a-6ff9-43c2-a035-53b29d8ca1fe,robots_blocked,GBHackers News,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+6ce5d1c0-ab51-428b-9f29-87d4d3421690,robots_blocked,Medium,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+d2202645-50e2-400b-a858-e86b40f40087,robots_blocked,Wisevoter,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+cd5bf480-ef88-4fc6-a252-be1f22a28772,robots_blocked,BigGo Finance,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+e488dc06-aba1-48dc-bc5e-f7ca598bd102,robots_blocked,The Decoder,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+f6cda795-4430-4cec-8612-8aafe9a1f4c3,robots_blocked,Quasa.io,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+1daa14e1-6c09-4b96-ad0b-8c8d521bf687,robots_blocked,DevOps.com,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+2407dd22-a267-4906-a145-ac24a8070e7d,robots_blocked,Microsoft,unavailable,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+b47c085d-416e-4c84-a31a-277485c16a69,robots_blocked,wiz.io,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+3e36d6a0-3ec3-48cd-8cfe-269ab2a1c679,robots_blocked,Industrial Cyber,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+3fb5c06e-3f13-4ea8-a639-f73030291600,robots_blocked,The New Stack,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+e98c7658-44fc-498b-aec4-7969800b9f8a,robots_blocked,GovInsider,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+2ede67bc-ccca-4ad6-bb9b-aa413ac8c5db,robots_blocked,The Register,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+98435d36-8a56-4fce-85c0-157ab72aa76c,robots_blocked,DevOps.com,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+0bf9a1d9-044e-4864-aa44-a325f3f4d5e1,robots_blocked,Unit 42,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+fc55d806-79a6-43d1-9800-c20aabdc3aa4,robots_blocked,Snyk,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+fc1dcffc-ebfd-44ce-98e8-b750f7e65886,robots_blocked,IT Security Guru,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+2a470215-c08c-459c-940d-3536ebb21a6d,robots_blocked,National Cyber Security Centre,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+e7205d22-d62c-400b-8c2c-105fe6ab41a3,robots_blocked,infoq.com,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+e33addc7-e7f8-4b56-a8fe-08b2b6120e4b,robots_blocked,Yahoo Finance,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+a8b116b5-3a7e-4fe4-a706-ebc00eed05dc,robots_blocked,BigGo Finance,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+3c169a90-a574-456a-bf72-6b4d0488018c,robots_blocked,infoq.com,unavailable,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+a530875e-008e-45f2-a262-1209342dcf1b,robots_blocked,The Futurum Group,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+c486fc82-5c71-45d8-a87a-4742cc39b827,robots_blocked,The Hacker News,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+6b78415d-3f0d-4108-9302-05faa3e5cc4e,robots_blocked,Forbes,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+230d1a93-2211-4123-91c8-5162e89bf0b1,robots_blocked,The Decoder,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+de533714-78c3-42b3-ab2c-6fabb02ed125,robots_blocked,Yahoo Finance,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+7e164f56-a003-4728-885f-3e906316d425,robots_blocked,The New Stack,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+08cf44ad-cd76-41d3-b456-8ff94b52188e,robots_blocked,PPC Land,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+aec41eb5-b87d-45e3-a0f0-d97fdefa65c3,robots_blocked,CASRAI,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+0f13fc7b-444c-4222-8097-842e04fa8f33,robots_blocked,Sifted,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+74a6c445-7557-4b9a-8a2e-d92497eb99b6,robots_blocked,CNBC,unavailable,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+429bcafd-bde6-4b10-87e0-398d21310e26,robots_blocked,Crypto Briefing,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+486abc2b-e015-42e3-aca5-5c54826163d8,robots_blocked,Yahoo Finance,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+b72c67fc-7ac1-4ccb-9e6c-517713d17808,robots_blocked,InfoWorld,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+5aaedc2b-7b62-4c46-ba7e-94c01513e76e,robots_blocked,InfoWorld,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+2f778c89-be0b-4272-b83d-4e5bd0803aca,robots_blocked,Amazon Web Services (AWS),rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+9d2b5b4a-377f-4582-adcc-39f9abaac83d,robots_blocked,Esri,unavailable,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+845d5a25-98ac-4ad0-a83d-82db54a438f9,robots_blocked,HackerNoon,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+d451e9c7-be96-4892-8b9d-5f7873397d56,robots_blocked,Benzinga,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+fa30df78-e86e-4dd9-b71b-6cb09ed5913f,robots_blocked,Amazon Web Services (AWS),rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+a40c901e-aead-473b-a19a-0c41a7ef9b9a,robots_blocked,www.embedded.com,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+96b66001-cc70-4867-bec8-c07b6f4d0c11,robots_blocked,Forbes,unavailable,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+b0a0061b-4fcf-4496-93c3-6fadb52feb55,robots_blocked,Mexico Business News,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+31a0dac9-36a0-40db-9133-bbdbd8273e5b,robots_blocked,RS Web Solutions,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+b8018463-b465-463b-a0a1-08b2ae399ad8,robots_blocked,Microsoft,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+00b4c12a-cdfc-456e-9883-f35995cb8536,robots_blocked,Healthcare IT News,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+fd8823bc-3063-4fd3-bdbd-995946af6fff,robots_blocked,KDnuggets,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+c6740667-86dd-483f-8cce-456641fcb92e,robots_blocked,explainx.ai,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+a408d3ab-869e-488e-93cb-c159e0d6a8e5,robots_blocked,news.lavx.hu,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+c8d77f89-282c-450b-819b-99febd0637a6,robots_blocked,Amazon Web Services,unavailable,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+4cc68ad3-ae2c-4b52-9858-86b8b79df9bb,robots_blocked,CyberSecurityNews,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+9c1fc257-bd02-463f-b289-7d99791b3797,robots_blocked,SOC Prime,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+e8839d9e-8340-4b2f-939f-9caf87d7cd0c,robots_blocked,The New Stack,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+118f7f43-1291-4be5-94af-9bbbb68d8de7,robots_blocked,Microsoft,unavailable,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+7198c7e3-064b-4bea-a076-9ac3c5744c01,robots_blocked,infoq.com,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+86eacfa2-52aa-4a33-a000-163e99fe44b5,robots_blocked,Cloud Security Alliance (CSA),unavailable,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+ea3fa720-4961-468d-828f-2c4874cc7ea9,robots_blocked,Google Cloud,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+5c4e5005-d0f5-4ec8-8b77-b21ecd200daf,robots_blocked,InfoWorld,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+739ef63f-89f1-42e4-8ec3-9ffa48878cc1,robots_blocked,DevOps.com,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+49454421-cd70-4d7e-abc8-794c243cc58b,robots_blocked,Esri,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+f2037d04-27b8-48be-b16c-1b4747c3b480,robots_blocked,Crypto Briefing,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+d83db958-df32-4803-b959-a7b973316c2f,robots_blocked,MarkTechPost,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+3ab996ed-133d-467e-9326-28ca7df71561,robots_blocked,Amazon Web Services,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+043c170a-4937-4289-b47f-a0dc1d245198,robots_blocked,Cloud Security Alliance (CSA),rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+0d2a4c42-71be-4d5a-ae61-8d54af8b4f5f,robots_blocked,blog.google,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+3a083844-b080-4988-9263-c1e357d55814,robots_blocked,Microsoft,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+dca8e804-bb75-40b3-85c6-f16f75589b90,robots_blocked,Tech Times,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+d298f2f5-259f-4547-86d8-8bec522d7326,robots_blocked,Google Open Source Blog,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+51fd81e8-6a6b-4bd4-a2f9-dc8cbabd3de5,robots_blocked,infoq.com,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+d19490d3-8d10-4d34-8f98-d74c875ecd86,robots_blocked,infoq.com,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+5e9aac70-e9dd-4db6-b29e-285800351e81,robots_blocked,Search Engine Journal,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+4d979ac7-fd23-4a2f-af67-9b92d51b6289,robots_blocked,Dark Reading,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+b6fe0380-75f2-4c8c-a21e-4c238c7a5302,robots_blocked,BigGo Finance,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+f3d978e5-46e4-406c-9b18-606282d0d874,robots_blocked,GitGuardian Blog,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+225c2b81-1358-4cad-b1db-ae08e9c2953b,robots_blocked,Israel Defense,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+6a51d4fe-97e1-42bc-838a-b0f290db400a,robots_blocked,The Decoder,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+bddc3015-de1a-46f7-a2d6-d7730d57a7d1,robots_blocked,"THE ELEC, Korea Electronics Industry Media",rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+4721142d-6676-411e-878c-69b5ab2e1054,robots_blocked,yespress.io,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+a9132d1c-8011-4c5d-a682-c7e4c1a577b7,robots_blocked,InfoWorld,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+22e64eb4-65f6-4a85-a89d-8355305ded95,robots_blocked,InfoWorld,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+ec7f4ae2-8434-4726-b61e-f355355fcb27,robots_blocked,AIMultiple,unavailable,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+650e994d-958e-4ce5-920a-fd953c8e6115,robots_blocked,SiliconANGLE,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+d6e1fad4-ffb1-420b-8bd4-ffcb62550497,robots_blocked,TechCrunch,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+0dbd0799-e806-4341-83fd-b118cbb5bc77,robots_blocked,Help Net Security,rss_only,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched
+e3128495-1d0a-447f-a45b-129556dac0c8,robots_blocked,The New Stack,unavailable,False,robots.txt HTTP 200; https://news.google.com/robots.txt; path denied before request; no page content fetched

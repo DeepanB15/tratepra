@@ -1,0 +1,6 @@
+﻿google_trends_query_topic,reddit_category,google_news_category,mapping_rule,status
+Generative AI,Generative AI,Generative AI,"one-to-one pre-specified semantic category; assign from post/article content, not date or subreddit alone",PROPOSED; requires content annotation and mapping validation before analysis
+AI agents,AI agents,AI agents,"one-to-one pre-specified semantic category; assign from post/article content, not date or subreddit alone",PROPOSED; requires content annotation and mapping validation before analysis
+Large language models,Large language models,Large language models,"one-to-one pre-specified semantic category; assign from post/article content, not date or subreddit alone",PROPOSED; requires content annotation and mapping validation before analysis
+Retrieval-augmented generation,Retrieval-augmented generation,Retrieval-augmented generation,"one-to-one pre-specified semantic category; assign from post/article content, not date or subreddit alone",PROPOSED; requires content annotation and mapping validation before analysis
+Multimodal AI,Multimodal AI,Multimodal AI,"one-to-one pre-specified semantic category; assign from post/article content, not date or subreddit alone",PROPOSED; requires content annotation and mapping validation before analysis

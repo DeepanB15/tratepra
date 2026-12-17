@@ -1,0 +1,188 @@
+{
+  "audit_created_utc": "2026-12-17T12:41:16.775161+00:00",
+  "dataset_a_dashboard": {
+    "user_provided_description": {
+      "candidate_records": 316,
+      "period_start": "2026-12-01",
+      "period_end": "2026-12-10",
+      "processed": 252,
+      "rejected": 64
+    },
+    "repository_verification": "NOT VERIFIED: no corresponding export/report identified; configured project database contains only the separate 190-record Google News source."
+  },
+  "dataset_b_bertopic": {
+    "path": "backend/evaluation_data/corpus.csv",
+    "format": "CSV",
+    "rows": 190,
+    "unique_document_ids": 190,
+    "duplicate_document_ids": 0,
+    "duplicate_full_rows": 0,
+    "duplicate_normalized_text": 0,
+    "duplicate_urls": 0,
+    "duplicate_content_hashes": 0,
+    "columns": [
+      "document_id",
+      "source",
+      "title",
+      "description",
+      "normalized_text",
+      "published_at",
+      "collected_at",
+      "article_status",
+      "article_method",
+      "content_hash",
+      "embedding_model",
+      "embedding_text_hash",
+      "url"
+    ],
+    "missing_by_field": {
+      "document_id": 0,
+      "source": 0,
+      "title": 0,
+      "description": 0,
+      "normalized_text": 0,
+      "published_at": 0,
+      "collected_at": 0,
+      "article_status": 0,
+      "article_method": 190,
+      "content_hash": 0,
+      "embedding_model": 0,
+      "embedding_text_hash": 0,
+      "url": 0
+    },
+    "published_dates": {
+      "column": "published_at",
+      "valid_count": 190,
+      "missing_count": 0,
+      "minimum_utc": "2026-10-23T07:00:00+00:00",
+      "maximum_utc": "2026-11-20T04:52:28+00:00"
+    },
+    "collected_dates": {
+      "column": "collected_at",
+      "valid_count": 190,
+      "missing_count": 0,
+      "minimum_utc": "2026-11-20T03:45:39.925730+00:00",
+      "maximum_utc": "2026-11-20T15:07:24.925890+00:00"
+    },
+    "source_counts": {
+      "google_news": 190
+    },
+    "article_status_counts": {
+      "rss_only": 190
+    },
+    "identifier_fields": {
+      "document_id_unique": true,
+      "url_present": true,
+      "content_hash_present": true,
+      "external_source_id_present": false
+    },
+    "assignment_path": "backend/evaluation_data/bertopic_results/topic_assignments.csv",
+    "assignment_rows": 190,
+    "assignment_ids_unique": true,
+    "corpus_assignment_ids_exact_match": true,
+    "assignment_topic_counts": {
+      "-1": 37,
+      "0": 24,
+      "1": 17,
+      "2": 14,
+      "3": 13,
+      "4": 11,
+      "5": 9,
+      "6": 9,
+      "7": 8,
+      "8": 8,
+      "9": 6,
+      "10": 6,
+      "11": 6,
+      "12": 6,
+      "13": 6,
+      "14": 5,
+      "15": 5
+    },
+    "export_report": {
+      "database_documents": 190,
+      "exported_documents": 190,
+      "exported_embeddings": 190,
+      "missing_embeddings": [],
+      "embedding_dimensions": 384,
+      "embedding_models": [
+        "sentence-transformers/all-MiniLM-L6-v2"
+      ],
+      "sources": [
+        "google_news"
+      ],
+      "article_statuses": [
+        "rss_only"
+      ],
+      "date_min": "2026-10-23T07:00:00+00:00",
+      "date_max": "2026-11-20T04:52:28+00:00"
+    },
+    "experiment_report": {
+      "experiment": "Tratepra offline BERTopic evaluation",
+      "corpus_documents": 190,
+      "embedding_dimensions": 384,
+      "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+      "source": "Google News",
+      "topic_count_excluding_noise": 16,
+      "noise_documents": 37,
+      "noise_rate_percent": 19.47,
+      "assigned_documents": 153,
+      "assigned_rate_percent": 80.53,
+      "topic_size_min": 5,
+      "topic_size_max": 24,
+      "topic_size_mean": 9.56,
+      "notes": []
+    }
+  },
+  "dataset_c_google_trends": {
+    "user_provided_description": {
+      "geography": "India",
+      "weekly_observations": 53,
+      "period_start": "2025-12-07",
+      "period_end": "2026-12-06",
+      "topics": [
+        "Generative AI",
+        "AI agents",
+        "Large language models",
+        "Retrieval-augmented generation",
+        "Multimodal AI"
+      ]
+    },
+    "repository_verification": "NOT VERIFIED: no Google Trends export identified and the configured project database has zero google_trends records."
+  },
+  "reddit": {
+    "candidate_artifacts": [],
+    "access_presence_only": {
+      "reddit_credentials_present_in_environment": false,
+      "reddit_credentials_keys_present_in_dotenv": true,
+      "reddit_rfr_approval_evidence_found": false,
+      "reddit_data_export_found": false,
+      "google_trends_credentials_present_in_environment": false,
+      "google_trends_credentials_keys_present_in_dotenv": true
+    },
+    "database_records": 0,
+    "approval_status": "NOT ESTABLISHED: configured OAuth client key names are present in ignored .env, but no RFR approval evidence or authorized export was found. Credentials are not approval and were not used."
+  },
+  "configured_project_database": {
+    "connection": "available",
+    "source_counts": [
+      {
+        "source": "google_news",
+        "records": 190,
+        "published_min_utc": "2026-10-23 07:00:00+00:00",
+        "published_max_utc": "2026-11-20 04:52:28+00:00",
+        "collected_min_utc": "2026-11-20 03:45:39.925730+00:00",
+        "collected_max_utc": "2026-11-20 15:07:24.925890+00:00"
+      }
+    ],
+    "reddit_records": 0,
+    "google_trends_records": 0
+  },
+  "manuscript_files_found": [],
+  "notes": [
+    "Dataset A/B/C are distinct and were not combined.",
+    "No Reddit or Google Trends API was called.",
+    "The separate Google Trends count of 53 is recorded as user-provided, not independently verified.",
+    "No source data files were modified."
+  ]
+}

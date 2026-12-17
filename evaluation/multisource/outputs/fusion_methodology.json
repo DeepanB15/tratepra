@@ -1,0 +1,34 @@
+{
+  "configured_weights": {
+    "growth": 0.3,
+    "momentum": 0.2,
+    "engagement": 0.15,
+    "novelty": 0.15,
+    "google_trends_search_interest": 0.1,
+    "cross_source_activity": 0.1
+  },
+  "weight_sum": 1.0,
+  "weights_are_heuristic_not_optimised": true,
+  "trend_score_equation": "T = sum(w_i * s_i for available signals) / sum(w_i for available signals)",
+  "coverage_equation": "C = sum(w_i for available signals) / sum(w_i for configured signals)",
+  "coverage_threshold": 0.5,
+  "score_withheld_below_threshold": true,
+  "missing_values_are_zero": false,
+  "available_weights_renormalised": true,
+  "implementation_inspection": {
+    "reddit_activity": "Counts by fitted topic and consecutive configured windows can feed temporal growth/momentum; no Reddit records here.",
+    "reddit_engagement": "log1p(max(score,0)) + 2*log1p(num_comments), averaged within topic, then percentile-ranked across observed topics; no community-size or impression normalization is implemented.",
+    "google_trends": "Query time series are matched by simple token overlap with topic terms; search interest is normalized change from first-third to last-third and needs at least six points. No explicit weekly topic-key alignment is performed in the existing pipeline.",
+    "cross_source": "Current cross-source score is 100 * observed text-source count / configured text-source count when at least two text connectors are configured. Google Trends is excluded from text source count. It can be positive with only one observed text source, so it is not a strict multi-source corroboration measure.",
+    "score_coverage": "Existing trend_score renormalizes available configured weights and withholds the score below 0.50 coverage.",
+    "normalization": "Growth and momentum are clipped to 0-100; engagement uses cross-topic percentiles; novelty is cosine distinctiveness x100; search-interest change is normalized by the growth mapping. Reddit raw score is not equated to Trends 0-100."
+  },
+  "required_changes_before_claiming_empirical_fusion": [
+    "RFR-authorized Reddit export and documented coverage",
+    "verified Google Trends export/metadata",
+    "topic-content mapping",
+    "weekly UTC alignment",
+    "strict corroboration from at least two independently observed sources",
+    "within-community or exposure-aware Reddit normalization"
+  ]
+}

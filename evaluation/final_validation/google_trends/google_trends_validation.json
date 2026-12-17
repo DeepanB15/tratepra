@@ -1,0 +1,15 @@
+{
+  "status": "BLOCKED_MISSING_ORIGINAL_EXPORT",
+  "input_path": "C:\\Users\\Deepan B\\Desktop\\Tratepra\\evaluation\\multisource\\data\\google_trends_india_2025_2026.csv",
+  "metadata_path": "C:\\Users\\Deepan B\\Desktop\\Tratepra\\evaluation\\multisource\\data\\google_trends_metadata.json",
+  "observations": null,
+  "date_min_utc": null,
+  "date_max_utc": null,
+  "topics_verified": [],
+  "missing_dates": null,
+  "duplicate_dates": null,
+  "missing_values": null,
+  "score_range_checks": null,
+  "clean_derived_file": null,
+  "note": "No Trends observations generated. Supply the original official CSV and settings metadata sidecar; do not infer a 53-row count."
+}

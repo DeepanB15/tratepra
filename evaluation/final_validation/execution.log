@@ -1,0 +1,13 @@
+Final validation started UTC 2026-12-17T13:48:49.594437+00:00
+PASS datasets: A=257 unique, B=190 unique, assignments exact ID match; 16 topics/153 assigned/37 noise; priority 96 exact corpus subset
+PASS event correction: one confirmed Meta-Conductor event from six articles; Axios candidate pending review; zero unmatched
+PASS retrieval: full=0, partial=0, robots_blocked=96; article_text remains empty
+PASS human workbook: 96 review items prepared; final fields pending/blank
+PASS Trends: expected original export absent; no observations inferred
+PASS fusion: zero aligned/eligible topic-weeks; not evaluable
+PASS preserved coherence: C_v .433423; sliding NPMI -.243980; historical document NPMI mean -.2757, median -.3319
+PASS AI-only exploratory metrics present; classification metrics unavailable; not human reliability
+PASS manuscript DOCX: 213 paragraphs; 6 tables; 3 inline figures; original source hash unchanged
+PASS traceability: 13 substantive claims mapped
+PASS syntax: parsed 6 local Python scripts
+Final validation completed UTC 2026-12-17T13:48:50.180019+00:00

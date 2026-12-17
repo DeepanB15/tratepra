@@ -1,0 +1,6 @@
+raw/*
+!raw/README.md
+processed/*
+!processed/README.md
+google_trends_india_2025_2026.csv
+google_trends_metadata.json

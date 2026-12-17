@@ -1,0 +1,31 @@
+{
+  "status": "NOT COLLECTED; NO AUTHORISED EXPORT FOUND",
+  "reddit_rfr_approval_established": false,
+  "reddit_oauth_credential_keys_present_in_ignored_dotenv": true,
+  "credentials_used": false,
+  "api_calls_made": 0,
+  "authorised_export_path": null,
+  "records_retrieved": null,
+  "records_in_project_database": 0,
+  "records_per_subreddit": {
+    "r/MachineLearning": 0,
+    "r/LocalLLaMA": 0,
+    "r/artificial": 0,
+    "r/LanguageTechnology": 0,
+    "r/OpenAI": 0
+  },
+  "collection_period_proposed_utc": {
+    "start_inclusive": "2025-12-07T00:00:00Z",
+    "end_exclusive": "2026-12-07T00:00:00Z"
+  },
+  "sampling_frame": [
+    "r/MachineLearning",
+    "r/LocalLLaMA",
+    "r/artificial",
+    "r/LanguageTechnology",
+    "r/OpenAI"
+  ],
+  "content_type_proposed": "submissions/posts only; comments represented only by comment_count",
+  "retrieval_method_proposed": "RFR-authorised research export; offline minimisation importer supplied; no generic OAuth search",
+  "reason": "No approval evidence or authorised RFR data export was found. Configured OAuth client keys do not establish research approval."
+}

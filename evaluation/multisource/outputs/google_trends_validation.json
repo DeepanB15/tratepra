@@ -1,0 +1,25 @@
+{
+  "status": "SOURCE FILE NOT FOUND; USER-DESCRIBED INVENTORY NOT INDEPENDENTLY VERIFIED",
+  "repository_export_path": null,
+  "user_described_geography": "India",
+  "user_described_observation_count": 53,
+  "verified_observation_count": null,
+  "user_described_period": {
+    "start": "2025-12-07",
+    "end": "2026-12-06"
+  },
+  "verified_date_min": null,
+  "verified_date_max": null,
+  "user_described_topics": [
+    "Generative AI",
+    "AI agents",
+    "Large language models",
+    "Retrieval-augmented generation",
+    "Multimodal AI"
+  ],
+  "verified_columns": null,
+  "verified_values": false,
+  "database_google_trends_records": 0,
+  "values_are_relative_interest_not_absolute_search_counts": true,
+  "reason": "No original Google Trends CSV/XLSX was found in the repository and no google_trends records exist in the configured project database. The 53-observation description is taken from the task, not validated from values."
+}

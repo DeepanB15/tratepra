@@ -1,0 +1,6 @@
+﻿topic,trends_declared_observations,trends_verified_observations,trends_export_found,reddit_records_in_project_database,reddit_authorised_export_found,reddit_coverage_weeks_verified,google_news_matching_weekly_series_verified,observed_aligned_topic_weeks,fusion_eligible_topic_weeks,status
+Generative AI,53,,False,0,False,0,False,0,0,UNAVAILABLE: required source observations absent
+AI agents,53,,False,0,False,0,False,0,0,UNAVAILABLE: required source observations absent
+Large language models,53,,False,0,False,0,False,0,0,UNAVAILABLE: required source observations absent
+Retrieval-augmented generation,53,,False,0,False,0,False,0,0,UNAVAILABLE: required source observations absent
+Multimodal AI,53,,False,0,False,0,False,0,0,UNAVAILABLE: required source observations absent

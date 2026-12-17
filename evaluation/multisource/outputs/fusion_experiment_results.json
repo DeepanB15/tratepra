@@ -1,0 +1,24 @@
+{
+  "status": "NOT EVALUABLE: zero verified aligned topic-week observations",
+  "aligned_topic_week_observations": 0,
+  "eligible_topic_week_observations": 0,
+  "reddit_trends_overlap_observations": 0,
+  "possible_overlap_period_from_task_specification_only": {
+    "start": "2025-12-07",
+    "end": "2026-12-06"
+  },
+  "source_configurations": {
+    "A_reddit_only": "NOT EVALUABLE",
+    "B_google_trends_only": "NOT EVALUABLE",
+    "C_reddit_plus_google_trends": "NOT EVALUABLE",
+    "D_google_news_only": "NOT EVALUABLE: no verified five-category weekly news series"
+  },
+  "topic_ranking_changes": null,
+  "rank_correlations": null,
+  "cross_source_agreement": null,
+  "score_stability": null,
+  "sensitivity_analysis": "NOT EVALUABLE: no observed signals; no alternative weights were selected or scored",
+  "classification_metrics": null,
+  "ground_truth": "none identified",
+  "reason": "No authorised Reddit records and no verifiable Google Trends export. The 190-record Google News corpus is a separate short RSS snapshot and has no verified mapping to the five weekly query categories."
+}
