@@ -1,0 +1,215 @@
+{
+  "label_kind": "AI-generated pseudo-ground truth, not human annotation",
+  "dataset_documents": 190,
+  "annotator_a": {
+    "model": "qwen2.5:3b",
+    "successful_labels": 189,
+    "failed_labels": 1,
+    "relevance_distribution": {
+      "Relevant": 141,
+      "Not relevant": 43,
+      "Uncertain": 5,
+      "": 1
+    },
+    "topic_distribution": {
+      "AI applications by domain": 99,
+      "Other": 44,
+      "AI models and capabilities": 28,
+      "AI infrastructure and hardware": 8,
+      "Uncertain": 4,
+      "AI research and science": 2,
+      "AI governance and policy": 2,
+      "Technology careers and guides": 1,
+      "AI agents and developer tools": 1,
+      "": 1
+    }
+  },
+  "annotator_b": {
+    "model": "llama3.2:latest",
+    "successful_labels": 190,
+    "failed_labels": 0,
+    "relevance_distribution": {
+      "Relevant": 146,
+      "Not relevant": 30,
+      "Uncertain": 14
+    },
+    "topic_distribution": {
+      "AI applications by domain": 133,
+      "Other": 25,
+      "Uncertain": 13,
+      "AI safety, ethics, and society": 5,
+      "AI research and science": 5,
+      "Technology careers and guides": 3,
+      "AI infrastructure and hardware": 3,
+      "AI business and workplace": 2,
+      "AI agents and developer tools": 1
+    }
+  },
+  "classification": {
+    "status": "NOT COMPUTABLE",
+    "framework_relevance_predictions_found": false,
+    "evaluated_records": 0,
+    "accuracy": null,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "tp": null,
+    "tn": null,
+    "fp": null,
+    "fn": null,
+    "reason": "No genuine independent binary relevance prediction from the Tratepra framework was found. BERTopic clusters are not relevance predictions. AI-to-AI relevance agreement is reported separately and is not classifier accuracy; no heuristic proxy was calculated."
+  },
+  "clustering": {
+    "status": "COMPLETED",
+    "methods": "sklearn adjusted_rand_score and normalized_mutual_info_score(average_method='arithmetic')",
+    "document_id_join": true,
+    "results": {
+      "annotator_a": {
+        "sample_size": 189,
+        "pseudo_topic_class_count": 9,
+        "machine_cluster_count_in_sample": 17,
+        "ari": 0.0496707004197421,
+        "nmi_arithmetic": 0.26976976267679786,
+        "noise_included_as_cluster": true,
+        "noise_documents_in_sample": 37,
+        "missing_label_documents": 1
+      },
+      "annotator_b": {
+        "sample_size": 190,
+        "pseudo_topic_class_count": 9,
+        "machine_cluster_count_in_sample": 17,
+        "ari": 0.029524396941590276,
+        "nmi_arithmetic": 0.1990763687324936,
+        "noise_included_as_cluster": true,
+        "noise_documents_in_sample": 37,
+        "missing_label_documents": 0
+      }
+    },
+    "records_excluded_only_for_missing_pseudo_topic_label": {
+      "annotator_a": 1,
+      "annotator_b": 0
+    }
+  },
+  "agreement": {
+    "status": "COMPLETED",
+    "agreement_type": "AI-to-AI agreement between two independent local LLM pseudo-annotation runs; not human inter-annotator reliability",
+    "relevance": {
+      "sample_size": 189,
+      "missing_pair_labels": 1,
+      "cohens_kappa": 0.44315895372233394,
+      "raw_agreement": 0.783068783068783,
+      "label_distribution_a": {
+        "Relevant": 141,
+        "Not relevant": 43,
+        "Uncertain": 5
+      },
+      "label_distribution_b": {
+        "Relevant": 145,
+        "Not relevant": 30,
+        "Uncertain": 14
+      }
+    },
+    "topic_category": {
+      "sample_size": 189,
+      "missing_pair_labels": 1,
+      "labels_are_same_fixed_categorical_taxonomy": true,
+      "cohens_kappa": 0.2603084377766389,
+      "raw_agreement": 0.5555555555555556,
+      "label_distribution_a": {
+        "AI models and capabilities": 28,
+        "AI agents and developer tools": 1,
+        "AI applications by domain": 99,
+        "AI infrastructure and hardware": 8,
+        "AI research and science": 2,
+        "AI business and workplace": 0,
+        "AI governance and policy": 2,
+        "AI safety, ethics, and society": 0,
+        "Technology careers and guides": 1,
+        "Other": 44,
+        "Uncertain": 4
+      },
+      "label_distribution_b": {
+        "AI models and capabilities": 0,
+        "AI agents and developer tools": 1,
+        "AI applications by domain": 132,
+        "AI infrastructure and hardware": 3,
+        "AI research and science": 5,
+        "AI business and workplace": 2,
+        "AI governance and policy": 0,
+        "AI safety, ethics, and society": 5,
+        "Technology careers and guides": 3,
+        "Other": 25,
+        "Uncertain": 13
+      }
+    },
+    "uncertain_labels_retained_as_explicit_categories": true,
+    "confusion_matrix_path": "outputs/confusion_matrix.csv"
+  },
+  "model_failures": {
+    "annotator_a": [
+      {
+        "document_id": "c95d0a8f-cdb4-46c7-8b98-fedf8d137c7a",
+        "reason": "ValueError: No valid annotation returned for this document ID"
+      }
+    ],
+    "annotator_b": [],
+    "total": 1
+  },
+  "coherence_preserved": {
+    "mean_cv": 0.433423,
+    "mean_sliding_window_npmi": -0.24398,
+    "historical_document_level_npmi": -0.2757,
+    "recalculated": false
+  },
+  "model_metadata": {
+    "ollama_version": "0.40.22",
+    "models": {},
+    "annotator_a": {
+      "name": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "3.1B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 2048,
+        "runner": "ggml"
+      }
+    },
+    "annotator_b": {
+      "name": "llama3.2:latest",
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "3.2B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 131072,
+        "embedding_length": 3072,
+        "runner": "ggml"
+      }
+    }
+  },
+  "package_versions": {
+    "pandas": "3.1.2",
+    "scikit-learn": "1.5.2"
+  },
+  "parameters": {
+    "temperature": 0,
+    "seed": 42,
+    "top_p": 0.9,
+    "num_predict": 1024,
+    "batch_size": 8,
+    "request_timeout_seconds": 300,
+    "retries_per_batch": 2
+  }
+}

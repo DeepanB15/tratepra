@@ -1,0 +1,31 @@
+{
+  "status": "COMPLETED",
+  "methods": "sklearn adjusted_rand_score and normalized_mutual_info_score(average_method='arithmetic')",
+  "document_id_join": true,
+  "results": {
+    "annotator_a": {
+      "sample_size": 189,
+      "pseudo_topic_class_count": 9,
+      "machine_cluster_count_in_sample": 17,
+      "ari": 0.0496707004197421,
+      "nmi_arithmetic": 0.26976976267679786,
+      "noise_included_as_cluster": true,
+      "noise_documents_in_sample": 37,
+      "missing_label_documents": 1
+    },
+    "annotator_b": {
+      "sample_size": 190,
+      "pseudo_topic_class_count": 9,
+      "machine_cluster_count_in_sample": 17,
+      "ari": 0.029524396941590276,
+      "nmi_arithmetic": 0.1990763687324936,
+      "noise_included_as_cluster": true,
+      "noise_documents_in_sample": 37,
+      "missing_label_documents": 0
+    }
+  },
+  "records_excluded_only_for_missing_pseudo_topic_label": {
+    "annotator_a": 1,
+    "annotator_b": 0
+  }
+}

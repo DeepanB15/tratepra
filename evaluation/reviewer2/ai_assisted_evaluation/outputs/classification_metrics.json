@@ -1,0 +1,14 @@
+{
+  "status": "NOT COMPUTABLE",
+  "framework_relevance_predictions_found": false,
+  "evaluated_records": 0,
+  "accuracy": null,
+  "precision": null,
+  "recall": null,
+  "f1": null,
+  "tp": null,
+  "tn": null,
+  "fp": null,
+  "fn": null,
+  "reason": "No genuine independent binary relevance prediction from the Tratepra framework was found. BERTopic clusters are not relevance predictions. AI-to-AI relevance agreement is reported separately and is not classifier accuracy; no heuristic proxy was calculated."
+}

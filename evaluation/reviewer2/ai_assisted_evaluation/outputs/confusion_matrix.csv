@@ -1,0 +1,131 @@
+﻿dimension,annotator_a_label,annotator_b_label,count,sample_size
+relevance,Relevant,Relevant,127,189
+relevance,Relevant,Not relevant,11,189
+relevance,Relevant,Uncertain,3,189
+relevance,Not relevant,Relevant,15,189
+relevance,Not relevant,Not relevant,19,189
+relevance,Not relevant,Uncertain,9,189
+relevance,Uncertain,Relevant,3,189
+relevance,Uncertain,Not relevant,0,189
+relevance,Uncertain,Uncertain,2,189
+topic_category,AI models and capabilities,AI models and capabilities,0,189
+topic_category,AI models and capabilities,AI agents and developer tools,1,189
+topic_category,AI models and capabilities,AI applications by domain,22,189
+topic_category,AI models and capabilities,AI infrastructure and hardware,1,189
+topic_category,AI models and capabilities,AI research and science,2,189
+topic_category,AI models and capabilities,AI business and workplace,0,189
+topic_category,AI models and capabilities,AI governance and policy,0,189
+topic_category,AI models and capabilities,"AI safety, ethics, and society",0,189
+topic_category,AI models and capabilities,Technology careers and guides,0,189
+topic_category,AI models and capabilities,Other,1,189
+topic_category,AI models and capabilities,Uncertain,1,189
+topic_category,AI agents and developer tools,AI models and capabilities,0,189
+topic_category,AI agents and developer tools,AI agents and developer tools,0,189
+topic_category,AI agents and developer tools,AI applications by domain,1,189
+topic_category,AI agents and developer tools,AI infrastructure and hardware,0,189
+topic_category,AI agents and developer tools,AI research and science,0,189
+topic_category,AI agents and developer tools,AI business and workplace,0,189
+topic_category,AI agents and developer tools,AI governance and policy,0,189
+topic_category,AI agents and developer tools,"AI safety, ethics, and society",0,189
+topic_category,AI agents and developer tools,Technology careers and guides,0,189
+topic_category,AI agents and developer tools,Other,0,189
+topic_category,AI agents and developer tools,Uncertain,0,189
+topic_category,AI applications by domain,AI models and capabilities,0,189
+topic_category,AI applications by domain,AI agents and developer tools,0,189
+topic_category,AI applications by domain,AI applications by domain,83,189
+topic_category,AI applications by domain,AI infrastructure and hardware,0,189
+topic_category,AI applications by domain,AI research and science,2,189
+topic_category,AI applications by domain,AI business and workplace,2,189
+topic_category,AI applications by domain,AI governance and policy,0,189
+topic_category,AI applications by domain,"AI safety, ethics, and society",3,189
+topic_category,AI applications by domain,Technology careers and guides,1,189
+topic_category,AI applications by domain,Other,6,189
+topic_category,AI applications by domain,Uncertain,2,189
+topic_category,AI infrastructure and hardware,AI models and capabilities,0,189
+topic_category,AI infrastructure and hardware,AI agents and developer tools,0,189
+topic_category,AI infrastructure and hardware,AI applications by domain,6,189
+topic_category,AI infrastructure and hardware,AI infrastructure and hardware,2,189
+topic_category,AI infrastructure and hardware,AI research and science,0,189
+topic_category,AI infrastructure and hardware,AI business and workplace,0,189
+topic_category,AI infrastructure and hardware,AI governance and policy,0,189
+topic_category,AI infrastructure and hardware,"AI safety, ethics, and society",0,189
+topic_category,AI infrastructure and hardware,Technology careers and guides,0,189
+topic_category,AI infrastructure and hardware,Other,0,189
+topic_category,AI infrastructure and hardware,Uncertain,0,189
+topic_category,AI research and science,AI models and capabilities,0,189
+topic_category,AI research and science,AI agents and developer tools,0,189
+topic_category,AI research and science,AI applications by domain,0,189
+topic_category,AI research and science,AI infrastructure and hardware,0,189
+topic_category,AI research and science,AI research and science,1,189
+topic_category,AI research and science,AI business and workplace,0,189
+topic_category,AI research and science,AI governance and policy,0,189
+topic_category,AI research and science,"AI safety, ethics, and society",1,189
+topic_category,AI research and science,Technology careers and guides,0,189
+topic_category,AI research and science,Other,0,189
+topic_category,AI research and science,Uncertain,0,189
+topic_category,AI business and workplace,AI models and capabilities,0,189
+topic_category,AI business and workplace,AI agents and developer tools,0,189
+topic_category,AI business and workplace,AI applications by domain,0,189
+topic_category,AI business and workplace,AI infrastructure and hardware,0,189
+topic_category,AI business and workplace,AI research and science,0,189
+topic_category,AI business and workplace,AI business and workplace,0,189
+topic_category,AI business and workplace,AI governance and policy,0,189
+topic_category,AI business and workplace,"AI safety, ethics, and society",0,189
+topic_category,AI business and workplace,Technology careers and guides,0,189
+topic_category,AI business and workplace,Other,0,189
+topic_category,AI business and workplace,Uncertain,0,189
+topic_category,AI governance and policy,AI models and capabilities,0,189
+topic_category,AI governance and policy,AI agents and developer tools,0,189
+topic_category,AI governance and policy,AI applications by domain,2,189
+topic_category,AI governance and policy,AI infrastructure and hardware,0,189
+topic_category,AI governance and policy,AI research and science,0,189
+topic_category,AI governance and policy,AI business and workplace,0,189
+topic_category,AI governance and policy,AI governance and policy,0,189
+topic_category,AI governance and policy,"AI safety, ethics, and society",0,189
+topic_category,AI governance and policy,Technology careers and guides,0,189
+topic_category,AI governance and policy,Other,0,189
+topic_category,AI governance and policy,Uncertain,0,189
+topic_category,"AI safety, ethics, and society",AI models and capabilities,0,189
+topic_category,"AI safety, ethics, and society",AI agents and developer tools,0,189
+topic_category,"AI safety, ethics, and society",AI applications by domain,0,189
+topic_category,"AI safety, ethics, and society",AI infrastructure and hardware,0,189
+topic_category,"AI safety, ethics, and society",AI research and science,0,189
+topic_category,"AI safety, ethics, and society",AI business and workplace,0,189
+topic_category,"AI safety, ethics, and society",AI governance and policy,0,189
+topic_category,"AI safety, ethics, and society","AI safety, ethics, and society",0,189
+topic_category,"AI safety, ethics, and society",Technology careers and guides,0,189
+topic_category,"AI safety, ethics, and society",Other,0,189
+topic_category,"AI safety, ethics, and society",Uncertain,0,189
+topic_category,Technology careers and guides,AI models and capabilities,0,189
+topic_category,Technology careers and guides,AI agents and developer tools,0,189
+topic_category,Technology careers and guides,AI applications by domain,0,189
+topic_category,Technology careers and guides,AI infrastructure and hardware,0,189
+topic_category,Technology careers and guides,AI research and science,0,189
+topic_category,Technology careers and guides,AI business and workplace,0,189
+topic_category,Technology careers and guides,AI governance and policy,0,189
+topic_category,Technology careers and guides,"AI safety, ethics, and society",0,189
+topic_category,Technology careers and guides,Technology careers and guides,1,189
+topic_category,Technology careers and guides,Other,0,189
+topic_category,Technology careers and guides,Uncertain,0,189
+topic_category,Other,AI models and capabilities,0,189
+topic_category,Other,AI agents and developer tools,0,189
+topic_category,Other,AI applications by domain,16,189
+topic_category,Other,AI infrastructure and hardware,0,189
+topic_category,Other,AI research and science,0,189
+topic_category,Other,AI business and workplace,0,189
+topic_category,Other,AI governance and policy,0,189
+topic_category,Other,"AI safety, ethics, and society",1,189
+topic_category,Other,Technology careers and guides,1,189
+topic_category,Other,Other,17,189
+topic_category,Other,Uncertain,9,189
+topic_category,Uncertain,AI models and capabilities,0,189
+topic_category,Uncertain,AI agents and developer tools,0,189
+topic_category,Uncertain,AI applications by domain,2,189
+topic_category,Uncertain,AI infrastructure and hardware,0,189
+topic_category,Uncertain,AI research and science,0,189
+topic_category,Uncertain,AI business and workplace,0,189
+topic_category,Uncertain,AI governance and policy,0,189
+topic_category,Uncertain,"AI safety, ethics, and society",0,189
+topic_category,Uncertain,Technology careers and guides,0,189
+topic_category,Uncertain,Other,1,189
+topic_category,Uncertain,Uncertain,1,189

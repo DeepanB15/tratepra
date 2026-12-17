@@ -1,0 +1,68 @@
+[2026-12-17T08:44:20.301835+00:00] Starting two independent annotators against 190 documents; source=backend\evaluation_data\corpus.csv; input_hash_sha256=13a0fdf6c5272d46330058ae648eb7b9df43942c1d7930273fcb6d4189429bce
+[2026-12-17T08:45:36.710122+00:00] annotator_a batch 1/24 ok; model=qwen2.5:3b; records=8; seconds=76.41; prompt_tokens=1484; response_tokens=464; attempt=1
+[2026-12-17T08:45:46.652998+00:00] annotator_a batch 2/24 ok; model=qwen2.5:3b; records=8; seconds=9.94; prompt_tokens=1257; response_tokens=468; attempt=1
+[2026-12-17T08:45:56.059490+00:00] annotator_a batch 3/24 ok; model=qwen2.5:3b; records=8; seconds=9.41; prompt_tokens=1208; response_tokens=445; attempt=1
+[2026-12-17T08:46:05.607948+00:00] annotator_a batch 4/24 ok; model=qwen2.5:3b; records=8; seconds=9.55; prompt_tokens=1303; response_tokens=455; attempt=1
+[2026-12-17T08:46:15.297639+00:00] annotator_a batch 5/24 ok; model=qwen2.5:3b; records=8; seconds=9.69; prompt_tokens=1206; response_tokens=453; attempt=1
+[2026-12-17T08:46:24.914810+00:00] annotator_a batch 6/24 ok; model=qwen2.5:3b; records=8; seconds=9.62; prompt_tokens=1361; response_tokens=450; attempt=1
+[2026-12-17T08:46:34.711467+00:00] annotator_a batch 7/24 ok; model=qwen2.5:3b; records=8; seconds=9.79; prompt_tokens=1228; response_tokens=459; attempt=1
+[2026-12-17T08:46:44.287525+00:00] annotator_a batch 8/24 ok; model=qwen2.5:3b; records=8; seconds=9.57; prompt_tokens=1273; response_tokens=448; attempt=1
+[2026-12-17T08:46:54.095123+00:00] annotator_a batch 9/24 attempt 1 failed: ValueError: Parsed 7/8 valid matching IDs
+[2026-12-17T08:47:03.483512+00:00] annotator_a batch 9/24 attempt 2 failed: ValueError: Parsed 7/8 valid matching IDs
+[2026-12-17T08:47:05.094754+00:00] annotator_a fallback single ok; document_id=98597635-19e9-4544-af5a-ec8a20420feb; seconds=1.61
+[2026-12-17T08:47:06.456589+00:00] annotator_a fallback single ok; document_id=98da3b22-ab47-4230-b0f9-8ee2836d2153; seconds=1.36
+[2026-12-17T08:47:07.943407+00:00] annotator_a fallback single ok; document_id=4ac32c01-8530-4051-839c-4f8ca7acbb2d; seconds=1.48
+[2026-12-17T08:47:09.295093+00:00] annotator_a fallback single ok; document_id=b7295241-cc1a-41f5-9975-bbbf1e35b463; seconds=1.35
+[2026-12-17T08:47:10.653459+00:00] annotator_a fallback single ok; document_id=636c1cf8-20ca-4d2e-8d78-83cfe3ece441; seconds=1.36
+[2026-12-17T08:47:12.151771+00:00] annotator_a fallback single ok; document_id=8b2ddaed-9e69-4502-9102-d050ac93f1cf; seconds=1.50
+[2026-12-17T08:47:13.560608+00:00] annotator_a fallback single ok; document_id=678c021b-b009-42ec-be95-51fd6a1f7718; seconds=1.41
+[2026-12-17T08:47:14.931877+00:00] annotator_a fallback single ok; document_id=5c211afe-f1da-4a57-a7be-0f9df4f521c4; seconds=1.37
+[2026-12-17T08:47:24.438407+00:00] annotator_a batch 10/24 ok; model=qwen2.5:3b; records=8; seconds=9.51; prompt_tokens=1298; response_tokens=452; attempt=1
+[2026-12-17T08:47:34.365609+00:00] annotator_a batch 11/24 ok; model=qwen2.5:3b; records=8; seconds=9.93; prompt_tokens=1496; response_tokens=459; attempt=1
+[2026-12-17T08:47:44.520214+00:00] annotator_a batch 12/24 ok; model=qwen2.5:3b; records=8; seconds=10.15; prompt_tokens=1394; response_tokens=463; attempt=1
+[2026-12-17T08:47:54.368562+00:00] annotator_a batch 13/24 ok; model=qwen2.5:3b; records=8; seconds=9.85; prompt_tokens=1287; response_tokens=459; attempt=1
+[2026-12-17T08:48:04.313889+00:00] annotator_a batch 14/24 ok; model=qwen2.5:3b; records=8; seconds=9.94; prompt_tokens=1343; response_tokens=464; attempt=1
+[2026-12-17T08:48:14.346091+00:00] annotator_a batch 15/24 ok; model=qwen2.5:3b; records=8; seconds=10.03; prompt_tokens=1334; response_tokens=464; attempt=1
+[2026-12-17T08:48:24.236962+00:00] annotator_a batch 16/24 ok; model=qwen2.5:3b; records=8; seconds=9.89; prompt_tokens=1370; response_tokens=457; attempt=1
+[2026-12-17T08:48:34.026901+00:00] annotator_a batch 17/24 ok; model=qwen2.5:3b; records=8; seconds=9.79; prompt_tokens=1314; response_tokens=459; attempt=1
+[2026-12-17T08:48:43.790100+00:00] annotator_a batch 18/24 ok; model=qwen2.5:3b; records=8; seconds=9.76; prompt_tokens=1232; response_tokens=461; attempt=1
+[2026-12-17T08:48:53.589318+00:00] annotator_a batch 19/24 ok; model=qwen2.5:3b; records=8; seconds=9.80; prompt_tokens=1394; response_tokens=453; attempt=1
+[2026-12-17T08:49:03.452842+00:00] annotator_a batch 20/24 ok; model=qwen2.5:3b; records=8; seconds=9.86; prompt_tokens=1403; response_tokens=456; attempt=1
+[2026-12-17T08:49:13.193029+00:00] annotator_a batch 21/24 ok; model=qwen2.5:3b; records=8; seconds=9.74; prompt_tokens=1390; response_tokens=450; attempt=1
+[2026-12-17T08:49:23.047099+00:00] annotator_a batch 22/24 ok; model=qwen2.5:3b; records=8; seconds=9.85; prompt_tokens=1287; response_tokens=466; attempt=1
+[2026-12-17T08:49:32.765809+00:00] annotator_a batch 23/24 ok; model=qwen2.5:3b; records=8; seconds=9.72; prompt_tokens=1354; response_tokens=458; attempt=1
+[2026-12-17T08:49:40.195512+00:00] annotator_a batch 24/24 attempt 1 failed: ValueError: Parsed 5/6 valid matching IDs
+[2026-12-17T08:49:47.295075+00:00] annotator_a batch 24/24 attempt 2 failed: ValueError: Parsed 5/6 valid matching IDs
+[2026-12-17T08:49:48.703009+00:00] annotator_a fallback single failed; document_id=c95d0a8f-cdb4-46c7-8b98-fedf8d137c7a; ValueError: No valid annotation returned for this document ID
+[2026-12-17T08:49:50.070078+00:00] annotator_a fallback single ok; document_id=52215d15-9ff7-4024-93dd-f47890c281e7; seconds=1.36
+[2026-12-17T08:49:51.534567+00:00] annotator_a fallback single ok; document_id=ac2b8403-8e0c-4328-aa97-cec813a4c236; seconds=1.46
+[2026-12-17T08:49:52.945239+00:00] annotator_a fallback single ok; document_id=7111fa61-7879-46dc-b1a5-3f1c4e37f648; seconds=1.41
+[2026-12-17T08:49:54.377353+00:00] annotator_a fallback single ok; document_id=5f698e94-fb66-41ef-9c83-a85b780ee180; seconds=1.43
+[2026-12-17T08:49:55.852769+00:00] annotator_a fallback single ok; document_id=76802120-e34a-4511-829a-92ef7c05de69; seconds=1.47
+[2026-12-17T08:50:28.166936+00:00] annotator_b batch 1/24 ok; model=llama3.2:latest; records=8; seconds=32.23; prompt_tokens=1394; response_tokens=428; attempt=1
+[2026-12-17T08:50:43.128753+00:00] annotator_b batch 2/24 ok; model=llama3.2:latest; records=8; seconds=14.96; prompt_tokens=1176; response_tokens=439; attempt=1
+[2026-12-17T08:50:57.789065+00:00] annotator_b batch 3/24 ok; model=llama3.2:latest; records=8; seconds=14.66; prompt_tokens=1092; response_tokens=436; attempt=1
+[2026-12-17T08:51:12.509219+00:00] annotator_b batch 4/24 ok; model=llama3.2:latest; records=8; seconds=14.72; prompt_tokens=1196; response_tokens=432; attempt=1
+[2026-12-17T08:51:27.471366+00:00] annotator_b batch 5/24 ok; model=llama3.2:latest; records=8; seconds=14.96; prompt_tokens=1140; response_tokens=442; attempt=1
+[2026-12-17T08:51:42.364669+00:00] annotator_b batch 6/24 ok; model=llama3.2:latest; records=8; seconds=14.89; prompt_tokens=1267; response_tokens=433; attempt=1
+[2026-12-17T08:51:58.097866+00:00] annotator_b batch 7/24 ok; model=llama3.2:latest; records=8; seconds=15.73; prompt_tokens=1135; response_tokens=436; attempt=1
+[2026-12-17T08:52:13.091463+00:00] annotator_b batch 8/24 ok; model=llama3.2:latest; records=8; seconds=14.99; prompt_tokens=1169; response_tokens=432; attempt=1
+[2026-12-17T08:52:28.082966+00:00] annotator_b batch 9/24 ok; model=llama3.2:latest; records=8; seconds=14.99; prompt_tokens=1156; response_tokens=436; attempt=1
+[2026-12-17T08:52:43.430433+00:00] annotator_b batch 10/24 ok; model=llama3.2:latest; records=8; seconds=15.35; prompt_tokens=1217; response_tokens=437; attempt=1
+[2026-12-17T08:52:58.907195+00:00] annotator_b batch 11/24 ok; model=llama3.2:latest; records=8; seconds=15.48; prompt_tokens=1390; response_tokens=435; attempt=1
+[2026-12-17T08:53:14.310493+00:00] annotator_b batch 12/24 ok; model=llama3.2:latest; records=8; seconds=15.40; prompt_tokens=1295; response_tokens=436; attempt=1
+[2026-12-17T08:53:29.428994+00:00] annotator_b batch 13/24 ok; model=llama3.2:latest; records=8; seconds=15.12; prompt_tokens=1203; response_tokens=434; attempt=1
+[2026-12-17T08:53:45.538102+00:00] annotator_b batch 14/24 ok; model=llama3.2:latest; records=8; seconds=16.11; prompt_tokens=1275; response_tokens=450; attempt=1
+[2026-12-17T08:54:00.986648+00:00] annotator_b batch 15/24 ok; model=llama3.2:latest; records=8; seconds=15.45; prompt_tokens=1249; response_tokens=440; attempt=1
+[2026-12-17T08:54:17.083891+00:00] annotator_b batch 16/24 ok; model=llama3.2:latest; records=8; seconds=16.09; prompt_tokens=1306; response_tokens=447; attempt=1
+[2026-12-17T08:54:33.823114+00:00] annotator_b batch 17/24 ok; model=llama3.2:latest; records=8; seconds=16.74; prompt_tokens=1230; response_tokens=442; attempt=1
+[2026-12-17T08:54:50.073424+00:00] annotator_b batch 18/24 ok; model=llama3.2:latest; records=8; seconds=16.25; prompt_tokens=1160; response_tokens=444; attempt=1
+[2026-12-17T08:55:06.531712+00:00] annotator_b batch 19/24 ok; model=llama3.2:latest; records=8; seconds=16.46; prompt_tokens=1319; response_tokens=445; attempt=1
+[2026-12-17T08:55:21.724147+00:00] annotator_b batch 20/24 ok; model=llama3.2:latest; records=8; seconds=15.19; prompt_tokens=1294; response_tokens=435; attempt=1
+[2026-12-17T08:55:51.831876+00:00] annotator_b batch 21/24 ok; model=llama3.2:latest; records=8; seconds=30.11; prompt_tokens=1325; response_tokens=439; attempt=1
+[2026-12-17T08:56:07.351534+00:00] annotator_b batch 22/24 ok; model=llama3.2:latest; records=8; seconds=15.52; prompt_tokens=1210; response_tokens=445; attempt=1
+[2026-12-17T08:56:22.348303+00:00] annotator_b batch 23/24 ok; model=llama3.2:latest; records=8; seconds=14.99; prompt_tokens=1252; response_tokens=426; attempt=1
+[2026-12-17T08:56:33.599119+00:00] annotator_b batch 24/24 ok; model=llama3.2:latest; records=6; seconds=11.25; prompt_tokens=998; response_tokens=330; attempt=1
+[2026-12-17T08:56:42.238798+00:00] Finished. A=189/190; B=190/190; ARI/NMI sample=189; AI-AI relevance kappa=0.44315895372233394; AI-AI topic kappa=0.2603084377766389
+
+METRIC RECOMPUTATION FROM SAVED LABELS (no model rerun): per-annotator clustering samples A=189, B=190; relevance agreement n=189; topic agreement n=189.

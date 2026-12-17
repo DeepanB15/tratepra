@@ -1,0 +1,115 @@
+{
+  "prompts": {
+    "annotator_a": {
+      "model": "qwen2.5:3b",
+      "system": "You are annotating short social/news records for an exploratory research audit. For each record, independently assign (1) relevance to AI trends and (2) exactly one broad topic category. Relevant means AI/ML is a substantive subject, application, development, research result, governance issue, or social impact. Not relevant means AI is absent or merely incidental. Use Uncertain when the available title/description/text does not support a decision. Choose the narrowest applicable topic from the supplied fixed taxonomy based only on the document content. Use Other for an AI/technology-trend topic outside the taxonomy; use Uncertain only when the topic cannot be determined. Do not infer anything from document identifiers. Return only schema-conforming JSON. No explanations.",
+      "independent_prompt": "Read each record directly. Decide relevance first from the article text, then assign its primary broad subject. If evidence is sparse or conflicting, select Uncertain rather than guessing. IDs are opaque join keys and convey no label information."
+    },
+    "annotator_b": {
+      "model": "llama3.2:latest",
+      "system": "Perform a fresh, independent annotation of the provided news records. The two fields are document-level AI-trend relevance and a broad semantic subject category. Relevant = AI/ML materially features in the reported event or its implications; Not relevant = it does not; Uncertain = the snippet is insufficient. Pick one topic from the exact allowed list. Categorize the central subject, not a publisher, entity, BERTopic cluster, or keyword coincidence. Other is for a clear substantive subject not represented in the list; Uncertain is for unresolved evidence. Treat document_id only as an opaque identifier. Do not use or request model cluster information. Output JSON only, with no rationale.",
+      "independent_prompt": "Assess every item independently from its title and available text. Apply the criteria to the actual story rather than guessing from an ID or list position. Return one allowed relevance label and one allowed topic label per ID."
+    }
+  },
+  "model_metadata": {
+    "ollama_version": "0.40.22",
+    "models": {},
+    "annotator_a": {
+      "name": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "3.1B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 2048,
+        "runner": "ggml"
+      }
+    },
+    "annotator_b": {
+      "name": "llama3.2:latest",
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "3.2B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 131072,
+        "embedding_length": 3072,
+        "runner": "ggml"
+      }
+    }
+  },
+  "package_versions": {
+    "pandas": "3.1.2",
+    "scikit-learn": "1.5.2"
+  },
+  "parameters": {
+    "temperature": 0,
+    "seed": 42,
+    "top_p": 0.9,
+    "num_predict": 1024,
+    "batch_size": 8,
+    "request_timeout_seconds": 300,
+    "retries_per_batch": 2
+  },
+  "schema": {
+    "type": "object",
+    "properties": {
+      "annotations": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "document_id": {
+              "type": "string"
+            },
+            "relevance": {
+              "type": "string",
+              "enum": [
+                "Relevant",
+                "Not relevant",
+                "Uncertain"
+              ]
+            },
+            "topic_category": {
+              "type": "string",
+              "enum": [
+                "AI models and capabilities",
+                "AI agents and developer tools",
+                "AI applications by domain",
+                "AI infrastructure and hardware",
+                "AI research and science",
+                "AI business and workplace",
+                "AI governance and policy",
+                "AI safety, ethics, and society",
+                "Technology careers and guides",
+                "Other",
+                "Uncertain"
+              ]
+            }
+          },
+          "required": [
+            "document_id",
+            "relevance",
+            "topic_category"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "annotations"
+    ],
+    "additionalProperties": false
+  }
+}

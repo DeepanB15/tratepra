@@ -1,0 +1,55 @@
+{
+  "status": "COMPLETED",
+  "agreement_type": "AI-to-AI agreement between two independent local LLM pseudo-annotation runs; not human inter-annotator reliability",
+  "relevance": {
+    "sample_size": 189,
+    "missing_pair_labels": 1,
+    "cohens_kappa": 0.44315895372233394,
+    "raw_agreement": 0.783068783068783,
+    "label_distribution_a": {
+      "Relevant": 141,
+      "Not relevant": 43,
+      "Uncertain": 5
+    },
+    "label_distribution_b": {
+      "Relevant": 145,
+      "Not relevant": 30,
+      "Uncertain": 14
+    }
+  },
+  "topic_category": {
+    "sample_size": 189,
+    "missing_pair_labels": 1,
+    "labels_are_same_fixed_categorical_taxonomy": true,
+    "cohens_kappa": 0.2603084377766389,
+    "raw_agreement": 0.5555555555555556,
+    "label_distribution_a": {
+      "AI models and capabilities": 28,
+      "AI agents and developer tools": 1,
+      "AI applications by domain": 99,
+      "AI infrastructure and hardware": 8,
+      "AI research and science": 2,
+      "AI business and workplace": 0,
+      "AI governance and policy": 2,
+      "AI safety, ethics, and society": 0,
+      "Technology careers and guides": 1,
+      "Other": 44,
+      "Uncertain": 4
+    },
+    "label_distribution_b": {
+      "AI models and capabilities": 0,
+      "AI agents and developer tools": 1,
+      "AI applications by domain": 132,
+      "AI infrastructure and hardware": 3,
+      "AI research and science": 5,
+      "AI business and workplace": 2,
+      "AI governance and policy": 0,
+      "AI safety, ethics, and society": 5,
+      "Technology careers and guides": 3,
+      "Other": 25,
+      "Uncertain": 13
+    }
+  },
+  "uncertain_labels_retained_as_explicit_categories": true,
+  "confusion_matrix_path": "outputs/confusion_matrix.csv"
+}
