@@ -1,0 +1,10 @@
+{
+  "status": "PENDING HUMAN INPUT",
+  "independent_reviewers_identified": 0,
+  "single_reviewer_documents_present": 3,
+  "agreement_percent": null,
+  "cohens_kappa": null,
+  "fleiss_kappa": null,
+  "reason": "Three human-reviewed noise records are present, but no reviewer IDs or second independent labels exist. independent_validation_results is automated and all review_status values are pending.",
+  "required_action": "A second reviewer should independently annotate at least 30 shared documents using the supplied template."
+}

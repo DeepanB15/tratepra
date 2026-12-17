@@ -1,0 +1,21 @@
+{
+  "status": "NOT APPLICABLE",
+  "metrics_status": "NOT AVAILABLE",
+  "reason": "No genuine AI-trend relevance prediction output exists. BERTopic IDs and deterministic phrase-rule classifications are not relevance predictions. The three values in human_relevant are documented in their workbook as cluster-match judgments (with no for noise), not AI relevance labels.",
+  "evaluated_records": 0,
+  "uncertain_labels_excluded": 0,
+  "missing_predictions": 190,
+  "missing_ai_relevance_labels": 190,
+  "positive_count": 0,
+  "negative_count": 0,
+  "accuracy": null,
+  "precision": null,
+  "recall": null,
+  "f1": null,
+  "specificity": null,
+  "balanced_accuracy": null,
+  "macro_f1": null,
+  "weighted_f1": null,
+  "per_class": [],
+  "method": "No classification metric computed; no prediction/ground-truth pair available."
+}

@@ -1,0 +1,235 @@
+{
+  "dataset": {
+    "documents": 190,
+    "unique_document_ids": 190,
+    "assigned_nonnoise_documents": 153,
+    "noise_documents": 37,
+    "nonnoise_topics": 16,
+    "collection_period": {
+      "from": "2026-10-23",
+      "to": "2026-11-20"
+    }
+  },
+  "annotation_recovery": {
+    "exact_named_60_document_workbook_found": false,
+    "exact_name": "Tratepra_60_Document_Human_Reviewed_Consolidated.xlsx",
+    "similar_stratified_workbook_found": true,
+    "similar_workbook_path": "~/Downloads/Tratepra_60_Document_Stratified_Human_Annotation.xlsx",
+    "similar_workbook_sheet": "Human_Annotation",
+    "similar_workbook_records": 60,
+    "matched_document_ids": 60,
+    "unmatched_records": 0,
+    "duplicate_ids": 0,
+    "completed_human_fields_in_60_row_workbook": 0,
+    "60_workbook_label_counts": {
+      "human_topic_label": 0,
+      "document_relevant_to_AI_trends": 0,
+      "cluster_match": 0,
+      "human_notes": 0
+    },
+    "60_workbook_machine_topic_alignment": true,
+    "unique_documents_with_annotation_workbook_row": 190,
+    "unique_documents_with_completed_human_annotation": 3,
+    "corpus_documents_without_ai_relevance_labels": 190,
+    "annotation_conflicts": [],
+    "annotation_sources": {
+      "Downloads/Tratepra_60_Document_Stratified_Human_Annotation.xlsx:Human_Annotation": {
+        "path": "~/Downloads/Tratepra_60_Document_Stratified_Human_Annotation.xlsx",
+        "worksheet": "Human_Annotation",
+        "records": 60,
+        "unique_ids": 60,
+        "matched_ids": 60,
+        "unmatched_ids": [],
+        "duplicate_ids": 0,
+        "human_topic_labels": 0,
+        "human_relevance_labels": 0,
+        "human_cluster_match_labels": 0,
+        "sheets": [
+          "Human_Annotation",
+          "Read_Me_First",
+          "Sample_Distribution"
+        ]
+      },
+      "backend/evaluation_data/bertopic_results/Tratepra_Human_Reviewed_Annotations.xlsx:Annotate": {
+        "records": 190,
+        "matched_ids": 190,
+        "unmatched_ids": [],
+        "duplicate_ids": 0,
+        "rows_with_human_fields": 3,
+        "human_topic_label_distribution": {
+          "AI model releases and capabilities": 1,
+          "AI model releases and cybersecurity applications": 1,
+          "AI model releases for agentic coding and cybersecurity": 1
+        },
+        "human_relevant_distribution": {
+          "no": 3
+        },
+        "all_reviewed_rows_noise": true
+      },
+      "backend/evaluation_data/bertopic_results/human_topic_validation.csv": {
+        "records": 190,
+        "matched_ids": 190,
+        "topic_labels": 0,
+        "human_relevant": 0
+      },
+      "backend/evaluation_data/bertopic_results/Tratepra_AI_Assisted_Annotations.xlsx:Annotate": {
+        "records": 190,
+        "suggestion_label_distribution": {
+          "yes": 95,
+          "no": 92,
+          "uncertain": 3
+        },
+        "review_status": {
+          "pending": 190
+        },
+        "counted_as_ground_truth": false
+      },
+      "backend/evaluation_data/bertopic_results/independent_validation_results.csv": {
+        "records": 190,
+        "method": "deterministic phrase-rule diagnostic, not human review or project classifier",
+        "review_status": {
+          "pending": 190
+        }
+      },
+      "evaluation/reviewer2/templates/second_reviewer_template.csv (existing)": {
+        "records": 30,
+        "unique_ids": 30,
+        "matched_ids": 30,
+        "human_fields_completed": 0,
+        "is_independent_annotation": false
+      },
+      "alternate blank Human_Topic_Validation workbook copies": [
+        {
+          "path": "~/Downloads/Tratepra_Human_Topic_Validation_Workbook.xlsx",
+          "sheet": "Annotate",
+          "records": 190,
+          "unique_ids": 190,
+          "matched_ids": 190,
+          "human_topic_labels": 0,
+          "human_relevance_or_match_labels": 0
+        },
+        {
+          "path": "~/Downloads/Tratepra_Human_Topic_Validation_Workbook (1).xlsx",
+          "sheet": "Annotate",
+          "records": 190,
+          "unique_ids": 190,
+          "matched_ids": 190,
+          "human_topic_labels": 0,
+          "human_relevance_or_match_labels": 0
+        },
+        {
+          "path": "backend/evaluation_data/bertopic_results/Tratepra_Human_Topic_Validation_Workbook.xlsx",
+          "sheet": "Annotate",
+          "records": 190,
+          "unique_ids": 190,
+          "matched_ids": 190,
+          "human_topic_labels": 0,
+          "human_relevance_or_match_labels": 0
+        }
+      ]
+    }
+  },
+  "classification": {
+    "status": "NOT COMPUTABLE",
+    "genuine_framework_relevance_classifier_found": false,
+    "saved_framework_relevance_predictions_found": false,
+    "ai_assisted_suggestions_present": true,
+    "suggestions_used_as_predictions": false,
+    "human_ai_relevance_ground_truth_count": 0,
+    "evaluated_records": 0,
+    "uncertain_excluded": 0,
+    "tp": null,
+    "tn": null,
+    "fp": null,
+    "fn": null,
+    "accuracy": null,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "specificity": null,
+    "reason": "The 60-row document_relevant_to_AI_trends fields are all blank. The three human_relevant entries in the 190-row workbook are cluster-match judgments (and mandatory no for noise), not relevance ground truth. AI-assisted yes/no/uncertain suggestions are marked pending review and are not a validated framework classifier output."
+  },
+  "clustering": {
+    "status": "PENDING HUMAN INPUT",
+    "ari": null,
+    "nmi": null,
+    "matched_standardized_human_topic_labels": 0,
+    "free_text_human_topic_labels": 3,
+    "nonnoise_standardized_labels": 0,
+    "human_taxonomy_available": false,
+    "reason": "Only three free-text topic labels are completed, all on noise records; they do not form a consistent human taxonomy. The 60-row stratified workbook contains zero labels. Cluster-match judgments cannot substitute for human topic categories.",
+    "noise_treatment": "Noise topic -1 is disclosed; excluded from topic coherence; no ARI/NMI calculated."
+  },
+  "inter_annotator_agreement": {
+    "status": "PENDING HUMAN INPUT",
+    "independent_reviewers_found": 0,
+    "jointly_reviewed_records": 0,
+    "cohens_kappa": null,
+    "raw_agreement": null,
+    "reason": "No second independent annotation set or reviewer IDs were found. Three records in the human-reviewed workbook are single-reviewer judgments only."
+  },
+  "topic_coherence": {
+    "status": "COMPLETED",
+    "corpus_documents": 190,
+    "assigned_documents": 153,
+    "noise_documents": 37,
+    "nonnoise_topics": 16,
+    "valid_topics_cv": 16,
+    "mean_cv": 0.43342252138654225,
+    "valid_topics_npmi": 16,
+    "mean_gensim_sliding_window_npmi": -0.2439798698298809,
+    "historical_document_level_npmi": -0.2757,
+    "historical_recomputed_matches_saved": true,
+    "historical_vs_sliding_npmi_difference": 0.0317,
+    "methodology": {
+      "status": "COMPLETED",
+      "corpus_path": "backend/evaluation_data/corpus.csv",
+      "corpus_documents": 190,
+      "assignment_documents": 190,
+      "assigned_nonnoise_documents": 153,
+      "noise_documents": 37,
+      "assignment_id_match": true,
+      "representations_path": "backend/evaluation_data/bertopic_results/topic_terms.json",
+      "topic_info_representation_matches": true,
+      "nonnoise_topics_included": 16,
+      "noise_topic_excluded": true,
+      "topic_word_source": "Original BERTopic topic_terms.json, cross-checked against topic_info.csv Representation; top words were not regenerated.",
+      "text_column": "normalized_text",
+      "preprocessing": "Lowercase; regex Unicode word tokenization (\\w\\w+); retain original top-word phrases as phrase tokens when exact word-boundary occurrence is present. No new stopword removal for Gensim coherence.",
+      "dictionary": "Gensim Dictionary built from tokenized original normalized_text documents; original saved topic terms not present in dictionary are counted as skipped per topic.",
+      "saved_top_words_per_topic": 10,
+      "original_top_words_total": 160,
+      "terms_in_gensim_dictionary_total": 150,
+      "terms_not_in_dictionary_total": 10,
+      "gensim_version": "4.4.0",
+      "cv_method": "Gensim CoherenceModel coherence=c_v, window_size=110, processes=1.",
+      "npmi_method": "Gensim CoherenceModel coherence=c_npmi, sliding window_size=10, processes=1.",
+      "aggregation": "Unweighted arithmetic mean across valid non-noise topics.",
+      "valid_topics_cv": 16,
+      "mean_cv": 0.43342252138654225,
+      "valid_topics_npmi": 16,
+      "mean_npmi": -0.2439798698298809,
+      "historical_method": "Recomputed from original backend/evaluate_topic_coherence.py settings: CountVectorizer stop_words=english, ngram_range=(1,3), binary=True, min_df=1; document-level keyword co-occurrence.",
+      "historical_mean_saved": -0.2757,
+      "historical_mean_recomputed": -0.2757,
+      "historical_recompute_matches_saved": true,
+      "historical_vs_sliding_window_npmi_difference": 0.0317,
+      "interpretation": "Historical score uses document-level co-occurrence and -1 for zero co-occurrence; new Gensim c_npmi uses a 10-token sliding window. They are different estimators and are not expected to match."
+    }
+  },
+  "provenance": {
+    "corpus": "backend/evaluation_data/corpus.csv",
+    "assignments": "backend/evaluation_data/bertopic_results/topic_assignments.csv",
+    "topic_terms": "backend/evaluation_data/bertopic_results/topic_terms.json",
+    "topic_info": "backend/evaluation_data/bertopic_results/topic_info.csv",
+    "coherence_per_topic": "evaluation/reviewer2/outputs/topic_coherence_per_topic.csv",
+    "versions": {
+      "pandas": "3.1.2",
+      "numpy": "2.5.5",
+      "scikit-learn": "1.5.2",
+      "gensim": "4.4.0",
+      "scipy": "1.18.1",
+      "openpyxl": "3.1.5"
+    }
+  }
+}

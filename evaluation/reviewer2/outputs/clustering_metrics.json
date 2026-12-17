@@ -1,0 +1,16 @@
+{
+  "status": "PENDING HUMAN INPUT",
+  "metrics_status": "PENDING",
+  "reason": "The human-reviewed workbook contains three topic labels, all for noise assignments, but they are free-text labels rather than a standardized reusable taxonomy. Its human_relevant column is cluster-match judgment (per workbook instructions), not AI relevance. The automated phrase-rule subject file is not human ground truth.",
+  "matched_documents_with_any_human_topic_text": 3,
+  "matched_documents_with_standardized_human_topic_category": 0,
+  "uncertain_labels_excluded": 0,
+  "noise_topic_documents_available": 37,
+  "ari": null,
+  "nmi": null,
+  "homogeneity": null,
+  "completeness": null,
+  "v_measure": null,
+  "cluster_to_human_mapping": "Not calculated; no validated standardized human labels.",
+  "required_action": "Complete standardized human_topic_category labels, independently of BERTopic outputs, then rerun."
+}

@@ -1,0 +1,3 @@
+# Clustering evaluation
+
+**Status: PENDING HUMAN INPUT.** The human-reviewed workbook has three topic descriptions, all attached to noise assignments, but they are free-text and not a standardized reusable taxonomy. Its `human_relevant` field measures whether a model cluster match exists, not AI relevance. Therefore ARI, NMI, homogeneity, completeness, V-measure, and a cluster-to-class mapping are not calculated. The 190-record phrase-rule diagnostic is automated, not a human label set. Noise topic -1 will be retained as one model partition cluster once comparable human categories exist; uncertain human categories will be counted and excluded.

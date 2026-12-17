@@ -1,0 +1,212 @@
+{
+  "status": "COMPLETED",
+  "dataset_path": "backend/evaluation_data/corpus.csv",
+  "assignment_path": "backend/evaluation_data/bertopic_results/topic_assignments.csv",
+  "annotation_workbook": "backend/evaluation_data/bertopic_results/Tratepra_Human_Reviewed_Annotations.xlsx",
+  "expected_records": 190,
+  "corpus_records": 190,
+  "assignment_records": 190,
+  "corpus_unique_document_ids": 190,
+  "assignment_unique_document_ids": 190,
+  "duplicate_corpus_ids": 0,
+  "duplicate_assignment_ids": 0,
+  "assignment_ids_missing_from_corpus": [],
+  "corpus_ids_missing_assignments": [],
+  "duplicate_documents_by_normalized_text": 0,
+  "missing_titles": 0,
+  "blank_titles": 0,
+  "missing_descriptions": 0,
+  "blank_descriptions": 0,
+  "missing_normalized_text": 0,
+  "blank_normalized_text": 0,
+  "missing_topic_ids": 0,
+  "invalid_topic_ids": [],
+  "noise_documents": 37,
+  "topic_count_excluding_noise": 16,
+  "topic_distribution": [
+    {
+      "topic_id": -1,
+      "document_count": 37,
+      "is_noise": true
+    },
+    {
+      "topic_id": 0,
+      "document_count": 24,
+      "is_noise": false
+    },
+    {
+      "topic_id": 1,
+      "document_count": 17,
+      "is_noise": false
+    },
+    {
+      "topic_id": 2,
+      "document_count": 14,
+      "is_noise": false
+    },
+    {
+      "topic_id": 3,
+      "document_count": 13,
+      "is_noise": false
+    },
+    {
+      "topic_id": 4,
+      "document_count": 11,
+      "is_noise": false
+    },
+    {
+      "topic_id": 5,
+      "document_count": 9,
+      "is_noise": false
+    },
+    {
+      "topic_id": 6,
+      "document_count": 9,
+      "is_noise": false
+    },
+    {
+      "topic_id": 7,
+      "document_count": 8,
+      "is_noise": false
+    },
+    {
+      "topic_id": 8,
+      "document_count": 8,
+      "is_noise": false
+    },
+    {
+      "topic_id": 9,
+      "document_count": 6,
+      "is_noise": false
+    },
+    {
+      "topic_id": 10,
+      "document_count": 6,
+      "is_noise": false
+    },
+    {
+      "topic_id": 11,
+      "document_count": 6,
+      "is_noise": false
+    },
+    {
+      "topic_id": 12,
+      "document_count": 6,
+      "is_noise": false
+    },
+    {
+      "topic_id": 13,
+      "document_count": 6,
+      "is_noise": false
+    },
+    {
+      "topic_id": 14,
+      "document_count": 5,
+      "is_noise": false
+    },
+    {
+      "topic_id": 15,
+      "document_count": 5,
+      "is_noise": false
+    }
+  ],
+  "corpus_columns": [
+    "document_id",
+    "source",
+    "title",
+    "description",
+    "normalized_text",
+    "published_at",
+    "collected_at",
+    "article_status",
+    "article_method",
+    "content_hash",
+    "embedding_model",
+    "embedding_text_hash",
+    "url"
+  ],
+  "assignment_columns": [
+    "document_id",
+    "source",
+    "title",
+    "published_at",
+    "topic_id",
+    "topic_probability"
+  ],
+  "annotation_workbook_sheets": [
+    "Annotate",
+    "Instructions"
+  ],
+  "annotation_columns": [
+    "document_id",
+    "source",
+    "title",
+    "description",
+    "normalized_text",
+    "published_at",
+    "collected_at",
+    "article_status",
+    "article_method",
+    "content_hash",
+    "embedding_model",
+    "embedding_text_hash",
+    "url",
+    "topic_id",
+    "topic_probability",
+    "model_keywords",
+    "human_topic_label",
+    "human_relevant",
+    "human_notes",
+    "ai_suggested_topic_label",
+    "ai_suggested_relevance",
+    "review_status"
+  ],
+  "annotation_records": 190,
+  "annotation_unique_ids": 190,
+  "duplicate_annotation_ids": 0,
+  "dataset_ids_without_annotation_record": 0,
+  "annotation_ids_without_dataset_record": 0,
+  "human_topic_labels_present": 3,
+  "human_topic_match_judgments_present": 3,
+  "human_ai_relevance_labels_present": 0,
+  "human_topic_labels_standardized": false,
+  "topic_id_alignment_with_model_output": true,
+  "requested_consolidated_60_document_workbook_found": false,
+  "model_checkpoint_found": false,
+  "embedding_artifact": "backend/evaluation_data/embeddings.npz",
+  "embedding_count": 190,
+  "experiment_report": {
+    "experiment": "Tratepra offline BERTopic evaluation",
+    "corpus_documents": 190,
+    "embedding_dimensions": 384,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "source": "Google News",
+    "topic_count_excluding_noise": 16,
+    "noise_documents": 37,
+    "noise_rate_percent": 19.47,
+    "assigned_documents": 153,
+    "assigned_rate_percent": 80.53,
+    "topic_size_min": 5,
+    "topic_size_max": 24,
+    "topic_size_mean": 9.56,
+    "notes": []
+  },
+  "collection_report": {
+    "database_documents": 190,
+    "exported_documents": 190,
+    "exported_embeddings": 190,
+    "missing_embeddings": [],
+    "embedding_dimensions": 384,
+    "embedding_models": [
+      "sentence-transformers/all-MiniLM-L6-v2"
+    ],
+    "sources": [
+      "google_news"
+    ],
+    "article_statuses": [
+      "rss_only"
+    ],
+    "date_min": "2026-10-23T07:00:00+00:00",
+    "date_max": "2026-11-20T04:52:28+00:00"
+  }
+}

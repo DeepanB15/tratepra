@@ -1,0 +1,9 @@
+$ python evaluation/reviewer2/run_all.py --reuse-coherence
+
+STDOUT/STDERR:
+Coherence verification: COMPLETED (consistent 190-document/16-topic results reused; not recalculated)
+Validation: 190-record experiment; wrote data_validation_report.json
+Generated final reports; stage statuses: {'04_topic_coherence.py': 'COMPLETED', '01_validate_data.py': 'COMPLETED', '02_classification_metrics.py': 'NOT APPLICABLE', '03_clustering_metrics.py': 'PENDING HUMAN INPUT', '05_inter_annotator_agreement.py': 'PENDING HUMAN INPUT'}
+Template rows: (190, 30)
+
+EXIT CODE: 0
