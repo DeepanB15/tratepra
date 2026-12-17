@@ -1,0 +1,26 @@
+{
+  "corpus": "backend\\evaluation_data\\corpus.csv",
+  "assignments": "backend\\evaluation_data\\bertopic_results\\topic_assignments.csv",
+  "topic_terms": "backend\\evaluation_data\\bertopic_results\\topic_terms.json",
+  "corpus_rows": 190,
+  "usable_documents_for_lda_nmf": 190,
+  "bertopic_assigned_documents": 153,
+  "bertopic_noise_documents": 37,
+  "topic_count_for_lda_nmf": 16,
+  "random_state": 42,
+  "text_column": "normalized_text",
+  "tokenization": "lowercase Unicode word tokens, regex \\b\\w\\w+\\b",
+  "vectorization": {
+    "LDA": "CountVectorizer, min_df=2, max_df=0.95",
+    "NMF": "TF-IDF, same vocabulary, min_df=2, max_df=0.95, sublinear_tf=True"
+  },
+  "coherence": {
+    "C_v": "Gensim c_v, window_size=110, processes=1",
+    "NPMI": "Gensim c_npmi, sliding window_size=10, processes=1",
+    "dictionary": "Gensim Dictionary over tokenized normalized_text; saved BERTopic multiword terms are added as phrase tokens when present, matching the existing Tratepra coherence protocol",
+    "aggregation": "Unweighted mean over valid topics"
+  },
+  "topic_diversity": "Unique top-10 words divided by total top-10 word slots",
+  "comparability_caveat": "BERTopic existing model has a noise partition; LDA/NMF assign all usable documents. Coherence uses the same corpus tokenization and estimator, but topic models differ in representation and assignment behaviour.",
+  "interpretation_caveat": "No human gold labels or temporal holdout are used. Do not interpret results as accuracy, F1, trend-prediction performance, or proof of Tratepra superiority."
+}

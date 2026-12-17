@@ -1,0 +1,49 @@
+method,topic_id,top_words
+LDA,0,the | intelligence | artificial | in | news | of | using | and | for | says
+LDA,1,model | open | releases | ai | source | its | first | billion | an | in
+LDA,2,ai | trends | digital | is | and | could | openai | cyber | et | world
+LDA,3,artificial | intelligence | is | google | of | with | cloud | compared | the | gov
+LDA,4,the | clairic | not | in | ai | and | cloudflare | review | launch | new
+LDA,5,artificial | intelligence | and | the | ai | to | bioengineer | org | 2027 | for
+LDA,6,ai | the | of | breakthroughs | models | for | tencent | anthropic | see | medical
+LDA,7,in | shattered | io | degree | with | china | era | 10 | science | tech
+LDA,8,artificial | intelligence | at | for | of | it | time | to | how | magazine
+LDA,9,the | intelligence | ai | artificial | of | new | with | off | sell | science
+LDA,10,artificial | intelligence | news | to | with | is | business | in | your | could
+LDA,11,ai | google | the | for | blog | with | and | agentic | is | introducing
+LDA,12,amazon | services | web | aws | in | to | ai | on | sagemaker | com
+LDA,13,nvidia | ai | to | the | are | openai | inference | has | developer | of
+LDA,14,as | new | use | ai | 2026 | top | developers | at | american | business
+LDA,15,and | for | 2026 | best | ai | in | coding | 10 | ranked | claude
+NMF,0,intelligence | artificial | the | in | national | are | wrong | and | science | next
+NMF,1,amazon | services | web | aws | sagemaker | on | bedrock | hyperpod | jumpstart | run
+NMF,2,2026 | best | for | in | 10 | ranked | developers | compared | apps | app
+NMF,3,cyberattack | eu | october | official | targeted | says | using | in | the | intelligence
+NMF,4,bioengineer | org | artificial | intelligence | framework | and | inference | examine | researchers | systems
+NMF,5,and | for | the | security | technology | innovation | data | cset | emerging | center
+NMF,6,google | blog | gemini | introducing | agentic | cloud | neon | now | developer | our
+NMF,7,com | simplilearn | to | 2027 | in | top | programming | consider | university | 25
+NMF,8,news | new | with | as | use | on | to | gov | scams | daily
+NMF,9,of | the | ai | state | market | openai | to | enterprise | gov | media
+NMF,10,open | source | releases | models | ai | model | tencent | hy4 | an | marktechpost
+NMF,11,before | stocks | to | cheap | dirt | load | up | on | 2027 | ai
+NMF,12,is | how | business | your | outages | tech | ai | times | the | better
+NMF,13,at | apec | for | magazine | world | time | edge | artificial | intelligence | review
+NMF,14,trends | powered | ai | digital | cyber | next | beyond | cybersecurity | detection | it
+NMF,15,breakthroughs | medical | anthropic | as | see | accelerating | founders | lives | ai | ipo
+BERTopic_existing,0,intelligence | artificial intelligence | artificial | ai | science | daily | university | use | discoveries | magazine
+BERTopic_existing,1,10 | 2026 | best | 2027 | simplilearncom | trends | 2027 simplilearncom | apps | technology | ranked
+BERTopic_existing,2,artificial intelligence | artificial | intelligence | systems | governance | discovery | experts | production | use ai | financial
+BERTopic_existing,3,nvidia | inference | introducing | infrastructure | code | kimi | learning | support | gpu | model
+BERTopic_existing,4,artificial intelligence | artificial | intelligence | business | advantage | computer | wrong | good | new artificial | scams
+BERTopic_existing,5,breakthroughs | anthropic | technology | 25 | american | updates | does | financial | economic | everyday
+BERTopic_existing,6,intelligence ai | stocks | ai stocks | finance | dirt | load 2027 | cheap artificial | latest | cheap | dirt cheap
+BERTopic_existing,7,tencent | models | releases | explainxai | does | hear | commercial | blog | billion | weights
+BERTopic_existing,8,cyberattack | using artificial | says | using | news | artificial intelligence | artificial | intelligence | herald | local
+BERTopic_existing,9,times | tech | say | updates | experts | hear | know | new | google | artificial intelligence
+BERTopic_existing,10,agent | nvidia | releases | ai agent | model | 12 | explainxai | local | gpu | marktechpost
+BERTopic_existing,11,bloggoogle | cloud | google | google cloud | agentic | introducing | newest | developer tools | era | tools
+BERTopic_existing,12,apec | 2028 | crunch | decide | state | cheap artificial | ahead | cheap | dirt cheap | load
+BERTopic_existing,13,tools | ai agent | agent | coding | agents | developer tools | governance | microsoft | engineer | building
+BERTopic_existing,14,gov | gov artificial | energy gov | department | breakthrough | department energy | discovery | energy | accelerate | britannica
+BERTopic_existing,15,new ai | launches | coding | new | production | ai coding | ai index | advantage | 2028 | microsoft

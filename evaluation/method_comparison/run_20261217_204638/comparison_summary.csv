@@ -1,0 +1,4 @@
+method,n_topics,documents_in_fit,documents_assigned,assignment_coverage_pct,noise_documents,coherence_topics_valid,c_v,sliding_window_npmi,topic_diversity,fit_seconds,notes
+BERTopic_existing,16,190,153,80.5263,37,16,0.43342252138654225,-0.2439798698298809,0.75625,,Existing saved assignments/terms; noise excluded from coherence.
+LDA,16,190,190,100.0,0,16,0.35600711787077743,-0.08020727110506462,0.5625,0.9725,Unsupervised fit on same usable documents; fixed k=16; seed=42.
+NMF,16,190,190,100.0,0,16,0.5831297179868394,0.11494012706539042,0.8125,0.0228,Unsupervised fit on same usable documents; fixed k=16; seed=42.
